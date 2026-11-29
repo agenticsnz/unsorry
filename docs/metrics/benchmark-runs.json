@@ -4,6 +4,39 @@
     "combibench-v1": [
       {
         "contributor": "mikeskim",
+        "ended": "2026-11-23T02:51:47Z",
+        "goal": "brualdi-ch2-36",
+        "model": "claude/fable",
+        "outcome": "proved",
+        "passed": true,
+        "run_id": "20261123t025147905298z-9ce63dcd",
+        "solve_s": 18,
+        "verification": "kernel"
+      },
+      {
+        "contributor": "mikeskim",
+        "ended": "2026-11-23T02:52:11Z",
+        "goal": "brualdi-ch5-9",
+        "model": "claude/fable",
+        "outcome": "proved",
+        "passed": true,
+        "run_id": "20261123t025211117053z-f13e0011",
+        "solve_s": 21,
+        "verification": "kernel"
+      },
+      {
+        "contributor": "mikeskim",
+        "ended": "2026-11-23T02:52:55Z",
+        "goal": "brualdi-ch4-9",
+        "model": "codex/gpt-6-astra",
+        "outcome": "proved",
+        "passed": true,
+        "run_id": "20261123t025255784092z-9699cef3",
+        "solve_s": 103,
+        "verification": "kernel"
+      },
+      {
+        "contributor": "mikeskim",
         "ended": "2026-11-23T02:54:57Z",
         "goal": "brualdi-ch8-6",
         "model": "codex/gpt-6-astra",
@@ -11,6 +44,17 @@
         "passed": true,
         "run_id": "20261123t025457548329z-eab954a9",
         "solve_s": 62,
+        "verification": "kernel"
+      },
+      {
+        "contributor": "mikeskim",
+        "ended": "2026-11-23T03:03:09Z",
+        "goal": "brualdi-ch4-59",
+        "model": "gemini",
+        "outcome": "proved",
+        "passed": true,
+        "run_id": "20261123t030309178457z-348678db",
+        "solve_s": 778,
         "verification": "kernel"
       },
       {
@@ -33,6 +77,17 @@
         "passed": true,
         "run_id": "20261123t031516307822z-10c96a54",
         "solve_s": 413,
+        "verification": "kernel"
+      },
+      {
+        "contributor": "mikeskim",
+        "ended": "2026-11-23T03:17:48Z",
+        "goal": "brualdi-ch10-31",
+        "model": "gemini",
+        "outcome": "proved",
+        "passed": true,
+        "run_id": "20261123t031748746919z-d3ae6bd2",
+        "solve_s": 149,
         "verification": "kernel"
       }
     ],

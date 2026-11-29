@@ -315,7 +315,7 @@
       "verified_proofs": 1
     }
   ],
-  "generated_at": "2026-11-29T23:46:27Z",
+  "generated_at": "2026-11-29T23:47:27Z",
   "generated_from": "docs/metrics/community-stats.json",
   "historical_contributors": [
     {
@@ -500,8 +500,8 @@
     },
     {
       "provider_model": "claude / fable",
-      "run_success_rate": 0.8182,
-      "runs": 11,
+      "run_success_rate": 0.8462,
+      "runs": 13,
       "verified_proofs": 5
     },
     {
@@ -537,18 +537,18 @@
     {
       "provider_model": "gemini / unknown",
       "run_success_rate": 1.0,
+      "runs": 4,
+      "verified_proofs": 0
+    },
+    {
+      "provider_model": "codex / gpt-6-astra",
+      "run_success_rate": 1.0,
       "runs": 2,
       "verified_proofs": 0
     },
     {
       "provider_model": "codex / gpt-5.3-codex-spark",
       "run_success_rate": 0.0,
-      "runs": 1,
-      "verified_proofs": 0
-    },
-    {
-      "provider_model": "codex / gpt-6-astra",
-      "run_success_rate": 1.0,
       "runs": 1,
       "verified_proofs": 0
     },
@@ -571,8 +571,8 @@
     "historical_contributors": 10,
     "historical_unknown_proofs": 309,
     "inferred_git_proofs": 308,
-    "proof_run_coverage": 0.0063,
-    "terminal_runs": 403,
+    "proof_run_coverage": 0.0074,
+    "terminal_runs": 408,
     "uncredited_proofs": 1,
     "verified_proofs": 4756
   },
@@ -2125,8 +2125,8 @@
         "t": "2026-07-29T21:00:00Z"
       },
       {
-        "cumulative_proofs": 4773,
-        "proofs": 3,
+        "cumulative_proofs": 4778,
+        "proofs": 8,
         "t": "2026-11-29T23:00:00Z"
       }
     ],
@@ -2212,12 +2212,12 @@
         "t": "2026-07-29"
       },
       {
-        "cumulative_proofs": 4774,
-        "proofs": 3,
+        "cumulative_proofs": 4779,
+        "proofs": 8,
         "t": "2026-11-23"
       },
       {
-        "cumulative_proofs": 4775,
+        "cumulative_proofs": 4780,
         "proofs": 1,
         "t": "2026-11-26"
       }
