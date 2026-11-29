@@ -1,6 +1,41 @@
 {
   "schema_version": 1,
   "suites": {
+    "combibench-v1": [
+      {
+        "contributor": "mikeskim",
+        "ended": "2026-11-23T02:54:57Z",
+        "goal": "brualdi-ch8-6",
+        "model": "codex/gpt-6-astra",
+        "outcome": "proved",
+        "passed": true,
+        "run_id": "20261123t025457548329z-eab954a9",
+        "solve_s": 62,
+        "verification": "kernel"
+      },
+      {
+        "contributor": "mikeskim",
+        "ended": "2026-11-23T03:08:19Z",
+        "goal": "brualdi-ch1-16",
+        "model": "gemini",
+        "outcome": "proved",
+        "passed": true,
+        "run_id": "20261123t030819862223z-4c9da4ec",
+        "solve_s": 307,
+        "verification": "kernel"
+      },
+      {
+        "contributor": "mikeskim",
+        "ended": "2026-11-23T03:15:16Z",
+        "goal": "brualdi-ch1-10",
+        "model": "gemini",
+        "outcome": "proved",
+        "passed": true,
+        "run_id": "20261123t031516307822z-10c96a54",
+        "solve_s": 413,
+        "verification": "kernel"
+      }
+    ],
     "minif2f-v1": [
       {
         "contributor": "cgbarlow",

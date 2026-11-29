@@ -253,6 +253,37 @@
       "verified_proofs": 2
     },
     {
+      "attempt_yield": 0.1667,
+      "avatar_url": "https://github.com/inov8ru.png?size=96",
+      "badges": {
+        "difficulty": 1,
+        "proofs": 1,
+        "success_rate_percent": 100.0
+      },
+      "credit_source_summary": "explicit",
+      "credit_sources": [
+        "explicit-solver"
+      ],
+      "credited_proofs": 1,
+      "difficulty_points": 1,
+      "dispatch_points": 0.0,
+      "dispatch_proofs": 0,
+      "display_name": "@inov8ru",
+      "explicit_solver_proofs": 1,
+      "failed_attempts": 5,
+      "github": "inov8ru",
+      "inferred_git_proofs": 0,
+      "median_solve_s": 1500,
+      "profile_url": "https://github.com/inov8ru",
+      "rank": 9,
+      "run_success_rate": 1.0,
+      "runs": 1,
+      "score": 125,
+      "solver": "inov8ru",
+      "successes": 1,
+      "verified_proofs": 1
+    },
+    {
       "attempt_yield": null,
       "avatar_url": "https://github.com/yarcles.png?size=96",
       "badges": {
@@ -275,7 +306,7 @@
       "inferred_git_proofs": 0,
       "median_solve_s": null,
       "profile_url": "https://github.com/yarcles",
-      "rank": 9,
+      "rank": 10,
       "run_success_rate": null,
       "runs": 0,
       "score": 125,
@@ -284,7 +315,7 @@
       "verified_proofs": 1
     }
   ],
-  "generated_at": "2026-07-30T09:53:05Z",
+  "generated_at": "2026-11-29T23:46:27Z",
   "generated_from": "docs/metrics/community-stats.json",
   "historical_contributors": [
     {
@@ -480,6 +511,12 @@
       "verified_proofs": 4
     },
     {
+      "provider_model": "llamacpp / goedel-prover-v2-8b",
+      "run_success_rate": 1.0,
+      "runs": 1,
+      "verified_proofs": 1
+    },
+    {
       "provider_model": "claude / sonnet",
       "run_success_rate": null,
       "runs": 0,
@@ -498,8 +535,20 @@
       "verified_proofs": 0
     },
     {
+      "provider_model": "gemini / unknown",
+      "run_success_rate": 1.0,
+      "runs": 2,
+      "verified_proofs": 0
+    },
+    {
       "provider_model": "codex / gpt-5.3-codex-spark",
       "run_success_rate": 0.0,
+      "runs": 1,
+      "verified_proofs": 0
+    },
+    {
+      "provider_model": "codex / gpt-6-astra",
+      "run_success_rate": 1.0,
       "runs": 1,
       "verified_proofs": 0
     },
@@ -513,19 +562,19 @@
   "schema_version": 1,
   "score_policy": "rank by score desc; score = difficulty_points * 100 + credited_proofs * 25 + dispatch_points * 100 (dispatch_points = 0.9 flat for each proof PR you opened/landed for another contributor; self-dispatch excluded — the system does not run without dispatchers)",
   "summary": {
-    "attributed_proofs": 4446,
+    "attributed_proofs": 4447,
     "attribution_gap_count": 309,
-    "credited_contributors": 9,
-    "credited_proofs": 4754,
-    "explicit_solver_proofs": 4446,
+    "credited_contributors": 10,
+    "credited_proofs": 4755,
+    "explicit_solver_proofs": 4447,
     "git_attributed_index_files": 4750,
     "historical_contributors": 10,
     "historical_unknown_proofs": 309,
     "inferred_git_proofs": 308,
-    "proof_run_coverage": 0.0055,
-    "terminal_runs": 399,
+    "proof_run_coverage": 0.0063,
+    "terminal_runs": 403,
     "uncredited_proofs": 1,
-    "verified_proofs": 4755
+    "verified_proofs": 4756
   },
   "timelines": {
     "default": "merge",
@@ -1961,119 +2010,124 @@
         "t": "2026-06-26T08:00:00Z"
       },
       {
-        "cumulative_proofs": 4524,
-        "proofs": 18,
+        "cumulative_proofs": 4525,
+        "proofs": 19,
         "t": "2026-06-26T09:00:00Z"
       },
       {
-        "cumulative_proofs": 4534,
+        "cumulative_proofs": 4535,
         "proofs": 10,
         "t": "2026-06-26T10:00:00Z"
       },
       {
-        "cumulative_proofs": 4552,
+        "cumulative_proofs": 4553,
         "proofs": 18,
         "t": "2026-06-26T11:00:00Z"
       },
       {
-        "cumulative_proofs": 4568,
+        "cumulative_proofs": 4569,
         "proofs": 16,
         "t": "2026-06-26T12:00:00Z"
       },
       {
-        "cumulative_proofs": 4575,
+        "cumulative_proofs": 4576,
         "proofs": 7,
         "t": "2026-06-26T13:00:00Z"
       },
       {
-        "cumulative_proofs": 4591,
+        "cumulative_proofs": 4592,
         "proofs": 16,
         "t": "2026-06-26T14:00:00Z"
       },
       {
-        "cumulative_proofs": 4611,
+        "cumulative_proofs": 4612,
         "proofs": 20,
         "t": "2026-06-26T15:00:00Z"
       },
       {
-        "cumulative_proofs": 4643,
+        "cumulative_proofs": 4644,
         "proofs": 32,
         "t": "2026-06-29T07:00:00Z"
       },
       {
-        "cumulative_proofs": 4672,
+        "cumulative_proofs": 4673,
         "proofs": 29,
         "t": "2026-06-29T10:00:00Z"
       },
       {
-        "cumulative_proofs": 4692,
+        "cumulative_proofs": 4693,
         "proofs": 20,
         "t": "2026-06-29T11:00:00Z"
       },
       {
-        "cumulative_proofs": 4700,
+        "cumulative_proofs": 4701,
         "proofs": 8,
         "t": "2026-06-29T12:00:00Z"
       },
       {
-        "cumulative_proofs": 4705,
+        "cumulative_proofs": 4706,
         "proofs": 5,
         "t": "2026-06-29T13:00:00Z"
       },
       {
-        "cumulative_proofs": 4706,
+        "cumulative_proofs": 4707,
         "proofs": 1,
         "t": "2026-06-29T14:00:00Z"
       },
       {
-        "cumulative_proofs": 4757,
+        "cumulative_proofs": 4758,
         "proofs": 51,
         "t": "2026-06-30T06:00:00Z"
       },
       {
-        "cumulative_proofs": 4758,
+        "cumulative_proofs": 4759,
         "proofs": 1,
         "t": "2026-06-30T08:00:00Z"
       },
       {
-        "cumulative_proofs": 4759,
+        "cumulative_proofs": 4760,
         "proofs": 1,
         "t": "2026-06-30T10:00:00Z"
       },
       {
-        "cumulative_proofs": 4761,
+        "cumulative_proofs": 4762,
         "proofs": 2,
         "t": "2026-06-30T21:00:00Z"
       },
       {
-        "cumulative_proofs": 4762,
+        "cumulative_proofs": 4763,
         "proofs": 1,
         "t": "2026-06-30T23:00:00Z"
       },
       {
-        "cumulative_proofs": 4765,
+        "cumulative_proofs": 4766,
         "proofs": 3,
         "t": "2026-07-28T01:00:00Z"
       },
       {
-        "cumulative_proofs": 4766,
+        "cumulative_proofs": 4767,
         "proofs": 1,
         "t": "2026-07-29T02:00:00Z"
       },
       {
-        "cumulative_proofs": 4767,
+        "cumulative_proofs": 4768,
         "proofs": 1,
         "t": "2026-07-29T05:00:00Z"
       },
       {
-        "cumulative_proofs": 4768,
+        "cumulative_proofs": 4769,
         "proofs": 1,
         "t": "2026-07-29T06:00:00Z"
       },
       {
-        "cumulative_proofs": 4769,
+        "cumulative_proofs": 4770,
         "proofs": 1,
         "t": "2026-07-29T21:00:00Z"
+      },
+      {
+        "cumulative_proofs": 4773,
+        "proofs": 3,
+        "t": "2026-11-29T23:00:00Z"
       }
     ],
     "solve": [
@@ -2156,6 +2210,16 @@
         "cumulative_proofs": 4771,
         "proofs": 5,
         "t": "2026-07-29"
+      },
+      {
+        "cumulative_proofs": 4774,
+        "proofs": 3,
+        "t": "2026-11-23"
+      },
+      {
+        "cumulative_proofs": 4775,
+        "proofs": 1,
+        "t": "2026-11-26"
       }
     ]
   }
