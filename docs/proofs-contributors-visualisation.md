@@ -6,9 +6,9 @@ A visualiser for the swarm's proof graph (issue #371): every prove-goal, its sta
 
 > An **interactive** version — pan/zoom, click-to-detail panel, filterable table — is generated alongside this file at [`docs/proofs-contributors-visualisation.html`](proofs-contributors-visualisation.html) (open it locally or via GitHub Pages; the browser renders it, GitHub shows the source).
 
-**5026 goals — 222 open · 16 blocked · 2 flagged · 9 translated · 30 proved · 4747 archived.** 20 decomposition families shown below; standalone goals (no lineage) are folded into one summary cluster per status — the interactive page expands a cluster into its goals on click, and every goal is listed individually in the table.
+**5026 goals — 219 open · 16 blocked · 2 flagged · 9 translated · 33 proved · 4747 archived.** 20 decomposition families shown below; standalone goals (no lineage) are folded into one summary cluster per status — the interactive page expands a cluster into its goals on click, and every goal is listed individually in the table.
 
-Solving agent, PR and the GitHub user who merged it are resolved from the `prove(…)` merge commits (26 of 30 proved goals carry a per-goal prove-PR; the rest predate that convention and are left blank). The **solver** shows the recorded AISP login only — never guessed (ADR-023), so a goal with no recorded solver shows “—”; **merged by** is the GitHub user who landed the PR (who merged it, not who solved it), shown in its own column so the two are never conflated. The model comes from recorded provenance only.
+Solving agent, PR and the GitHub user who merged it are resolved from the `prove(…)` merge commits (29 of 33 proved goals carry a per-goal prove-PR; the rest predate that convention and are left blank). The **solver** shows the recorded AISP login only — never guessed (ADR-023), so a goal with no recorded solver shows “—”; **merged by** is the GitHub user who landed the PR (who merged it, not who solved it), shown in its own column so the two are never conflated. The model comes from recorded provenance only.
 
 ## Dependency lineage
 
@@ -326,13 +326,13 @@ flowchart LR
   g_sq_add_sq_eq_three_mul_sq_s4_s3 --> g_sq_add_sq_eq_three_mul_sq_s4_s3_s1
   g_sq_add_sq_eq_three_mul_sq_s4_s3 --> g_sq_add_sq_eq_three_mul_sq_s4_s3_s2
   g_sq_add_sq_eq_three_mul_sq_s4_s3 --> g_sq_add_sq_eq_three_mul_sq_s4_s3_s3
-  cluster_open(["open · 180"])
+  cluster_open(["open · 177"])
   class cluster_open open;
   cluster_flagged(["flagged · 2"])
   class cluster_flagged flagged;
   cluster_translated(["translated · 9"])
   class cluster_translated translated;
-  cluster_proved(["proved · 9"])
+  cluster_proved(["proved · 12"])
   class cluster_proved proved;
   cluster_archived(["archived · 4747"])
   class cluster_archived unknown;
@@ -405,15 +405,12 @@ Legend: proved #c6f6d5 · open #e2e8f0 · blocked #feebc8 · flagged #fed7d7 · 
 | [`brualdi-ch14-33`](https://github.com/agenticsnz/unsorry/blob/main/goals/brualdi-ch14-33.lean) | open | 4 | — | — | — | — | — |
 | [`brualdi-ch14-45`](https://github.com/agenticsnz/unsorry/blob/main/goals/brualdi-ch14-45.lean) | open | 4 | — | — | — | — | — |
 | [`brualdi-ch2-11`](https://github.com/agenticsnz/unsorry/blob/main/goals/brualdi-ch2-11.lean) | open | 4 | — | — | — | — | — |
-| [`brualdi-ch2-36`](https://github.com/agenticsnz/unsorry/blob/main/goals/brualdi-ch2-36.lean) | open | 4 | — | — | — | — | — |
 | [`brualdi-ch2-6`](https://github.com/agenticsnz/unsorry/blob/main/goals/brualdi-ch2-6.lean) | open | 4 | — | — | — | — | — |
 | [`brualdi-ch3-18`](https://github.com/agenticsnz/unsorry/blob/main/goals/brualdi-ch3-18.lean) | open | 4 | — | — | — | — | — |
 | [`brualdi-ch3-27`](https://github.com/agenticsnz/unsorry/blob/main/goals/brualdi-ch3-27.lean) | open | 4 | — | — | — | — | — |
 | [`brualdi-ch3-4`](https://github.com/agenticsnz/unsorry/blob/main/goals/brualdi-ch3-4.lean) | open | 4 | — | — | — | — | — |
-| [`brualdi-ch4-59`](https://github.com/agenticsnz/unsorry/blob/main/goals/brualdi-ch4-59.lean) | open | 4 | — | — | — | — | — |
 | [`brualdi-ch5-26`](https://github.com/agenticsnz/unsorry/blob/main/goals/brualdi-ch5-26.lean) | open | 4 | — | — | — | — | — |
 | [`brualdi-ch5-51`](https://github.com/agenticsnz/unsorry/blob/main/goals/brualdi-ch5-51.lean) | open | 4 | — | — | — | — | — |
-| [`brualdi-ch5-9`](https://github.com/agenticsnz/unsorry/blob/main/goals/brualdi-ch5-9.lean) | open | 4 | — | — | — | — | — |
 | [`brualdi-ch6-11`](https://github.com/agenticsnz/unsorry/blob/main/goals/brualdi-ch6-11.lean) | open | 4 | — | — | — | — | — |
 | [`brualdi-ch6-21`](https://github.com/agenticsnz/unsorry/blob/main/goals/brualdi-ch6-21.lean) | open | 4 | — | — | — | — | — |
 | [`brualdi-ch6-9`](https://github.com/agenticsnz/unsorry/blob/main/goals/brualdi-ch6-9.lean) | open | 4 | — | — | — | — | — |
@@ -605,7 +602,10 @@ Legend: proved #c6f6d5 · open #e2e8f0 · blocked #feebc8 · flagged #fed7d7 · 
 | [`brualdi-ch1-10`](https://github.com/agenticsnz/unsorry/blob/main/goals/brualdi-ch1-10.lean) | proved | 4 | agy-brualdi-01 | mikeskim | mikeskim | [#7228](https://github.com/agenticsnz/unsorry/pull/7228) | 2026-11-29 |
 | [`brualdi-ch1-16`](https://github.com/agenticsnz/unsorry/blob/main/goals/brualdi-ch1-16.lean) | proved | 4 | agy-brualdi-01 | mikeskim | mikeskim | [#7227](https://github.com/agenticsnz/unsorry/pull/7227) | 2026-11-29 |
 | [`brualdi-ch10-31`](https://github.com/agenticsnz/unsorry/blob/main/goals/brualdi-ch10-31.lean) | proved | 4 | agy-brualdi-01 | mikeskim | mikeskim | [#7229](https://github.com/agenticsnz/unsorry/pull/7229) | 2026-11-29 |
+| [`brualdi-ch2-36`](https://github.com/agenticsnz/unsorry/blob/main/goals/brualdi-ch2-36.lean) | proved | 4 | claude-brualdi-01 | mikeskim · `fable` | mikeskim | [#7222](https://github.com/agenticsnz/unsorry/pull/7222) | 2026-11-29 |
+| [`brualdi-ch4-59`](https://github.com/agenticsnz/unsorry/blob/main/goals/brualdi-ch4-59.lean) | proved | 4 | agy-brualdi-01 | mikeskim | mikeskim | [#7223](https://github.com/agenticsnz/unsorry/pull/7223) | 2026-11-29 |
 | [`brualdi-ch4-9`](https://github.com/agenticsnz/unsorry/blob/main/goals/brualdi-ch4-9.lean) | proved | 4 | codex-brualdi-01 | mikeskim · `gpt-6-astra` | mikeskim | [#7226](https://github.com/agenticsnz/unsorry/pull/7226) | 2026-11-29 |
+| [`brualdi-ch5-9`](https://github.com/agenticsnz/unsorry/blob/main/goals/brualdi-ch5-9.lean) | proved | 4 | claude-brualdi-01 | mikeskim · `fable` | mikeskim | [#7224](https://github.com/agenticsnz/unsorry/pull/7224) | 2026-11-29 |
 | [`brualdi-ch8-6`](https://github.com/agenticsnz/unsorry/blob/main/goals/brualdi-ch8-6.lean) | proved | 4 | codex-brualdi-01 | mikeskim · `gpt-6-astra` | mikeskim | [#7225](https://github.com/agenticsnz/unsorry/pull/7225) | 2026-11-29 |
 | [`nat-sq-lt-two-pow`](https://github.com/agenticsnz/unsorry/blob/main/goals/nat-sq-lt-two-pow.lean) | proved | 3 | — | adam91holt · `gpt-5.5` | — | — | 2026-06-14 |
 | [`nat-sq-lt-two-pow-s1`](https://github.com/agenticsnz/unsorry/blob/main/goals/nat-sq-lt-two-pow-s1.lean) | proved | 1 | oma-2-c50d | perttu | Perttu Isotalo | [#442](https://github.com/agenticsnz/unsorry/pull/442) | 2026-06-14 |
