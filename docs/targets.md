@@ -4,7 +4,7 @@
 
 The unsorry worklist: theorems that are **already proven but not yet in mathlib**, vetted for absence and stated in Lean, waiting for an agent or a human to prove them. Claim one, open a PR, let the gates decide (see [Running an agent](../README.md#running-an-agent) and [ADR-012](adrs/ADR-012-Backlog-Sourcing.md)).
 
-**219 open · 4779 proved · 5016 total prove-goals.**
+**215 open · 4783 proved · 5016 total prove-goals.**
 
 | Goal | Status | Diff | Upstream | Source | Reference |
 |------|--------|:----:|----------|--------|-----------|
@@ -72,16 +72,13 @@ The unsorry worklist: theorems that are **already proven but not yet in mathlib*
 | `brualdi-ch2-6` — combibench-v1 benchmark obligation brualdi_ch2_6 | open | 4 | — | combibench-v1 benchmark suite | github.com/MoonshotAI/CombiBench |
 | `brualdi-ch3-18` — combibench-v1 benchmark obligation brualdi_ch3_18 | open | 4 | — | combibench-v1 benchmark suite | github.com/MoonshotAI/CombiBench |
 | `brualdi-ch3-27` — combibench-v1 benchmark obligation brualdi_ch3_27 | open | 4 | — | combibench-v1 benchmark suite | github.com/MoonshotAI/CombiBench |
-| `brualdi-ch3-4` — combibench-v1 benchmark obligation brualdi_ch3_4 | open | 4 | — | combibench-v1 benchmark suite | github.com/MoonshotAI/CombiBench |
 | `brualdi-ch5-26` — combibench-v1 benchmark obligation brualdi_ch5_26 | open | 4 | — | combibench-v1 benchmark suite | github.com/MoonshotAI/CombiBench |
 | `brualdi-ch5-51` — combibench-v1 benchmark obligation brualdi_ch5_51 | open | 4 | — | combibench-v1 benchmark suite | github.com/MoonshotAI/CombiBench |
 | `brualdi-ch6-11` — combibench-v1 benchmark obligation brualdi_ch6_11 | open | 4 | — | combibench-v1 benchmark suite | github.com/MoonshotAI/CombiBench |
-| `brualdi-ch6-21` — combibench-v1 benchmark obligation brualdi_ch6_21 | open | 4 | — | combibench-v1 benchmark suite | github.com/MoonshotAI/CombiBench |
 | `brualdi-ch6-9` — combibench-v1 benchmark obligation brualdi_ch6_9 | open | 4 | — | combibench-v1 benchmark suite | github.com/MoonshotAI/CombiBench |
 | `brualdi-ch7-15` — combibench-v1 benchmark obligation brualdi_ch7_15 | open | 4 | — | combibench-v1 benchmark suite | github.com/MoonshotAI/CombiBench |
 | `brualdi-ch7-27` — combibench-v1 benchmark obligation brualdi_ch7_27 | open | 4 | — | combibench-v1 benchmark suite | github.com/MoonshotAI/CombiBench |
 | `brualdi-ch7-7` — combibench-v1 benchmark obligation brualdi_ch7_7 | open | 4 | — | combibench-v1 benchmark suite | github.com/MoonshotAI/CombiBench |
-| `brualdi-ch8-30` — combibench-v1 benchmark obligation brualdi_ch8_30 | open | 4 | — | combibench-v1 benchmark suite | github.com/MoonshotAI/CombiBench |
 | `brualdi-ch8-9` — combibench-v1 benchmark obligation brualdi_ch8_9 | open | 4 | — | combibench-v1 benchmark suite | github.com/MoonshotAI/CombiBench |
 | `brualdi-ch9-11` — combibench-v1 benchmark obligation brualdi_ch9_11 | open | 4 | — | combibench-v1 benchmark suite | github.com/MoonshotAI/CombiBench |
 | `brualdi-ch9-13` — combibench-v1 benchmark obligation brualdi_ch9_13 | open | 4 | — | combibench-v1 benchmark suite | github.com/MoonshotAI/CombiBench |
@@ -164,7 +161,6 @@ The unsorry worklist: theorems that are **already proven but not yet in mathlib*
 | `putnam-1966-a2` — putnam-v1 benchmark obligation putnam_1966_a2 | open | 4 | — | putnam-v1 benchmark suite | - **Absence:** imported benchmark statement (absent from the library) |
 | `putnam-1966-a4` — putnam-v1 benchmark obligation putnam_1966_a4 | open | 4 | — | putnam-v1 benchmark suite | - **Absence:** imported benchmark statement (absent from the library) |
 | `putnam-1966-a5` — putnam-v1 benchmark obligation putnam_1966_a5 | open | 4 | — | putnam-v1 benchmark suite | - **Absence:** imported benchmark statement (absent from the library) |
-| `putnam-1966-a6-s1` — putnam-1966-a6-s1 | open | 1 | — | — | — |
 | `putnam-1966-a6-s2` — putnam-1966-a6-s2 | open | 1 | — | — | — |
 | `putnam-1966-a6-s3` — putnam-1966-a6-s3 | open | 1 | — | — | — |
 | `putnam-1966-a6-s4` — putnam-1966-a6-s4 | open | 1 | — | — | — |
@@ -445,9 +441,12 @@ The unsorry worklist: theorems that are **already proven but not yet in mathlib*
 | `brualdi-ch1-16` — combibench-v1 benchmark obligation brualdi_ch1_16 | proved | 4 | — | combibench-v1 benchmark suite | github.com/MoonshotAI/CombiBench |
 | `brualdi-ch10-31` — combibench-v1 benchmark obligation brualdi_ch10_31 | proved | 4 | — | combibench-v1 benchmark suite | github.com/MoonshotAI/CombiBench |
 | `brualdi-ch2-36` — combibench-v1 benchmark obligation brualdi_ch2_36 | proved | 4 | — | combibench-v1 benchmark suite | github.com/MoonshotAI/CombiBench |
+| `brualdi-ch3-4` — combibench-v1 benchmark obligation brualdi_ch3_4 | proved | 4 | — | combibench-v1 benchmark suite | github.com/MoonshotAI/CombiBench |
 | `brualdi-ch4-59` — combibench-v1 benchmark obligation brualdi_ch4_59 | proved | 4 | — | combibench-v1 benchmark suite | github.com/MoonshotAI/CombiBench |
 | `brualdi-ch4-9` — combibench-v1 benchmark obligation brualdi_ch4_9 | proved | 4 | — | combibench-v1 benchmark suite | github.com/MoonshotAI/CombiBench |
 | `brualdi-ch5-9` — combibench-v1 benchmark obligation brualdi_ch5_9 | proved | 4 | — | combibench-v1 benchmark suite | github.com/MoonshotAI/CombiBench |
+| `brualdi-ch6-21` — combibench-v1 benchmark obligation brualdi_ch6_21 | proved | 4 | — | combibench-v1 benchmark suite | github.com/MoonshotAI/CombiBench |
+| `brualdi-ch8-30` — combibench-v1 benchmark obligation brualdi_ch8_30 | proved | 4 | — | combibench-v1 benchmark suite | github.com/MoonshotAI/CombiBench |
 | `brualdi-ch8-6` — combibench-v1 benchmark obligation brualdi_ch8_6 | proved | 4 | — | combibench-v1 benchmark suite | github.com/MoonshotAI/CombiBench |
 | `candido-sum-quartics-twice-square` — Candido's identity: the sum of the fourth powers of a, b and a+b is always twice a perfect square. | proved | 2 | — | #400 Identity Engine (ADR-043) — algebraic identity family; promoted from candidate backlog (#610). | Candido's identity: the sum of the fourth powers of a, b and a+b is always twice a perfect square. Not a named mathlib lemma in this form. |
 | `cassini-nat-fib-int` — Over the integers, fib n times fib(n+2) minus fib(n+1) squared equals (-1)^(n+1) (a Cassini-form identity for Nat.fib). | proved | 4 | — | #400 Identity Engine (ADR-043) — Fibonacci/Lucas family; promoted from candidate backlog (#610). | Over the integers, fib n times fib(n+2) minus fib(n+1) squared equals (-1)^(n+1) (a Cassini-form identity for Nat.fib). Not a named mathlib lemma in this form. |
@@ -4133,6 +4132,7 @@ The unsorry worklist: theorems that are **already proven but not yet in mathlib*
 | `putnam-1965-a1` — putnam-v1 benchmark obligation putnam_1965_a1 | proved | 4 | — | putnam-v1 benchmark suite | - **Absence:** imported benchmark statement (absent from the library) |
 | `putnam-1965-b5` — putnam-v1 benchmark obligation putnam_1965_b5 | proved | 4 | — | putnam-v1 benchmark suite | - **Absence:** imported benchmark statement (absent from the library) |
 | `putnam-1966-a3` — putnam-v1 benchmark obligation putnam_1966_a3 | proved | 4 | — | putnam-v1 benchmark suite | - **Absence:** imported benchmark statement (absent from the library) |
+| `putnam-1966-a6-s1` — putnam-1966-a6-s1 | proved | 1 | — | — | — |
 | `qm-am-three-var` — For all real a,b,c, (a+b+c)² ≤ 3(a²+b²+c²) — the QM–AM (power-mean) inequality for three reals. | proved | 2 | — | Classic real inequality (library-growth batch, #400 plan Phase 3). The project had almost no inequalities; this seeds the SOS/nlinarith family. | For all real a,b,c, (a+b+c)² ≤ 3(a²+b²+c²) — the QM–AM (power-mean) inequality for three reals. mathlib has the abstract Cauchy–Schwarz / power-mean lemmas but not this concrete polynomial form as a named lemma. |
 | `quad-form-divides-cube-sum` — The quadratic a²-ab+b² divides the sum of cubes a³+b³. | proved | 1 | — | #400 Identity Engine (ADR-043) — algebraic identity family; promoted from candidate backlog (#610). | The quadratic a²-ab+b² divides the sum of cubes a³+b³. Not a named mathlib lemma in this form. |
 | `quad-form-ge-three-quarter-sq` — The quadratic form a^2+ab+b^2 is at least three quarters of (a+b)^2. | proved | 2 | — | #400 Identity Engine (ADR-043) — inequality (SOS) family; promoted from candidate backlog (#610). | The quadratic form a^2+ab+b^2 is at least three quarters of (a+b)^2. Not a named mathlib lemma in this form. |
