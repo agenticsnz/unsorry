@@ -1,0 +1,1 @@
+`docs/reports/open-goat-review-2026-11-30.md`: a peer review of open goat's `pequalnp-proofs` swarm that matches unsorry ADRs to problems open goat's contributors have raised, with links to every source.
