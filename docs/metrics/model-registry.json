@@ -531,6 +531,36 @@
         ],
         "assigned_at": "2026-11-30T04:10:11Z"
       }
+    },
+    {
+      "provider_model": "codex / gpt-6-astra",
+      "slug": "codex-gpt-6-astra",
+      "pokemon": {
+        "name": "Starmie",
+        "dex_id": 121,
+        "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/121.png",
+        "description": "Its central core glows with the seven colors of the rainbow. Some people value the core as a gem."
+      },
+      "research": {
+        "classification": "closed",
+        "publisher": "OpenAI",
+        "country": "United States",
+        "parameter_size": "undisclosed",
+        "license": "Proprietary (API / ChatGPT terms)",
+        "canonical_url": "https://openai.com/index/gpt-6-astra/"
+      },
+      "profile": "Astra means 'stars', and Starmie is the star-shaped Psychic Pokémon with a glowing core, a good match for OpenAI's flagship model of its generation. Its speed and many-sided reach fit Astra's fast computer use and broad coding, browsing and science skills in Codex.",
+      "provenance": {
+        "assigned_by": "housekeeping",
+        "assigned_with": "claude / opus",
+        "contributor": "cgbarlow",
+        "sources": [
+          "https://openai.com/index/gpt-6-astra/",
+          "https://codex.danielvaughan.com/2026/09/03/gpt-6-astra-codex-cli-configuration-context-notes-safety/",
+          "https://www.endorlabs.com/learn/gpt-6-astra-on-codex---the-biggest-codex-leap-to-date"
+        ],
+        "assigned_at": "2026-11-30T04:11:10Z"
+      }
     }
   ]
 }
