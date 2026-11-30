@@ -4,7 +4,7 @@
 
 The unsorry worklist: theorems that are **already proven but not yet in mathlib**, vetted for absence and stated in Lean, waiting for an agent or a human to prove them. Claim one, open a PR, let the gates decide (see [Running an agent](../README.md#running-an-agent) and [ADR-012](adrs/ADR-012-Backlog-Sourcing.md)).
 
-**215 open · 4783 proved · 5016 total prove-goals.**
+**214 open · 4784 proved · 5016 total prove-goals.**
 
 | Goal | Status | Diff | Upstream | Source | Reference |
 |------|--------|:----:|----------|--------|-----------|
@@ -58,7 +58,6 @@ The unsorry worklist: theorems that are **already proven but not yet in mathlib*
 | `brualdi-ch10-34` — combibench-v1 benchmark obligation brualdi_ch10_34 | open | 4 | — | combibench-v1 benchmark suite | github.com/MoonshotAI/CombiBench |
 | `brualdi-ch10-60` — combibench-v1 benchmark obligation brualdi_ch10_60 | open | 4 | — | combibench-v1 benchmark suite | github.com/MoonshotAI/CombiBench |
 | `brualdi-ch11-20` — combibench-v1 benchmark obligation brualdi_ch11_20 | open | 4 | — | combibench-v1 benchmark suite | github.com/MoonshotAI/CombiBench |
-| `brualdi-ch11-5` — combibench-v1 benchmark obligation brualdi_ch11_5 | open | 4 | — | combibench-v1 benchmark suite | github.com/MoonshotAI/CombiBench |
 | `brualdi-ch11-59` — combibench-v1 benchmark obligation brualdi_ch11_59 | open | 4 | — | combibench-v1 benchmark suite | github.com/MoonshotAI/CombiBench |
 | `brualdi-ch12-34` — combibench-v1 benchmark obligation brualdi_ch12_34 | open | 4 | — | combibench-v1 benchmark suite | github.com/MoonshotAI/CombiBench |
 | `brualdi-ch12-62` — combibench-v1 benchmark obligation brualdi_ch12_62 | open | 4 | — | combibench-v1 benchmark suite | github.com/MoonshotAI/CombiBench |
@@ -440,6 +439,7 @@ The unsorry worklist: theorems that are **already proven but not yet in mathlib*
 | `brualdi-ch1-10` — combibench-v1 benchmark obligation brualdi_ch1_10 | proved | 4 | — | combibench-v1 benchmark suite | github.com/MoonshotAI/CombiBench |
 | `brualdi-ch1-16` — combibench-v1 benchmark obligation brualdi_ch1_16 | proved | 4 | — | combibench-v1 benchmark suite | github.com/MoonshotAI/CombiBench |
 | `brualdi-ch10-31` — combibench-v1 benchmark obligation brualdi_ch10_31 | proved | 4 | — | combibench-v1 benchmark suite | github.com/MoonshotAI/CombiBench |
+| `brualdi-ch11-5` — combibench-v1 benchmark obligation brualdi_ch11_5 | proved | 4 | — | combibench-v1 benchmark suite | github.com/MoonshotAI/CombiBench |
 | `brualdi-ch2-36` — combibench-v1 benchmark obligation brualdi_ch2_36 | proved | 4 | — | combibench-v1 benchmark suite | github.com/MoonshotAI/CombiBench |
 | `brualdi-ch3-4` — combibench-v1 benchmark obligation brualdi_ch3_4 | proved | 4 | — | combibench-v1 benchmark suite | github.com/MoonshotAI/CombiBench |
 | `brualdi-ch4-59` — combibench-v1 benchmark obligation brualdi_ch4_59 | proved | 4 | — | combibench-v1 benchmark suite | github.com/MoonshotAI/CombiBench |
