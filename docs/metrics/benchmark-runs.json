@@ -4,6 +4,17 @@
     "combibench-v1": [
       {
         "contributor": "mikeskim",
+        "ended": "2026-11-23T02:50:47Z",
+        "goal": "brualdi-ch11-5",
+        "model": "claude/fable",
+        "outcome": "proved",
+        "passed": true,
+        "run_id": "20261123t025047459040z-dafd79bf",
+        "solve_s": 34,
+        "verification": "kernel"
+      },
+      {
+        "contributor": "mikeskim",
         "ended": "2026-11-23T02:51:10Z",
         "goal": "brualdi-ch3-4",
         "model": "codex/gpt-6-astra",

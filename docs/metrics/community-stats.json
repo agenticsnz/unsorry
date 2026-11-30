@@ -162,27 +162,27 @@
     },
     {
       "attempt_yield": 1.0,
-      "attempts": 11,
+      "attempts": 12,
       "difficulty_points": 0,
       "failed_attempts": 0,
       "failures": 0,
-      "median_solve_s": 62,
+      "median_solve_s": 59,
       "p90_solve_s": 413,
       "run_success_rate": 1.0,
-      "runs": 11,
+      "runs": 12,
       "solver": "mikeskim",
-      "successes": 11,
-      "successes_per_recorded_hour": 19.79,
-      "total_solve_s": 2001,
+      "successes": 12,
+      "successes_per_recorded_hour": 21.229,
+      "total_solve_s": 2035,
       "verified_proofs": 0
     }
   ],
   "coverage": {
     "attributed_proofs": 4448,
     "historical_unknown_proofs": 309,
-    "proof_run_coverage": 0.0082,
-    "successful_proofs_with_run_telemetry": 39,
-    "terminal_runs": 412,
+    "proof_run_coverage": 0.0084,
+    "successful_proofs_with_run_telemetry": 40,
+    "terminal_runs": 413,
     "verified_proofs": 4757
   },
   "credit": {
@@ -755,17 +755,17 @@
     },
     {
       "attempt_yield": 1.0,
-      "attempts": 11,
+      "attempts": 12,
       "date": "2026-11-23",
       "failed_attempts": 0,
       "failures": 0,
-      "median_solve_s": 62,
+      "median_solve_s": 59,
       "p90_solve_s": 413,
       "run_success_rate": 1.0,
-      "runs": 11,
-      "successes": 11,
-      "successes_per_recorded_hour": 19.79,
-      "total_solve_s": 2001
+      "runs": 12,
+      "successes": 12,
+      "successes_per_recorded_hour": 21.229,
+      "total_solve_s": 2035
     },
     {
       "attempt_yield": 0.1667,
@@ -826,18 +826,18 @@
       "total_solve_s": 63224
     },
     {
-      "attempt_yield": 0.2022,
-      "attempts": 89,
+      "attempt_yield": 0.2111,
+      "attempts": 90,
       "difficulty": 4,
       "failed_attempts": 71,
       "failures": 40,
-      "median_solve_s": 809,
+      "median_solve_s": 778,
       "p90_solve_s": 5566,
-      "run_success_rate": 0.3103,
-      "runs": 58,
-      "successes": 18,
-      "successes_per_recorded_hour": 0.717,
-      "total_solve_s": 90376
+      "run_success_rate": 0.322,
+      "runs": 59,
+      "successes": 19,
+      "successes_per_recorded_hour": 0.757,
+      "total_solve_s": 90410
     },
     {
       "attempt_yield": 0.0,
@@ -856,18 +856,18 @@
   ],
   "effort": [
     {
-      "attempt_yield": 0.0819,
-      "attempts": 281,
+      "attempt_yield": 0.0851,
+      "attempts": 282,
       "effort": "high",
       "failed_attempts": 258,
       "failures": 258,
-      "median_solve_s": 566,
+      "median_solve_s": 562,
       "p90_solve_s": 1925,
-      "run_success_rate": 0.0819,
-      "runs": 281,
-      "successes": 23,
-      "successes_per_recorded_hour": 0.29,
-      "total_solve_s": 285354
+      "run_success_rate": 0.0851,
+      "runs": 282,
+      "successes": 24,
+      "successes_per_recorded_hour": 0.303,
+      "total_solve_s": 285388
     },
     {
       "attempt_yield": 0.0081,
@@ -5493,6 +5493,22 @@
       "difficulty": 4,
       "failed_attempts": 0,
       "failures": 0,
+      "goal": "brualdi-ch11-5",
+      "median_solve_s": 34,
+      "p90_solve_s": 34,
+      "run_success_rate": 1.0,
+      "runs": 1,
+      "status": "proved",
+      "successes": 1,
+      "successes_per_recorded_hour": 105.882,
+      "total_solve_s": 34
+    },
+    {
+      "attempt_yield": 1.0,
+      "attempts": 1,
+      "difficulty": 4,
+      "failed_attempts": 0,
+      "failures": 0,
       "goal": "brualdi-ch5-9",
       "median_solve_s": 21,
       "p90_solve_s": 21,
@@ -5821,19 +5837,19 @@
       "verified_proofs": 7
     },
     {
-      "attempt_yield": 0.6316,
-      "attempts": 19,
+      "attempt_yield": 0.65,
+      "attempts": 20,
       "failed_attempts": 7,
       "failures": 2,
-      "median_solve_s": 227,
+      "median_solve_s": 208,
       "p90_solve_s": 2115,
       "provider_model": "claude / fable",
-      "run_success_rate": 0.8571,
-      "runs": 14,
+      "run_success_rate": 0.8667,
+      "runs": 15,
       "solvers": 2,
-      "successes": 12,
-      "successes_per_recorded_hour": 6.319,
-      "total_solve_s": 6836,
+      "successes": 13,
+      "successes_per_recorded_hour": 6.812,
+      "total_solve_s": 6870,
       "verified_proofs": 5
     },
     {
@@ -5984,20 +6000,20 @@
   "outcome_counts": {
     "decomposed": 35,
     "failed": 338,
-    "proved": 39
+    "proved": 40
   },
   "outcomes": {
-    "attempt_yield": 0.071,
-    "attempts": 549,
+    "attempt_yield": 0.0727,
+    "attempts": 550,
     "failed_attempts": 510,
     "failures": 373,
     "median_solve_s": 513,
     "p90_solve_s": 1928,
-    "run_success_rate": 0.0947,
-    "runs": 412,
-    "successes": 39,
-    "successes_per_recorded_hour": 0.323,
-    "total_solve_s": 434540
+    "run_success_rate": 0.0969,
+    "runs": 413,
+    "successes": 40,
+    "successes_per_recorded_hour": 0.331,
+    "total_solve_s": 434574
   },
   "queue": {
     "difficulty_counts": {
@@ -6013,8 +6029,8 @@
       "archived": 4747,
       "blocked": 16,
       "flagged": 2,
-      "open": 215,
-      "proved": 37,
+      "open": 214,
+      "proved": 38,
       "translated": 9
     }
   },
@@ -6188,6 +6204,20 @@
       "solver": "mikeskim"
     },
     {
+      "agent": "claude-brualdi-01",
+      "attempts": 1,
+      "difficulty": 4,
+      "effort": "high",
+      "ended": "2026-11-23T02:50:47Z",
+      "goal": "brualdi-ch11-5",
+      "id": "20261123t025047459040z-dafd79bf",
+      "model": "fable",
+      "outcome": "proved",
+      "provider": "claude",
+      "solve_s": 34,
+      "solver": "mikeskim"
+    },
+    {
       "agent": "xie-huashuotx-6c7f",
       "attempts": 2,
       "difficulty": 1,
@@ -6283,20 +6313,6 @@
       "outcome": "proved",
       "provider": "claude",
       "solve_s": 255,
-      "solver": "cgbarlow"
-    },
-    {
-      "agent": "e65e194c4579-7e63",
-      "attempts": 1,
-      "difficulty": 1,
-      "effort": "high",
-      "ended": "2026-07-29T01:48:44Z",
-      "goal": "aime-1983-p9-s1",
-      "id": "20260729t014844016100z-308e1503",
-      "model": "fable",
-      "outcome": "proved",
-      "provider": "claude",
-      "solve_s": 433,
       "solver": "cgbarlow"
     }
   ],

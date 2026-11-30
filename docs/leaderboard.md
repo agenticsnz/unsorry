@@ -4,28 +4,28 @@
 
 Verified output comes from active `library/index` records plus archived index records only after their active copy has been retired; append-only terminal-run telemetry comes from `proof-runs/`. Rates cover only logged runs and never guess historical failures from Git history. Timing is contributor-reported local proof plus verification time.
 
-**4757 verified proofs · 4448 attributed · 309 historical/unknown · 412 logged terminal runs.**
+**4757 verified proofs · 4448 attributed · 309 historical/unknown · 413 logged terminal runs.**
 
 ## Efficiency Baseline
 
 | Metric | Value |
 |--------|------:|
-| Successful terminal runs | 39 |
+| Successful terminal runs | 40 |
 | Failed terminal runs | 373 |
 | Decomposed after failure | 35 |
 | Failed without decomposition | 338 |
-| Run success rate | 9.5% |
-| Provider attempts | 549 |
+| Run success rate | 9.7% |
+| Provider attempts | 550 |
 | Failed attempts | 510 |
-| Attempt yield | 7.1% |
+| Attempt yield | 7.3% |
 | Recorded run time | 120h 42m |
 | Median / p90 run time | 8m 33s / 32m 8s |
-| Verified successes per recorded hour | 0.32 |
-| Proofs with run telemetry | 39 (0.8%) |
+| Verified successes per recorded hour | 0.33 |
+| Proofs with run telemetry | 40 (0.8%) |
 
 ## Work Queue
 
-**5026 goals · 4747 archived · 16 blocked · 2 flagged · 215 open · 37 proved · 9 translated.**
+**5026 goals · 4747 archived · 16 blocked · 2 flagged · 214 open · 38 proved · 9 translated.**
 
 ## Efficiency by Difficulty
 
@@ -34,7 +34,7 @@ Verified output comes from active `library/index` records plus archived index re
 | 1 | 176 | 17 | 9.7% | 239 | 9m 5s |
 | 2 | 109 | 1 | 0.9% | 125 | 6m 54s |
 | 3 | 67 | 3 | 4.5% | 73 | 9m 24s |
-| 4 | 58 | 18 | 31.0% | 71 | 13m 29s |
+| 4 | 59 | 19 | 32.2% | 71 | 12m 58s |
 | 5 | 2 | 0 | 0.0% | 2 | 31m 25s |
 
 ## Unresolved Effort
@@ -88,7 +88,7 @@ Git add-author attribution covers 4750 of 4757 proof index files. It is used onl
 | `codex / unknown` | 39 | 75 | 5.3% | 111 | 2 | 7m 35s | 0.35 |
 | `openai / leanstral-2603` | 21 | 201 | 0.0% | 205 | 1 | 6m 30s | 0.00 |
 | `gemini / gemini-3.1-pro-preview` | 7 | 2 | 0.0% | 6 | 1 | 10m 59s | 0.00 |
-| `claude / fable` | 5 | 14 | 85.7% | 7 | 2 | 3m 47s | 6.32 |
+| `claude / fable` | 5 | 15 | 86.7% | 7 | 2 | 3m 28s | 6.81 |
 | `manual / gpt-5.5` | 4 | 0 | — | 0 | 1 | — | — |
 | `claude / sonnet` | 2 | 1 | 100.0% | 1 | 2 | 25m 35s | 2.35 |
 | `llamacpp / goedel-prover-v2-8b` | 1 | 1 | 100.0% | 5 | 1 | 25m 0s | 2.40 |
@@ -115,6 +115,7 @@ Git add-author attribution covers 4750 of 4757 proof index files. It is used onl
 | `2026-11-23T02:51:47Z` | `brualdi-ch2-36` | [@mikeskim](https://github.com/mikeskim) | `claude / fable` | `proved` | 1 | 0 | 18s |
 | `2026-11-23T02:51:27Z` | `brualdi-ch6-21` | [@mikeskim](https://github.com/mikeskim) | `claude / fable` | `proved` | 1 | 0 | 38s |
 | `2026-11-23T02:51:10Z` | `brualdi-ch3-4` | [@mikeskim](https://github.com/mikeskim) | `codex / gpt-6-astra` | `proved` | 1 | 0 | 57s |
+| `2026-11-23T02:50:47Z` | `brualdi-ch11-5` | [@mikeskim](https://github.com/mikeskim) | `claude / fable` | `proved` | 1 | 0 | 34s |
 | `2026-11-01T01:41:16Z` | `putnam-1966-a6-s1` | [@xiejiamincyq](https://github.com/xiejiamincyq) | `claude / sonnet` | `proved` | 2 | 1 | 25m 35s |
 | `2026-07-29T21:11:11Z` | `aime-1990-p2` | [@cgbarlow](https://github.com/cgbarlow) | `claude / fable` | `proved` | 1 | 0 | 4m 25s |
 | `2026-07-29T21:06:15Z` | `aime-1988-p3` | [@cgbarlow](https://github.com/cgbarlow) | `claude / fable` | `failed` | 3 | 3 | 8m 29s |
@@ -122,7 +123,6 @@ Git add-author attribution covers 4750 of 4757 proof index files. It is used onl
 | `2026-07-29T06:48:20Z` | `amc12a-2008-p15` | [@cgbarlow](https://github.com/cgbarlow) | `claude / fable` | `proved` | 2 | 1 | 36m 19s |
 | `2026-07-29T05:20:23Z` | `amc12a-2003-p24` | [@cgbarlow](https://github.com/cgbarlow) | `claude / fable` | `proved` | 1 | 0 | 4m 6s |
 | `2026-07-29T02:09:26Z` | `aime-1983-p9` | [@cgbarlow](https://github.com/cgbarlow) | `claude / fable` | `proved` | 1 | 0 | 4m 15s |
-| `2026-07-29T01:48:44Z` | `aime-1983-p9-s1` | [@cgbarlow](https://github.com/cgbarlow) | `claude / fable` | `proved` | 1 | 0 | 7m 13s |
 
 ## Interpretation
 
