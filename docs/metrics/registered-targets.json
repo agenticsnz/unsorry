@@ -187,7 +187,7 @@
           "difficulty": 4,
           "id": "brualdi-ch3-4",
           "run_snippet": "./swarm/run.sh --goal brualdi-ch3-4",
-          "status": "open"
+          "status": "proved"
         },
         {
           "credit": "credited",
@@ -243,7 +243,7 @@
           "difficulty": 4,
           "id": "brualdi-ch6-21",
           "run_snippet": "./swarm/run.sh --goal brualdi-ch6-21",
-          "status": "open"
+          "status": "proved"
         },
         {
           "credit": "credited",
@@ -278,7 +278,7 @@
           "difficulty": 4,
           "id": "brualdi-ch8-30",
           "run_snippet": "./swarm/run.sh --goal brualdi-ch8-30",
-          "status": "open"
+          "status": "proved"
         },
         {
           "credit": "credited",
@@ -677,16 +677,16 @@
       "license": "MIT",
       "mathlib_pin": "f897ebcf72cd16f89ab4577d0c826cd14afaafc7",
       "pass_at": {},
-      "proved": 8,
+      "proved": 11,
       "run_snippet": "./swarm/run.sh --goal combibench-v1-suite",
       "stats": {
         "best_solve_s": 18,
         "contributors": 1,
         "failed_runs": 0,
-        "median_solve_s": 126,
+        "median_solve_s": 62,
         "success_rate": 1.0,
-        "successful_runs": 8,
-        "total_runs": 8,
+        "successful_runs": 11,
+        "total_runs": 11,
         "worst_solve_s": 778
       },
       "supplier": "MoonshotAI",
