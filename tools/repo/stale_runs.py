@@ -30,14 +30,25 @@ def _parse_iso(value: str) -> datetime:
     return datetime.fromisoformat(value.replace("Z", "+00:00"))
 
 
-def age_minutes(created_at: str, now: datetime) -> float:
-    return (now - _parse_iso(created_at)).total_seconds() / 60.0
+def age_minutes(timestamp: str, now: datetime) -> float:
+    return (now - _parse_iso(timestamp)).total_seconds() / 60.0
 
 
-def is_stale(status: str, created_at: str, now: datetime,
+def attempt_started_at(run: dict) -> str:
+    """When the run's *current attempt* started — the clock a staleness bar must use.
+
+    `createdAt` is fixed at the run's first creation, so a re-run attempt (or a
+    fork run approved days after it was opened) inherits the whole gap and reads
+    as a days-old zombie the moment it starts. `startedAt` (run_started_at) resets
+    on every attempt; fall back to `createdAt` only if gh omits it.
+    """
+    return run.get("startedAt") or run["createdAt"]
+
+
+def is_stale(status: str, started_at: str, now: datetime,
              in_progress_max: float, queued_max: float) -> bool:
     """Pure predicate: a run is stale when its age exceeds the per-status limit."""
-    age = age_minutes(created_at, now)
+    age = age_minutes(started_at, now)
     if status == "in_progress":
         return age > in_progress_max
     if status == "queued":
@@ -49,7 +60,7 @@ def _active_runs(workflow: str, repo: str | None) -> list[dict]:
     runs: list[dict] = []
     for status in ("in_progress", "queued"):
         cmd = ["gh", "run", "list", "--workflow", workflow, "--status", status,
-               "--limit", "200", "--json", "databaseId,createdAt,status"]
+               "--limit", "200", "--json", "databaseId,createdAt,startedAt,status"]
         if repo:
             cmd += ["--repo", repo]
         proc = subprocess.run(cmd, stdout=subprocess.PIPE, stderr=subprocess.PIPE,
@@ -99,11 +110,11 @@ def main(argv: list[str] | None = None) -> int:
 
     now = datetime.now(timezone.utc)
     stale = [r for r in _active_runs(args.workflow, args.repo)
-             if is_stale(r["status"], r["createdAt"], now,
+             if is_stale(r["status"], attempt_started_at(r), now,
                          args.in_progress_minutes, args.queued_minutes)]
     cancelled = 0
     for r in stale:
-        rid, age = r["databaseId"], age_minutes(r["createdAt"], now)
+        rid, age = r["databaseId"], age_minutes(attempt_started_at(r), now)
         if args.dry_run:
             print(f"would cancel {rid} ({r['status']}, {age:.0f}m)")
             continue

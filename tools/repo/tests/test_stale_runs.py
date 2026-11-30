@@ -51,3 +51,27 @@ def test_backlogged_queued_run_not_killed_by_default():
 
 def test_in_progress_zombie_caught_at_60():
     assert stale_runs.is_stale("in_progress", _ago(75), NOW, 60, 10_000_000) is True
+
+
+
+def test_rerun_attempt_aged_from_its_own_start_not_run_creation():
+    # A re-run (or a fork run approved days later) keeps the run's original
+    # createdAt, but its live attempt started minutes ago. Ageing it from
+    # createdAt reaps a healthy attempt within one sweep — observed on #7217,
+    # whose re-run was cancelled at "9861m" two minutes after it started.
+    run = {"createdAt": _ago(9861), "startedAt": _ago(2)}
+    assert stale_runs.attempt_started_at(run) == _ago(2)
+    assert stale_runs.is_stale("in_progress", stale_runs.attempt_started_at(run),
+                               NOW, 180, 10_000_000) is False
+
+
+def test_zombie_attempt_still_reaped_by_start_time():
+    run = {"createdAt": _ago(9861), "startedAt": _ago(240)}
+    assert stale_runs.is_stale("in_progress", stale_runs.attempt_started_at(run),
+                               NOW, 180, 10_000_000) is True
+
+
+def test_attempt_start_falls_back_to_created_at_without_started_at():
+    assert stale_runs.attempt_started_at({"createdAt": _ago(90)}) == _ago(90)
+    assert stale_runs.attempt_started_at(
+        {"createdAt": _ago(90), "startedAt": ""}) == _ago(90)
