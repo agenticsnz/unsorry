@@ -561,6 +561,36 @@
         ],
         "assigned_at": "2026-11-30T04:11:10Z"
       }
+    },
+    {
+      "provider_model": "llamacpp / goedel-prover-v2-8b",
+      "slug": "llamacpp-goedel-prover-v2-8b",
+      "pokemon": {
+        "name": "Abra",
+        "dex_id": 63,
+        "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/63.png",
+        "description": "Using its ability to read minds, it will identify impending danger and TELEPORT to safety."
+      },
+      "research": {
+        "classification": "open",
+        "publisher": "Goedel-LM (Princeton University)",
+        "country": "United States",
+        "parameter_size": "8B",
+        "license": "Apache 2.0",
+        "canonical_url": "https://huggingface.co/Goedel-LM/Goedel-Prover-V2-8B"
+      },
+      "profile": "Abra is a small psychic Pokémon with a powerful mind, and Goedel-Prover-V2-8B is a compact Qwen3-8B fine-tune that rivals much larger provers on Lean 4 benchmarks. It is the seed of the Alakazam line, a lightweight genius running locally under llama.cpp.",
+      "provenance": {
+        "assigned_by": "housekeeping",
+        "assigned_with": "claude / opus",
+        "contributor": "cgbarlow",
+        "sources": [
+          "https://huggingface.co/Goedel-LM/Goedel-Prover-V2-8B",
+          "https://arxiv.org/abs/2508.03613",
+          "https://github.com/Goedel-LM/Goedel-Prover-V2"
+        ],
+        "assigned_at": "2026-11-30T04:12:07Z"
+      }
     }
   ]
 }
