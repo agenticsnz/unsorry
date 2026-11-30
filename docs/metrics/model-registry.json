@@ -501,6 +501,36 @@
         ],
         "assigned_at": "2026-11-30T04:09:17Z"
       }
+    },
+    {
+      "provider_model": "gemini / unknown",
+      "slug": "gemini-unknown",
+      "pokemon": {
+        "name": "Girafarig",
+        "dex_id": 203,
+        "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/203.png",
+        "description": "Its tail has a small brain of its own. Beware! If you get close, it may react to your scent and bite."
+      },
+      "research": {
+        "classification": "closed",
+        "publisher": "Google DeepMind",
+        "country": "United States",
+        "parameter_size": "undisclosed",
+        "license": "Proprietary (Google terms of service)",
+        "canonical_url": "https://deepmind.google/technologies/gemini/"
+      },
+      "profile": "Gemini means \"twins\", and Girafarig is a two-headed Psychic Pokémon, which suits a model built to handle text, images, audio and more together. Its palindrome name fits a model whose version and size are not disclosed.",
+      "provenance": {
+        "assigned_by": "housekeeping",
+        "assigned_with": "claude / opus",
+        "contributor": "cgbarlow",
+        "sources": [
+          "https://arxiv.org/html/2312.11805v5",
+          "https://deepmind.google/technologies/gemini/",
+          "https://nhimg.org/google-gemini-llm-models-guide"
+        ],
+        "assigned_at": "2026-11-30T04:10:11Z"
+      }
     }
   ]
 }
