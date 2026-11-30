@@ -471,6 +471,36 @@
         ],
         "assigned_at": "2026-06-25T04:31:13Z"
       }
+    },
+    {
+      "provider_model": "claude / fable",
+      "slug": "claude-fable",
+      "pokemon": {
+        "name": "Lugia",
+        "dex_id": 249,
+        "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/249.png",
+        "description": "It is said that it quietly spends its time deep at the bottom of the sea because its powers are too strong."
+      },
+      "research": {
+        "classification": "closed",
+        "publisher": "Anthropic",
+        "country": "United States",
+        "parameter_size": "undisclosed",
+        "license": "Proprietary (Anthropic commercial terms)",
+        "canonical_url": "https://www.anthropic.com/claude/fable"
+      },
+      "profile": "Lugia is a legendary guardian said to hold back its enormous power, and Fable is the public, safeguarded release of Anthropic's Mythos-class model. It pairs top-tier strength in engineering, mathematics and robotics with deliberate restraint.",
+      "provenance": {
+        "assigned_by": "housekeeping",
+        "assigned_with": "claude / opus",
+        "contributor": "cgbarlow",
+        "sources": [
+          "https://www.anthropic.com/claude/fable",
+          "https://platform.claude.com/docs/en/about-claude/models/introducing-claude-fable-5-and-claude-mythos-5",
+          "https://www.cnbc.com/2026/11/09/anthropic-claude-fable-5-2-mythos-5-2.html"
+        ],
+        "assigned_at": "2026-11-30T04:09:17Z"
+      }
     }
   ]
 }
