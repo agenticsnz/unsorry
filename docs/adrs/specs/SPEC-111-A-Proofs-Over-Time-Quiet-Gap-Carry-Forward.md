@@ -29,7 +29,7 @@ activity and carrying the line flat to it. This spec is the contract.
 - The last-point circle, its count label, and the solid data polyline stay at the
   real last proof — the carry-forward never raises the count.
 - Subtitle: `{total} cumulative kernel-verified proofs · {merged, hourly|solved, daily}`,
-  plus `· last proof {%b %d %H:00} UTC` for the merge series.
+  plus `· last proof {last_proof:%b %d %H:00} UTC` for the merge series.
 
 ## 3. Determinism (the binding constraint)
 
