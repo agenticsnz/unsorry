@@ -3,7 +3,7 @@
 ⟦Ω:Goal⟧{
   id≜algebra-sqineq-2at2pclta2c2p41pc
   phase≜prove
-  status≜open
+  status≜proved
   difficulty≜4
 }
 ⟦Σ:Source⟧{
@@ -14,7 +14,7 @@
 }
 ⟦Λ:Artifact⟧{
   lean≜goals/algebra-sqineq-2at2pclta2c2p41pc.lean
-  sha≜∅
+  sha≜d7e9c029a9d1ee531b2b85bccc9ecbfb86dc0c7f23cdc72bb84dedefa3f7d63a
   aff≜-20
 }
 ⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩
