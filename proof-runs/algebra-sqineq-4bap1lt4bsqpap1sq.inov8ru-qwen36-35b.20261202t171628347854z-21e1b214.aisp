@@ -1,0 +1,8 @@
+𝔸5.1.run.algebra-sqineq-4bap1lt4bsqpap1sq.inov8ru-qwen36-35b.20261202t171628347854z-21e1b214@2026-12-02
+γ≔unsorry.proof.run
+⟦Ω:Run⟧{id≜20261202t171628347854z-21e1b214; goal≜algebra-sqineq-4bap1lt4bsqpap1sq; agent≜inov8ru-qwen36-35b; outcome≜proved}
+⟦Π:Provenance⟧{solver≜inov8ru; provider≜llamacpp; model≜unsloth/Qwen3.6-35B-A3B-UD-Q4_K_M}
+⟦Γ:Goal⟧{goal≜algebra-sqineq-4bap1lt4bsqpap1sq}
+⟦Λ:Metrics⟧{attempts≜1; solve_s≜31; ended≜2026-12-02T17:16:28Z}
+⟦Σ:Artifact⟧{sha≜a56779a7d0b05b6ad4578dab7efcde8638f7daebdaa0c496000e8d37058c0894}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩
