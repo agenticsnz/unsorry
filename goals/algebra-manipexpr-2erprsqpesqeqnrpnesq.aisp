@@ -3,7 +3,7 @@
 ⟦Ω:Goal⟧{
   id≜algebra-manipexpr-2erprsqpesqeqnrpnesq
   phase≜prove
-  status≜open
+  status≜proved
   difficulty≜4
 }
 ⟦Σ:Source⟧{
@@ -14,7 +14,7 @@
 }
 ⟦Λ:Artifact⟧{
   lean≜goals/algebra-manipexpr-2erprsqpesqeqnrpnesq.lean
-  sha≜∅
+  sha≜e4b18df533e9bf98b04544b8329b2127c881ac01d9fa0720d156761b4e1596b1
   aff≜-20
 }
 ⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩
