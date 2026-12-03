@@ -1,0 +1,1 @@
+The fork auto-merge enabler now arms fork prove PRs for benchmark goals, whose proofs land in `targets/<suite>/_verify/library/` (ADR-119). Before this, every fork benchmark proof stranded with green gates until merged by hand, and the backlog paused the queue dispatcher. A suite's pin, lake config and goal statements stay excluded, and no path containing `..` is ever admitted.

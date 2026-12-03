@@ -5,7 +5,9 @@ write access to the upstream. This selector, run by the `fork-automerge-enabler`
 workflow with the admin `REFRESH_TOKEN`, picks the open PRs the upstream may
 safely arm: a **cross-repository** PR whose title is a `prove(<goal>):` title
 (ADR-026), whose diff touches **only** the proof allow-paths (`library/`,
-`goals/`, `proof-runs/` — never the gates, harness, or workflows), and that does
+`goals/`, `proof-runs/`, `backlog/`, and a benchmark suite's
+`targets/<suite>/_verify/library/{Unsorry/<X>.lean,index/<sha>.aisp}` per ADR-119
+— never the gates, harness, workflows, or a suite's pin), and that does
 not already have auto-merge armed. GitHub still blocks the merge until Gate A and
 Gate B are green; this only *arms* it (ADR-005). Soundness is never trusted from
 the fork — Gate A re-verifies every PR on the kernel.
@@ -37,6 +39,18 @@ PROVE_TITLE_RE = re.compile(r"^prove\([^)]+\):")
 #: also guards them; this is defence in depth).
 ALLOW_PREFIXES = ("library/", "goals/", "proof-runs/", "backlog/")
 
+#: ADR-119: a BENCHMARK-goal proof is built in its suite's `_verify` project
+#: (ADR-099/ADR-116), so its module and index entry land under
+#: `targets/<suite>/_verify/library/` instead of top-level `library/`. Only those
+#: two exact shapes are proof paths — a flat `Unsorry/<Name>.lean` module and a
+#: content-addressed `index/<sha256>.aisp` entry. Everything else under
+#: `targets/` (the suite's lakefile, manifest, toolchain pin, goal statements,
+#: suite metadata) stays CODEOWNERS-gated and is never armed by this automation.
+SUITE_PROOF_RE = re.compile(
+    r"^targets/[A-Za-z0-9][A-Za-z0-9._-]*/_verify/library/"
+    r"(?:Unsorry/[A-Za-z0-9_]+\.lean|index/[0-9a-f]{64}\.aisp)$"
+)
+
 
 def _paths(pr: dict) -> list[str]:
     """The changed file paths of a PR (gh returns files as {path, additions, …})."""
@@ -49,11 +63,18 @@ def _paths(pr: dict) -> list[str]:
     return out
 
 
-def within_allow(paths: list[str], allow_prefixes=ALLOW_PREFIXES) -> bool:
-    """True iff every path starts with an allowed prefix (and there is ≥1 path)."""
-    return bool(paths) and all(
-        any(p.startswith(prefix) for prefix in allow_prefixes) for p in paths
+def _allowed(path: str, allow_prefixes) -> bool:
+    """A proof path: an allow-prefix, or a benchmark-suite proof path (ADR-119)."""
+    if ".." in path.split("/"):
+        return False  # never a traversal, whatever the prefix
+    return any(path.startswith(prefix) for prefix in allow_prefixes) or bool(
+        SUITE_PROOF_RE.match(path)
     )
+
+
+def within_allow(paths: list[str], allow_prefixes=ALLOW_PREFIXES) -> bool:
+    """True iff every path is a proof path (and there is ≥1 path)."""
+    return bool(paths) and all(_allowed(p, allow_prefixes) for p in paths)
 
 
 def is_admissible(pr: dict, allow_prefixes=ALLOW_PREFIXES) -> bool:
