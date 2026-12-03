@@ -3,7 +3,7 @@
 ⟦Ω:Goal⟧{
   id≜algebra-sqineq-36azm9asqle36zsq
   phase≜prove
-  status≜open
+  status≜proved
   difficulty≜4
 }
 ⟦Σ:Source⟧{
@@ -14,7 +14,7 @@
 }
 ⟦Λ:Artifact⟧{
   lean≜goals/algebra-sqineq-36azm9asqle36zsq.lean
-  sha≜∅
+  sha≜54a5c1b3ba546feae4b65152b4f1125342ed22cd441b3ecded15d15f3158114f
   aff≜-20
 }
 ⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩
