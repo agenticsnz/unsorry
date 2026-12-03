@@ -3,7 +3,7 @@
 ⟦Ω:Goal⟧{
   id≜algebra-2rootspoly-apatapbeq2asqp2ab
   phase≜prove
-  status≜open
+  status≜proved
   difficulty≜4
 }
 ⟦Σ:Source⟧{
@@ -14,7 +14,7 @@
 }
 ⟦Λ:Artifact⟧{
   lean≜goals/algebra-2rootspoly-apatapbeq2asqp2ab.lean
-  sha≜∅
+  sha≜895d0b8a8309bc2ca20ba44756ade5e4b836d857cfd41202b9578a52454871e8
   aff≜-20
 }
 ⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩
