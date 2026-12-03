@@ -3,7 +3,7 @@
 ⟦Ω:Goal⟧{
   id≜aime-1988-p4
   phase≜prove
-  status≜open
+  status≜proved
   difficulty≜4
 }
 ⟦Σ:Source⟧{
@@ -14,7 +14,7 @@
 }
 ⟦Λ:Artifact⟧{
   lean≜goals/aime-1988-p4.lean
-  sha≜∅
-  aff≜-20
+  sha≜0e250fbf4d6a985553cbd615b9352e5c543a411018889f0601fae4749bd9302e
+  aff≜-19
 }
 ⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩
