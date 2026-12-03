@@ -70,6 +70,50 @@ def test_proof_tree_paths_allowed():
     assert fa.is_admissible(_pr(files=files))
 
 
+SHA = "69d8d028a206c30172ab3c4a5368aea50dc9b98c06dc23eb5a0e63dc8bdf6eed"
+
+
+def test_benchmark_suite_proof_paths_allowed():
+    # ADR-119: a benchmark-goal proof lands in its suite's `_verify` library
+    # (ADR-099/ADR-116), not top-level `library/` — the exact shape of #7281.
+    files = [
+        {"path": "goals/aime-1984-p15.aisp"},
+        {"path": "proof-runs/aime-1984-p15.alice.20261202t092400569766z-9f1b8b7a.aisp"},
+        {"path": "targets/minif2f-v1/_verify/library/Unsorry/Aime1984P15.lean"},
+        {"path": f"targets/minif2f-v1/_verify/library/index/{SHA}.aisp"},
+    ]
+    assert fa.is_admissible(_pr(files=files))
+
+
+def test_benchmark_suite_trust_surfaces_excluded():
+    # ADR-119: only the suite's proof module + index entry are proof paths. The
+    # suite's pin, lake config, statements and anything else under targets/ stay
+    # CODEOWNERS-gated and are never armed by the enabler.
+    for bad in (
+        "targets/minif2f-v1/_verify/lakefile.toml",
+        "targets/minif2f-v1/_verify/lake-manifest.json",
+        "targets/minif2f-v1/_verify/lean-toolchain",
+        "targets/minif2f-v1/goals/aime-1984-p15.lean",
+        "targets/minif2f-v1/goals/aime-1984-p15.aisp",
+        "targets/minif2f-v1/suite.aisp",
+        "targets/minif2f-v1/_verify/library/Unsorry.lean",
+        "targets/minif2f-v1/_verify/library/Unsorry/Sub/Deep.lean",
+        "targets/minif2f-v1/_verify/library/Unsorry/Aime1984P15.olean",
+        "targets/minif2f-v1/_verify/library/index/not-a-sha.aisp",
+        "targets/minif2f-v1/_verify/library/index/../../lakefile.toml",
+        "targets/_verify/library/Unsorry/X.lean",
+    ):
+        files = [{"path": "targets/minif2f-v1/_verify/library/Unsorry/G.lean"}, {"path": bad}]
+        assert not fa.is_admissible(_pr(files=files)), bad
+
+
+def test_benchmark_proof_paths_require_prove_title_and_fork():
+    files = [{"path": "targets/putnam-v1/_verify/library/Unsorry/Putnam1966A6.lean"}]
+    assert fa.is_admissible(_pr(files=files))
+    assert not fa.is_admissible(_pr(files=files, title="chore: x"))
+    assert not fa.is_admissible(_pr(files=files, cross=False))
+
+
 def test_empty_files_fail_closed():
     # A diff we cannot see is never armed.
     assert not fa.is_admissible(_pr(files=[]))
@@ -106,3 +150,9 @@ def test_cli_bad_json_is_empty(monkeypatch):
 
 def test_cli_usage_without_subcommand():
     assert fa.main([]) == 2
+
+
+def test_path_traversal_excluded_even_under_allow_prefix():
+    # A `..` segment must never let a diff escape the proof paths via a prefix.
+    for bad in ("library/../swarm/agent.sh", "goals/../.github/workflows/gate-a.yml"):
+        assert not fa.is_admissible(_pr(files=[{"path": bad}])), bad

@@ -119,6 +119,11 @@ This workflow is the only **new upstream** surface; it is CODEOWNERS-owned
 > arming job) + `tools/repo/fork_automerge.py` (the pure, unit-tested admissibility
 > selector: cross-repo, `prove(...)` title, proof-allow-paths only, not already
 > armed; fail-closed on an unseen diff). Governor parity is the per-run `--limit`.
+>
+> **Amended by [ADR-119](../ADR-119-Fork-Enabler-Arms-Benchmark-Suite-Proof-Paths.md):** a
+> benchmark-suite proof's module and index entry
+> (`targets/<suite>/_verify/library/{Unsorry/<X>.lean,index/<sha>.aisp}`) are proof paths too;
+> the rest of `targets/` stays inadmissible. Paths with a `..` segment are never admissible.
 
 ## 7. Solver credit
 
