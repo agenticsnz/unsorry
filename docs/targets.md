@@ -4,13 +4,11 @@
 
 The unsorry worklist: theorems that are **already proven but not yet in mathlib**, vetted for absence and stated in Lean, waiting for an agent or a human to prove them. Claim one, open a PR, let the gates decide (see [Running an agent](../README.md#running-an-agent) and [ADR-012](adrs/ADR-012-Backlog-Sourcing.md)).
 
-**197 open · 4801 proved · 5016 total prove-goals.**
+**166 open · 4832 proved · 5016 total prove-goals.**
 
 | Goal | Status | Diff | Upstream | Source | Reference |
 |------|--------|:----:|----------|--------|-----------|
-| `aime-1984-p15` — minif2f-v1 benchmark obligation aime_1984_p15 | open | 4 | — | minif2f-v1 benchmark suite | github.com/yangky11/miniF2F-lean4 |
 | `aime-1987-p8` — minif2f-v1 benchmark obligation aime_1987_p8 | open | 4 | — | minif2f-v1 benchmark suite | github.com/yangky11/miniF2F-lean4 |
-| `aime-1988-p4` — minif2f-v1 benchmark obligation aime_1988_p4 | open | 4 | — | minif2f-v1 benchmark suite | github.com/yangky11/miniF2F-lean4 |
 | `aime-1991-p1` — minif2f-v1 benchmark obligation aime_1991_p1 | open | 4 | — | minif2f-v1 benchmark suite | github.com/yangky11/miniF2F-lean4 |
 | `aime-1991-p6` — minif2f-v1 benchmark obligation aime_1991_p6 | open | 4 | — | minif2f-v1 benchmark suite | github.com/yangky11/miniF2F-lean4 |
 | `aime-1994-p4` — minif2f-v1 benchmark obligation aime_1994_p4 | open | 4 | — | minif2f-v1 benchmark suite | github.com/yangky11/miniF2F-lean4 |
@@ -19,9 +17,7 @@ The unsorry worklist: theorems that are **already proven but not yet in mathlib*
 | `aimei-2000-p7` — minif2f-v1 benchmark obligation aimeI_2000_p7 | open | 4 | — | minif2f-v1 benchmark suite | github.com/yangky11/miniF2F-lean4 |
 | `aimeii-2001-p3` — minif2f-v1 benchmark obligation aimeII_2001_p3 | open | 4 | — | minif2f-v1 benchmark suite | github.com/yangky11/miniF2F-lean4 |
 | `aimeii-2020-p6` — minif2f-v1 benchmark obligation aimeII_2020_p6 | open | 4 | — | minif2f-v1 benchmark suite | github.com/yangky11/miniF2F-lean4 |
-| `algebra-2complexrootspoly-xsqp49eqxp7itxpn7i` — minif2f-v1 benchmark obligation algebra_2complexrootspoly_xsqp49eqxp7itxpn7i | open | 4 | — | minif2f-v1 benchmark suite | github.com/yangky11/miniF2F-lean4 |
 | `algebra-2rootsintpoly-am10tap11eqasqpam110` — minif2f-v1 benchmark obligation algebra_2rootsintpoly_am10tap11eqasqpam110 | open | 4 | — | minif2f-v1 benchmark suite | github.com/yangky11/miniF2F-lean4 |
-| `algebra-2rootspoly-apatapbeq2asqp2ab` — minif2f-v1 benchmark obligation algebra_2rootspoly_apatapbeq2asqp2ab | open | 4 | — | minif2f-v1 benchmark suite | github.com/yangky11/miniF2F-lean4 |
 | `algebra-2varlineareq-xpeeq7-2xpeeq3-eeq11-xeqn4` — minif2f-v1 benchmark obligation algebra_2varlineareq_xpeeq7_2xpeeq3_eeq11_xeqn4 | open | 4 | — | minif2f-v1 benchmark suite | github.com/yangky11/miniF2F-lean4 |
 | `algebra-3rootspoly-amdtamctambeqnasqmbpctapcbtdpasqmbpctapcbta` — minif2f-v1 benchmark obligation algebra_3rootspoly_amdtamctambeqnasqmbpctapcbtdpasqmbpctapcbta | open | 4 | — | minif2f-v1 benchmark suite | github.com/yangky11/miniF2F-lean4 |
 | `algebra-amgm-faxinrrp2msqrt2geq2mxm1div2x` — minif2f-v1 benchmark obligation algebra_amgm_faxinrrp2msqrt2geq2mxm1div2x | open | 4 | — | minif2f-v1 benchmark suite | github.com/yangky11/miniF2F-lean4 |
@@ -29,18 +25,12 @@ The unsorry worklist: theorems that are **already proven but not yet in mathlib*
 | `algebra-amgm-sumasqdivbsqgeqsumbdiva` — minif2f-v1 benchmark obligation algebra_amgm_sumasqdivbsqgeqsumbdiva | open | 4 | — | minif2f-v1 benchmark suite | github.com/yangky11/miniF2F-lean4 |
 | `algebra-apb4leq8ta4pb4` — minif2f-v1 benchmark obligation algebra_apb4leq8ta4pb4 | open | 4 | — | minif2f-v1 benchmark suite | github.com/yangky11/miniF2F-lean4 |
 | `algebra-binomnegdiscrineq-10alt28asqp1` — minif2f-v1 benchmark obligation algebra_binomnegdiscrineq_10alt28asqp1 | open | 4 | — | minif2f-v1 benchmark suite | github.com/yangky11/miniF2F-lean4 |
-| `algebra-manipexpr-2erprsqpesqeqnrpnesq` — minif2f-v1 benchmark obligation algebra_manipexpr_2erprsqpesqeqnrpnesq | open | 4 | — | minif2f-v1 benchmark suite | github.com/yangky11/miniF2F-lean4 |
 | `algebra-manipexpr-apbeq2cceqiacpbceqm2` — minif2f-v1 benchmark obligation algebra_manipexpr_apbeq2cceqiacpbceqm2 | open | 4 | — | minif2f-v1 benchmark suite | github.com/yangky11/miniF2F-lean4 |
-| `algebra-sqineq-2at2pclta2c2p41pc` — minif2f-v1 benchmark obligation algebra_sqineq_2at2pclta2c2p41pc | open | 4 | — | minif2f-v1 benchmark suite | github.com/yangky11/miniF2F-lean4 |
 | `algebra-sqineq-2unitcircatblt1` — minif2f-v1 benchmark obligation algebra_sqineq_2unitcircatblt1 | open | 4 | — | minif2f-v1 benchmark suite | github.com/yangky11/miniF2F-lean4 |
-| `algebra-sqineq-36azm9asqle36zsq` — minif2f-v1 benchmark obligation algebra_sqineq_36azm9asqle36zsq | open | 4 | — | minif2f-v1 benchmark suite | github.com/yangky11/miniF2F-lean4 |
-| `algebra-sqineq-4bap1lt4bsqpap1sq` — minif2f-v1 benchmark obligation algebra_sqineq_4bap1lt4bsqpap1sq | open | 4 | — | minif2f-v1 benchmark suite | github.com/yangky11/miniF2F-lean4 |
 | `algebra-xmysqpymzsqpzmxsqeqxyz-xpypzp6dvdx3y3z3` — minif2f-v1 benchmark obligation algebra_xmysqpymzsqpzmxsqeqxyz_xpypzp6dvdx3y3z3 | open | 4 | — | minif2f-v1 benchmark suite | github.com/yangky11/miniF2F-lean4 |
 | `amc12-2000-p11` — minif2f-v1 benchmark obligation amc12_2000_p11 | open | 4 | — | minif2f-v1 benchmark suite | github.com/yangky11/miniF2F-lean4 |
 | `amc12-2000-p15` — minif2f-v1 benchmark obligation amc12_2000_p15 | open | 4 | — | minif2f-v1 benchmark suite | github.com/yangky11/miniF2F-lean4 |
-| `amc12-2000-p5` — minif2f-v1 benchmark obligation amc12_2000_p5 | open | 4 | — | minif2f-v1 benchmark suite | github.com/yangky11/miniF2F-lean4 |
 | `amc12-2001-p2` — minif2f-v1 benchmark obligation amc12_2001_p2 | open | 4 | — | minif2f-v1 benchmark suite | github.com/yangky11/miniF2F-lean4 |
-| `amc12-2001-p9` — minif2f-v1 benchmark obligation amc12_2001_p9 | open | 4 | — | minif2f-v1 benchmark suite | github.com/yangky11/miniF2F-lean4 |
 | `amc12a-2002-p1` — minif2f-v1 benchmark obligation amc12a_2002_p1 | open | 4 | — | minif2f-v1 benchmark suite | github.com/yangky11/miniF2F-lean4 |
 | `amc12a-2002-p12` — minif2f-v1 benchmark obligation amc12a_2002_p12 | open | 4 | — | minif2f-v1 benchmark suite | github.com/yangky11/miniF2F-lean4 |
 | `amc12a-2002-p21` — minif2f-v1 benchmark obligation amc12a_2002_p21 | open | 4 | — | minif2f-v1 benchmark suite | github.com/yangky11/miniF2F-lean4 |
@@ -104,15 +94,12 @@ The unsorry worklist: theorems that are **already proven but not yet in mathlib*
 | `imo2025p5` — imo-v1 benchmark obligation IMO2025P5 | open | 4 | — | imo-v1 benchmark suite | github.com/jsm28/IMOLean |
 | `imo2025p6` — imo-v1 benchmark obligation IMO2025P6 | open | 4 | — | imo-v1 benchmark suite | github.com/jsm28/IMOLean |
 | `putnam-1962-a1-s1` — putnam-1962-a1-s1 | open | 1 | — | — | — |
-| `putnam-1962-a1-s2-s1` — putnam-1962-a1-s2-s1 | open | 1 | — | — | — |
 | `putnam-1962-a1-s2-s2` — putnam-1962-a1-s2-s2 | open | 1 | — | — | — |
 | `putnam-1962-a1-s2-s3` — putnam-1962-a1-s2-s3 | open | 1 | — | — | — |
 | `putnam-1962-a1-s3` — putnam-1962-a1-s3 | open | 1 | — | — | — |
 | `putnam-1962-a2` — putnam-v1 benchmark obligation putnam_1962_a2 | open | 4 | — | putnam-v1 benchmark suite | - **Absence:** imported benchmark statement (absent from the library) |
 | `putnam-1962-a3` — putnam-v1 benchmark obligation putnam_1962_a3 | open | 4 | — | putnam-v1 benchmark suite | - **Absence:** imported benchmark statement (absent from the library) |
 | `putnam-1962-a4` — putnam-v1 benchmark obligation putnam_1962_a4 | open | 4 | — | putnam-v1 benchmark suite | - **Absence:** imported benchmark statement (absent from the library) |
-| `putnam-1962-a6` — putnam-v1 benchmark obligation putnam_1962_a6 | open | 4 | — | putnam-v1 benchmark suite | - **Absence:** imported benchmark statement (absent from the library) |
-| `putnam-1962-b1` — putnam-v1 benchmark obligation putnam_1962_b1 | open | 4 | — | putnam-v1 benchmark suite | - **Absence:** imported benchmark statement (absent from the library) |
 | `putnam-1962-b5-s4` — putnam-1962-b5-s4 | open | 1 | — | — | — |
 | `putnam-1962-b6` — putnam-v1 benchmark obligation putnam_1962_b6 | open | 4 | — | putnam-v1 benchmark suite | - **Absence:** imported benchmark statement (absent from the library) |
 | `putnam-1963-a2` — putnam-v1 benchmark obligation putnam_1963_a2 | open | 4 | — | putnam-v1 benchmark suite | - **Absence:** imported benchmark statement (absent from the library) |
@@ -129,47 +116,35 @@ The unsorry worklist: theorems that are **already proven but not yet in mathlib*
 | `putnam-1964-a5` — putnam-v1 benchmark obligation putnam_1964_a5 | open | 4 | — | putnam-v1 benchmark suite | - **Absence:** imported benchmark statement (absent from the library) |
 | `putnam-1964-a6` — putnam-v1 benchmark obligation putnam_1964_a6 | open | 4 | — | putnam-v1 benchmark suite | - **Absence:** imported benchmark statement (absent from the library) |
 | `putnam-1964-b1` — putnam-v1 benchmark obligation putnam_1964_b1 | open | 4 | — | putnam-v1 benchmark suite | - **Absence:** imported benchmark statement (absent from the library) |
-| `putnam-1964-b2` — putnam-v1 benchmark obligation putnam_1964_b2 | open | 4 | — | putnam-v1 benchmark suite | - **Absence:** imported benchmark statement (absent from the library) |
 | `putnam-1964-b3` — putnam-v1 benchmark obligation putnam_1964_b3 | open | 4 | — | putnam-v1 benchmark suite | - **Absence:** imported benchmark statement (absent from the library) |
 | `putnam-1964-b4` — putnam-v1 benchmark obligation putnam_1964_b4 | open | 4 | — | putnam-v1 benchmark suite | github.com/trishullab/PutnamBench |
 | `putnam-1964-b5` — putnam-v1 benchmark obligation putnam_1964_b5 | open | 4 | — | putnam-v1 benchmark suite | - **Absence:** imported benchmark statement (absent from the library) |
 | `putnam-1964-b6` — putnam-v1 benchmark obligation putnam_1964_b6 | open | 4 | — | putnam-v1 benchmark suite | - **Absence:** imported benchmark statement (absent from the library) |
 | `putnam-1965-a2` — putnam-v1 benchmark obligation putnam_1965_a2 | open | 4 | — | putnam-v1 benchmark suite | - **Absence:** imported benchmark statement (absent from the library) |
 | `putnam-1965-a3` — putnam-v1 benchmark obligation putnam_1965_a3 | open | 4 | — | putnam-v1 benchmark suite | - **Absence:** imported benchmark statement (absent from the library) |
-| `putnam-1965-a4` — putnam-v1 benchmark obligation putnam_1965_a4 | open | 4 | — | putnam-v1 benchmark suite | - **Absence:** imported benchmark statement (absent from the library) |
 | `putnam-1965-a5` — putnam-v1 benchmark obligation putnam_1965_a5 | open | 4 | — | putnam-v1 benchmark suite | github.com/trishullab/PutnamBench |
-| `putnam-1965-a6` — putnam-v1 benchmark obligation putnam_1965_a6 | open | 4 | — | putnam-v1 benchmark suite | - **Absence:** imported benchmark statement (absent from the library) |
 | `putnam-1965-b1` — putnam-v1 benchmark obligation putnam_1965_b1 | open | 4 | — | putnam-v1 benchmark suite | - **Absence:** imported benchmark statement (absent from the library) |
-| `putnam-1965-b2` — putnam-v1 benchmark obligation putnam_1965_b2 | open | 4 | — | putnam-v1 benchmark suite | - **Absence:** imported benchmark statement (absent from the library) |
-| `putnam-1965-b3` — putnam-v1 benchmark obligation putnam_1965_b3 | open | 4 | — | putnam-v1 benchmark suite | - **Absence:** imported benchmark statement (absent from the library) |
 | `putnam-1965-b4` — putnam-v1 benchmark obligation putnam_1965_b4 | open | 4 | — | putnam-v1 benchmark suite | - **Absence:** imported benchmark statement (absent from the library) |
 | `putnam-1965-b6-s1` — putnam-1965-b6-s1 | open | 1 | — | — | — |
 | `putnam-1965-b6-s2` — putnam-1965-b6-s2 | open | 1 | — | — | — |
 | `putnam-1965-b6-s3` — putnam-1965-b6-s3 | open | 1 | — | — | — |
 | `putnam-1965-b6-s4-s1` — putnam-1965-b6-s4-s1 | open | 1 | — | — | — |
-| `putnam-1965-b6-s4-s2` — putnam-1965-b6-s4-s2 | open | 1 | — | — | — |
 | `putnam-1965-b6-s4-s3` — putnam-1965-b6-s4-s3 | open | 1 | — | — | — |
 | `putnam-1966-a1-s2` — putnam-1966-a1-s2 | open | 1 | — | — | — |
 | `putnam-1966-a1-s3` — putnam-1966-a1-s3 | open | 1 | — | — | — |
 | `putnam-1966-a2` — putnam-v1 benchmark obligation putnam_1966_a2 | open | 4 | — | putnam-v1 benchmark suite | - **Absence:** imported benchmark statement (absent from the library) |
 | `putnam-1966-a4` — putnam-v1 benchmark obligation putnam_1966_a4 | open | 4 | — | putnam-v1 benchmark suite | - **Absence:** imported benchmark statement (absent from the library) |
-| `putnam-1966-a5` — putnam-v1 benchmark obligation putnam_1966_a5 | open | 4 | — | putnam-v1 benchmark suite | - **Absence:** imported benchmark statement (absent from the library) |
 | `putnam-1966-b1-s1` — putnam-1966-b1-s1 | open | 1 | — | — | — |
 | `putnam-1966-b1-s2` — putnam-1966-b1-s2 | open | 1 | — | — | — |
 | `putnam-1966-b1-s3-s2` — putnam-1966-b1-s3-s2 | open | 1 | — | — | — |
-| `putnam-1966-b1-s4-s1` — putnam-1966-b1-s4-s1 | open | 1 | — | — | — |
 | `putnam-1966-b1-s4-s4` — putnam-1966-b1-s4-s4 | open | 1 | — | — | — |
 | `putnam-1966-b2` — putnam-v1 benchmark obligation putnam_1966_b2 | open | 4 | — | putnam-v1 benchmark suite | github.com/trishullab/PutnamBench |
 | `putnam-1966-b3` — putnam-v1 benchmark obligation putnam_1966_b3 | open | 4 | — | putnam-v1 benchmark suite | github.com/trishullab/PutnamBench |
-| `putnam-1966-b4-s2` — putnam-1966-b4-s2 | open | 1 | — | — | — |
-| `putnam-1966-b4-s3` — putnam-1966-b4-s3 | open | 1 | — | — | — |
 | `putnam-1966-b6` — putnam-v1 benchmark obligation putnam_1966_b6 | open | 4 | — | putnam-v1 benchmark suite | github.com/trishullab/PutnamBench |
-| `putnam-1967-a1` — putnam-v1 benchmark obligation putnam_1967_a1 | open | 4 | — | putnam-v1 benchmark suite | github.com/trishullab/PutnamBench |
 | `putnam-1967-a2` — putnam-v1 benchmark obligation putnam_1967_a2 | open | 4 | — | putnam-v1 benchmark suite | github.com/trishullab/PutnamBench |
 | `putnam-1967-a3` — putnam-v1 benchmark obligation putnam_1967_a3 | open | 4 | — | putnam-v1 benchmark suite | github.com/trishullab/PutnamBench |
 | `putnam-1967-a4` — putnam-v1 benchmark obligation putnam_1967_a4 | open | 4 | — | putnam-v1 benchmark suite | github.com/trishullab/PutnamBench |
 | `putnam-1967-a5-s2` — putnam-1967-a5-s2 | open | 1 | — | — | — |
-| `putnam-1967-a5-s3` — putnam-1967-a5-s3 | open | 1 | — | — | — |
 | `putnam-1967-a5-s4` — putnam-1967-a5-s4 | open | 1 | — | — | — |
 | `putnam-1967-a6` — putnam-v1 benchmark obligation putnam_1967_a6 | open | 4 | — | putnam-v1 benchmark suite | github.com/trishullab/PutnamBench |
 | `putnam-1967-b1` — putnam-v1 benchmark obligation putnam_1967_b1 | open | 4 | — | putnam-v1 benchmark suite | github.com/trishullab/PutnamBench |
@@ -178,23 +153,18 @@ The unsorry worklist: theorems that are **already proven but not yet in mathlib*
 | `putnam-1967-b4` — putnam-v1 benchmark obligation putnam_1967_b4 | open | 4 | — | putnam-v1 benchmark suite | github.com/trishullab/PutnamBench |
 | `putnam-1967-b5` — putnam-v1 benchmark obligation putnam_1967_b5 | open | 4 | — | putnam-v1 benchmark suite | github.com/trishullab/PutnamBench |
 | `putnam-1967-b6` — putnam-v1 benchmark obligation putnam_1967_b6 | open | 4 | — | putnam-v1 benchmark suite | github.com/trishullab/PutnamBench |
-| `putnam-1968-a1` — putnam-v1 benchmark obligation putnam_1968_a1 | open | 4 | — | putnam-v1 benchmark suite | github.com/trishullab/PutnamBench |
-| `putnam-1968-a2` — putnam-v1 benchmark obligation putnam_1968_a2 | open | 4 | — | putnam-v1 benchmark suite | github.com/trishullab/PutnamBench |
 | `putnam-1968-a3` — putnam-v1 benchmark obligation putnam_1968_a3 | open | 4 | — | putnam-v1 benchmark suite | github.com/trishullab/PutnamBench |
 | `putnam-1968-a4` — putnam-v1 benchmark obligation putnam_1968_a4 | open | 4 | — | putnam-v1 benchmark suite | github.com/trishullab/PutnamBench |
 | `putnam-1968-a5` — putnam-v1 benchmark obligation putnam_1968_a5 | open | 4 | — | putnam-v1 benchmark suite | github.com/trishullab/PutnamBench |
 | `putnam-1968-a6` — putnam-v1 benchmark obligation putnam_1968_a6 | open | 4 | — | putnam-v1 benchmark suite | github.com/trishullab/PutnamBench |
 | `putnam-1968-b1` — putnam-v1 benchmark obligation putnam_1968_b1 | open | 4 | — | putnam-v1 benchmark suite | github.com/trishullab/PutnamBench |
-| `putnam-1968-b2` — putnam-v1 benchmark obligation putnam_1968_b2 | open | 4 | — | putnam-v1 benchmark suite | github.com/trishullab/PutnamBench |
 | `putnam-1968-b4` — putnam-v1 benchmark obligation putnam_1968_b4 | open | 4 | — | putnam-v1 benchmark suite | github.com/trishullab/PutnamBench |
 | `putnam-1968-b5` — putnam-v1 benchmark obligation putnam_1968_b5 | open | 4 | — | putnam-v1 benchmark suite | github.com/trishullab/PutnamBench |
 | `putnam-1968-b6` — putnam-v1 benchmark obligation putnam_1968_b6 | open | 4 | — | putnam-v1 benchmark suite | github.com/trishullab/PutnamBench |
 | `putnam-1969-a1` — putnam-v1 benchmark obligation putnam_1969_a1 | open | 4 | — | putnam-v1 benchmark suite | github.com/trishullab/PutnamBench |
 | `putnam-1969-a2` — putnam-v1 benchmark obligation putnam_1969_a2 | open | 4 | — | putnam-v1 benchmark suite | github.com/trishullab/PutnamBench |
 | `putnam-1969-a4` — putnam-v1 benchmark obligation putnam_1969_a4 | open | 4 | — | putnam-v1 benchmark suite | github.com/trishullab/PutnamBench |
-| `putnam-1969-a5` — putnam-v1 benchmark obligation putnam_1969_a5 | open | 4 | — | putnam-v1 benchmark suite | github.com/trishullab/PutnamBench |
 | `putnam-1969-a6` — putnam-v1 benchmark obligation putnam_1969_a6 | open | 4 | — | putnam-v1 benchmark suite | github.com/trishullab/PutnamBench |
-| `putnam-1969-b1` — putnam-v1 benchmark obligation putnam_1969_b1 | open | 4 | — | putnam-v1 benchmark suite | github.com/trishullab/PutnamBench |
 | `putnam-1969-b3` — putnam-v1 benchmark obligation putnam_1969_b3 | open | 4 | — | putnam-v1 benchmark suite | github.com/trishullab/PutnamBench |
 | `putnam-1969-b4` — putnam-v1 benchmark obligation putnam_1969_b4 | open | 4 | — | putnam-v1 benchmark suite | github.com/trishullab/PutnamBench |
 | `putnam-1969-b5` — putnam-v1 benchmark obligation putnam_1969_b5 | open | 4 | — | putnam-v1 benchmark suite | github.com/trishullab/PutnamBench |
@@ -202,7 +172,6 @@ The unsorry worklist: theorems that are **already proven but not yet in mathlib*
 | `putnam-1970-a1` — putnam-v1 benchmark obligation putnam_1970_a1 | open | 4 | — | putnam-v1 benchmark suite | github.com/trishullab/PutnamBench |
 | `putnam-1970-a2` — putnam-v1 benchmark obligation putnam_1970_a2 | open | 4 | — | putnam-v1 benchmark suite | github.com/trishullab/PutnamBench |
 | `putnam-1970-a3` — putnam-v1 benchmark obligation putnam_1970_a3 | open | 4 | — | putnam-v1 benchmark suite | github.com/trishullab/PutnamBench |
-| `putnam-1970-a4` — putnam-v1 benchmark obligation putnam_1970_a4 | open | 4 | — | putnam-v1 benchmark suite | github.com/trishullab/PutnamBench |
 | `putnam-1970-b1` — putnam-v1 benchmark obligation putnam_1970_b1 | open | 4 | — | putnam-v1 benchmark suite | github.com/trishullab/PutnamBench |
 | `sq-add-sq-eq-three-mul-sq-s4-s3-s2` — sq-add-sq-eq-three-mul-sq-s4-s3-s2 | open | 1 | — | — | — |
 | `putnam-1962-a1` — putnam-v1 benchmark obligation putnam_1962_a1 | blocked | 4 | — | putnam-v1 benchmark suite | - **Absence:** imported benchmark statement (absent from the library) |
@@ -232,8 +201,16 @@ The unsorry worklist: theorems that are **already proven but not yet in mathlib*
 | `aime-1983-p9-s1-s2` — aime-1983-p9-s1-s2 | proved | 1 | — | — | — |
 | `aime-1983-p9-s2` — aime-1983-p9-s2 | proved | 1 | — | — | — |
 | `aime-1983-p9-s3` — aime-1983-p9-s3 | proved | 1 | — | — | — |
+| `aime-1984-p15` — minif2f-v1 benchmark obligation aime_1984_p15 | proved | 4 | — | minif2f-v1 benchmark suite | github.com/yangky11/miniF2F-lean4 |
+| `aime-1988-p4` — minif2f-v1 benchmark obligation aime_1988_p4 | proved | 4 | — | minif2f-v1 benchmark suite | github.com/yangky11/miniF2F-lean4 |
 | `aime-1990-p2` — minif2f-v1 benchmark obligation aime_1990_p2 | proved | 4 | — | minif2f-v1 benchmark suite | github.com/yangky11/miniF2F-lean4 |
+| `algebra-2complexrootspoly-xsqp49eqxp7itxpn7i` — minif2f-v1 benchmark obligation algebra_2complexrootspoly_xsqp49eqxp7itxpn7i | proved | 4 | — | minif2f-v1 benchmark suite | github.com/yangky11/miniF2F-lean4 |
+| `algebra-2rootspoly-apatapbeq2asqp2ab` — minif2f-v1 benchmark obligation algebra_2rootspoly_apatapbeq2asqp2ab | proved | 4 | — | minif2f-v1 benchmark suite | github.com/yangky11/miniF2F-lean4 |
 | `algebra-amgm-sqrtxymulxmyeqxpy-xpygeq4` — minif2f-v1 benchmark obligation algebra_amgm_sqrtxymulxmyeqxpy_xpygeq4 | proved | 4 | — | minif2f-v1 benchmark suite | github.com/yangky11/miniF2F-lean4 |
+| `algebra-manipexpr-2erprsqpesqeqnrpnesq` — minif2f-v1 benchmark obligation algebra_manipexpr_2erprsqpesqeqnrpnesq | proved | 4 | — | minif2f-v1 benchmark suite | github.com/yangky11/miniF2F-lean4 |
+| `algebra-sqineq-2at2pclta2c2p41pc` — minif2f-v1 benchmark obligation algebra_sqineq_2at2pclta2c2p41pc | proved | 4 | — | minif2f-v1 benchmark suite | github.com/yangky11/miniF2F-lean4 |
+| `algebra-sqineq-36azm9asqle36zsq` — minif2f-v1 benchmark obligation algebra_sqineq_36azm9asqle36zsq | proved | 4 | — | minif2f-v1 benchmark suite | github.com/yangky11/miniF2F-lean4 |
+| `algebra-sqineq-4bap1lt4bsqpap1sq` — minif2f-v1 benchmark obligation algebra_sqineq_4bap1lt4bsqpap1sq | proved | 4 | — | minif2f-v1 benchmark suite | github.com/yangky11/miniF2F-lean4 |
 | `alt-geometric-ratio-eight` — An alternating geometric series closed form (ratio -8): (8+1) times the sum over k in range n of (-8)^k equals 1 - (-8)^n. | proved | 1 | — | self-seeded alternating-geometric identity family. | geometric telescoping with ratio -r; proved by induction on n. |
 | `alt-geometric-ratio-eighteen` — An alternating geometric series closed form (ratio -18): (18+1) times the sum over k in range n of (-18)^k equals 1 - (-18)^n. | proved | 1 | — | self-seeded alternating-geometric identity family. | geometric telescoping with ratio -r; proved by induction on n. |
 | `alt-geometric-ratio-eighty` — An alternating geometric series closed form (ratio -80): (80+1) times the sum over k in range n of (-80)^k equals 1 - (-80)^n. | proved | 1 | — | self-seeded alternating-geometric identity family. | geometric telescoping with ratio -r; proved by induction on n. |
@@ -331,6 +308,8 @@ The unsorry worklist: theorems that are **already proven but not yet in mathlib*
 | `am-hm-two-var-s1` — am-hm-two-var-s1 | proved | 1 | — | — | — |
 | `am-hm-two-var-s2` — am-hm-two-var-s2 | proved | 1 | — | — | — |
 | `am-hm-two-var-s3` — am-hm-two-var-s3 | proved | 1 | — | — | — |
+| `amc12-2000-p5` — minif2f-v1 benchmark obligation amc12_2000_p5 | proved | 4 | — | minif2f-v1 benchmark suite | github.com/yangky11/miniF2F-lean4 |
+| `amc12-2001-p9` — minif2f-v1 benchmark obligation amc12_2001_p9 | proved | 4 | — | minif2f-v1 benchmark suite | github.com/yangky11/miniF2F-lean4 |
 | `amc12a-2003-p24` — minif2f-v1 benchmark obligation amc12a_2003_p24 | proved | 4 | — | minif2f-v1 benchmark suite | github.com/yangky11/miniF2F-lean4 |
 | `amc12a-2008-p15` — minif2f-v1 benchmark obligation amc12a_2008_p15 | proved | 4 | — | minif2f-v1 benchmark suite | github.com/yangky11/miniF2F-lean4 |
 | `amgm-four-cross-three-var` — The sum of fourth powers dominates the sum of squared pairwise products. | proved | 3 | — | #400 Identity Engine (ADR-043) — inequality (SOS) family; promoted from candidate backlog (#610). | The sum of fourth powers dominates the sum of squared pairwise products. Not a named mathlib lemma in this form. |
@@ -4107,9 +4086,12 @@ The unsorry worklist: theorems that are **already proven but not yet in mathlib*
 | `prod-range-one-sub-recip-succ-sq` — The product of (1 − 1/(k+1)²) for k from 1 to n equals (n+2)/(2(n+1)). | proved | 2 | — | #400 Identity Engine (ADR-043) — telescoping family; promoted from candidate backlog (#610). | The product of (1 − 1/(k+1)²) for k from 1 to n equals (n+2)/(2(n+1)). Not a named mathlib lemma in this form. |
 | `product-le-quarter-of-sum-one` — For nonneg reals a,b with a+b=1, ab ≤ 1/4. | proved | 2 | — | Classic real inequality (library-growth batch, #400 plan Phase 3). The project had almost no inequalities; this seeds the SOS/nlinarith family. | For nonneg reals a,b with a+b=1, ab ≤ 1/4. mathlib has the abstract Cauchy–Schwarz / power-mean lemmas but not this concrete polynomial form as a named lemma. |
 | `product-of-two-sums-of-squares-ge-square-of-cross` — A product of two sums of squares is at least the square of the antisymmetric cross term (Lagrange consequence). | proved | 2 | — | #400 Identity Engine (ADR-043) — algebraic identity family; promoted from candidate backlog (#610). | A product of two sums of squares is at least the square of the antisymmetric cross term (Lagrange consequence). Not a named mathlib lemma in this form. |
+| `putnam-1962-a1-s2-s1` — putnam-1962-a1-s2-s1 | proved | 1 | — | — | — |
 | `putnam-1962-a1-s2-s4` — putnam-1962-a1-s2-s4 | proved | 1 | — | — | — |
 | `putnam-1962-a1-s4` — putnam-1962-a1-s4 | proved | 1 | — | — | — |
 | `putnam-1962-a5` — putnam-v1 benchmark obligation putnam_1962_a5 | proved | 4 | [packet-ready](upstream/putnam-1962-a5.md) | putnam-v1 benchmark suite | github.com/trishullab/PutnamBench |
+| `putnam-1962-a6` — putnam-v1 benchmark obligation putnam_1962_a6 | proved | 4 | — | putnam-v1 benchmark suite | - **Absence:** imported benchmark statement (absent from the library) |
+| `putnam-1962-b1` — putnam-v1 benchmark obligation putnam_1962_b1 | proved | 4 | — | putnam-v1 benchmark suite | - **Absence:** imported benchmark statement (absent from the library) |
 | `putnam-1962-b2` — putnam-v1 benchmark obligation putnam_1962_b2 | proved | 4 | — | putnam-v1 benchmark suite | - **Absence:** imported benchmark statement (absent from the library) |
 | `putnam-1962-b3` — putnam-v1 benchmark obligation putnam_1962_b3 | proved | 4 | — | putnam-v1 benchmark suite | - **Absence:** imported benchmark statement (absent from the library) |
 | `putnam-1962-b5-s1` — putnam-1962-b5-s1 | proved | 1 | — | — | — |
@@ -4117,22 +4099,40 @@ The unsorry worklist: theorems that are **already proven but not yet in mathlib*
 | `putnam-1962-b5-s3` — putnam-1962-b5-s3 | proved | 1 | — | — | — |
 | `putnam-1963-b1` — putnam-v1 benchmark obligation putnam_1963_b1 | proved | 4 | — | putnam-v1 benchmark suite | - **Absence:** imported benchmark statement (absent from the library) |
 | `putnam-1964-a4` — putnam-v1 benchmark obligation putnam_1964_a4 | proved | 4 | — | putnam-v1 benchmark suite | - **Absence:** imported benchmark statement (absent from the library) |
+| `putnam-1964-b2` — putnam-v1 benchmark obligation putnam_1964_b2 | proved | 4 | — | putnam-v1 benchmark suite | - **Absence:** imported benchmark statement (absent from the library) |
 | `putnam-1965-a1` — putnam-v1 benchmark obligation putnam_1965_a1 | proved | 4 | — | putnam-v1 benchmark suite | - **Absence:** imported benchmark statement (absent from the library) |
+| `putnam-1965-a4` — putnam-v1 benchmark obligation putnam_1965_a4 | proved | 4 | — | putnam-v1 benchmark suite | - **Absence:** imported benchmark statement (absent from the library) |
+| `putnam-1965-a6` — putnam-v1 benchmark obligation putnam_1965_a6 | proved | 4 | — | putnam-v1 benchmark suite | - **Absence:** imported benchmark statement (absent from the library) |
+| `putnam-1965-b2` — putnam-v1 benchmark obligation putnam_1965_b2 | proved | 4 | — | putnam-v1 benchmark suite | - **Absence:** imported benchmark statement (absent from the library) |
+| `putnam-1965-b3` — putnam-v1 benchmark obligation putnam_1965_b3 | proved | 4 | — | putnam-v1 benchmark suite | - **Absence:** imported benchmark statement (absent from the library) |
 | `putnam-1965-b5` — putnam-v1 benchmark obligation putnam_1965_b5 | proved | 4 | — | putnam-v1 benchmark suite | - **Absence:** imported benchmark statement (absent from the library) |
+| `putnam-1965-b6-s4-s2` — putnam-1965-b6-s4-s2 | proved | 1 | — | — | — |
 | `putnam-1966-a1-s1` — putnam-1966-a1-s1 | proved | 1 | — | — | — |
 | `putnam-1966-a3` — putnam-v1 benchmark obligation putnam_1966_a3 | proved | 4 | — | putnam-v1 benchmark suite | - **Absence:** imported benchmark statement (absent from the library) |
+| `putnam-1966-a5` — putnam-v1 benchmark obligation putnam_1966_a5 | proved | 4 | — | putnam-v1 benchmark suite | - **Absence:** imported benchmark statement (absent from the library) |
 | `putnam-1966-a6-s1` — putnam-1966-a6-s1 | proved | 1 | — | — | — |
 | `putnam-1966-a6-s2` — putnam-1966-a6-s2 | proved | 1 | — | — | — |
 | `putnam-1966-a6-s3` — putnam-1966-a6-s3 | proved | 1 | — | — | — |
 | `putnam-1966-a6-s4` — putnam-1966-a6-s4 | proved | 1 | — | — | — |
 | `putnam-1966-b1-s3-s1` — putnam-1966-b1-s3-s1 | proved | 1 | — | — | — |
 | `putnam-1966-b1-s3-s3` — putnam-1966-b1-s3-s3 | proved | 1 | — | — | — |
+| `putnam-1966-b1-s4-s1` — putnam-1966-b1-s4-s1 | proved | 1 | — | — | — |
 | `putnam-1966-b1-s4-s2` — putnam-1966-b1-s4-s2 | proved | 1 | — | — | — |
 | `putnam-1966-b1-s4-s3` — putnam-1966-b1-s4-s3 | proved | 1 | — | — | — |
 | `putnam-1966-b4-s1` — putnam-1966-b4-s1 | proved | 1 | — | — | — |
+| `putnam-1966-b4-s2` — putnam-1966-b4-s2 | proved | 1 | — | — | — |
+| `putnam-1966-b4-s3` — putnam-1966-b4-s3 | proved | 1 | — | — | — |
+| `putnam-1967-a1` — putnam-v1 benchmark obligation putnam_1967_a1 | proved | 4 | — | putnam-v1 benchmark suite | github.com/trishullab/PutnamBench |
 | `putnam-1967-a5-s1` — putnam-1967-a5-s1 | proved | 1 | — | — | — |
+| `putnam-1967-a5-s3` — putnam-1967-a5-s3 | proved | 1 | — | — | — |
+| `putnam-1968-a1` — putnam-v1 benchmark obligation putnam_1968_a1 | proved | 4 | — | putnam-v1 benchmark suite | github.com/trishullab/PutnamBench |
+| `putnam-1968-a2` — putnam-v1 benchmark obligation putnam_1968_a2 | proved | 4 | — | putnam-v1 benchmark suite | github.com/trishullab/PutnamBench |
+| `putnam-1968-b2` — putnam-v1 benchmark obligation putnam_1968_b2 | proved | 4 | — | putnam-v1 benchmark suite | github.com/trishullab/PutnamBench |
+| `putnam-1969-a5` — putnam-v1 benchmark obligation putnam_1969_a5 | proved | 4 | — | putnam-v1 benchmark suite | github.com/trishullab/PutnamBench |
+| `putnam-1969-b1` — putnam-v1 benchmark obligation putnam_1969_b1 | proved | 4 | — | putnam-v1 benchmark suite | github.com/trishullab/PutnamBench |
 | `putnam-1969-b2-s1` — putnam-1969-b2-s1 | proved | 1 | — | — | — |
 | `putnam-1969-b2-s2` — putnam-1969-b2-s2 | proved | 1 | — | — | — |
+| `putnam-1970-a4` — putnam-v1 benchmark obligation putnam_1970_a4 | proved | 4 | — | putnam-v1 benchmark suite | github.com/trishullab/PutnamBench |
 | `qm-am-three-var` — For all real a,b,c, (a+b+c)² ≤ 3(a²+b²+c²) — the QM–AM (power-mean) inequality for three reals. | proved | 2 | — | Classic real inequality (library-growth batch, #400 plan Phase 3). The project had almost no inequalities; this seeds the SOS/nlinarith family. | For all real a,b,c, (a+b+c)² ≤ 3(a²+b²+c²) — the QM–AM (power-mean) inequality for three reals. mathlib has the abstract Cauchy–Schwarz / power-mean lemmas but not this concrete polynomial form as a named lemma. |
 | `quad-form-divides-cube-sum` — The quadratic a²-ab+b² divides the sum of cubes a³+b³. | proved | 1 | — | #400 Identity Engine (ADR-043) — algebraic identity family; promoted from candidate backlog (#610). | The quadratic a²-ab+b² divides the sum of cubes a³+b³. Not a named mathlib lemma in this form. |
 | `quad-form-ge-three-quarter-sq` — The quadratic form a^2+ab+b^2 is at least three quarters of (a+b)^2. | proved | 2 | — | #400 Identity Engine (ADR-043) — inequality (SOS) family; promoted from candidate backlog (#610). | The quadratic form a^2+ab+b^2 is at least three quarters of (a+b)^2. Not a named mathlib lemma in this form. |
