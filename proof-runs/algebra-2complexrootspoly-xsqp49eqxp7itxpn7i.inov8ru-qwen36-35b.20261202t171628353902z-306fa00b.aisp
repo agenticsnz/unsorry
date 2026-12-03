@@ -1,0 +1,8 @@
+𝔸5.1.run.algebra-2complexrootspoly-xsqp49eqxp7itxpn7i.inov8ru-qwen36-35b.20261202t171628353902z-306fa00b@2026-12-02
+γ≔unsorry.proof.run
+⟦Ω:Run⟧{id≜20261202t171628353902z-306fa00b; goal≜algebra-2complexrootspoly-xsqp49eqxp7itxpn7i; agent≜inov8ru-qwen36-35b; outcome≜proved}
+⟦Π:Provenance⟧{solver≜inov8ru; provider≜llamacpp; model≜unsloth/Qwen3.6-35B-A3B-UD-Q4_K_M}
+⟦Γ:Goal⟧{goal≜algebra-2complexrootspoly-xsqp49eqxp7itxpn7i}
+⟦Λ:Metrics⟧{attempts≜2; solve_s≜103; ended≜2026-12-02T17:16:28Z}
+⟦Σ:Artifact⟧{sha≜eca779e4519b780dd3d4402b99b4a8557d89e42a51e9c2cf7b97038072d692a2}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩
