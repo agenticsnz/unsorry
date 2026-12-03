@@ -267,6 +267,17 @@
         "run_id": "20260729t211111205044z-f8e08920",
         "solve_s": 265,
         "verification": "kernel"
+      },
+      {
+        "contributor": "inov8ru",
+        "ended": "2026-11-30T19:07:52Z",
+        "goal": "algebra-amgm-sqrtxymulxmyeqxpy-xpygeq4",
+        "model": "llamacpp/goedel-prover-v2-8b",
+        "outcome": "proved",
+        "passed": true,
+        "run_id": "20261130t190752018329z-aa60d75a",
+        "solve_s": 2600,
+        "verification": "kernel"
       }
     ],
     "putnam-v1": [
@@ -445,6 +456,17 @@
         "run_id": "20260626t174932232770z-e2877681",
         "solve_s": 5566,
         "verification": "—"
+      },
+      {
+        "contributor": "xiejiamincyq",
+        "ended": "2026-12-02T05:07:21Z",
+        "goal": "putnam-1962-a6",
+        "model": "codex",
+        "outcome": "proved",
+        "passed": true,
+        "run_id": "20261202t050721451087z-97bf756d",
+        "solve_s": 85,
+        "verification": "kernel"
       }
     ]
   }

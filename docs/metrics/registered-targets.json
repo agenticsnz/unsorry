@@ -1002,7 +1002,7 @@
           "difficulty": 4,
           "id": "algebra-amgm-sqrtxymulxmyeqxpy-xpygeq4",
           "run_snippet": "./swarm/run.sh --goal algebra-amgm-sqrtxymulxmyeqxpy-xpygeq4",
-          "status": "open"
+          "status": "proved"
         },
         {
           "credit": "credited",
@@ -2556,17 +2556,17 @@
       "license": "MIT",
       "mathlib_pin": "f897ebcf72cd16f89ab4577d0c826cd14afaafc7",
       "pass_at": {},
-      "proved": 4,
+      "proved": 5,
       "run_snippet": "./swarm/run.sh --goal minif2f-v1-suite",
       "stats": {
         "best_solve_s": 246,
-        "contributors": 1,
+        "contributors": 2,
         "failed_runs": 8,
-        "median_solve_s": 260,
-        "success_rate": 0.3333,
-        "successful_runs": 4,
-        "total_runs": 12,
-        "worst_solve_s": 2179
+        "median_solve_s": 265,
+        "success_rate": 0.3846,
+        "successful_runs": 5,
+        "total_runs": 13,
+        "worst_solve_s": 2600
       },
       "supplier": "yangky11",
       "top": "minif2f-v1-suite"
@@ -2617,7 +2617,7 @@
           "difficulty": 4,
           "id": "putnam-1962-a6",
           "run_snippet": "./swarm/run.sh --goal putnam-1962-a6",
-          "status": "open"
+          "status": "proved"
         },
         {
           "credit": "credited",
@@ -5529,17 +5529,17 @@
       "license": "Apache-2.0",
       "mathlib_pin": "a3a10db0e9d66acbebf76c5e6a135066525ac900",
       "pass_at": {},
-      "proved": 8,
+      "proved": 9,
       "run_snippet": "./swarm/run.sh --goal putnam-v1-suite",
       "stats": {
-        "best_solve_s": null,
-        "contributors": 2,
+        "best_solve_s": 85,
+        "contributors": 3,
         "failed_runs": 16,
-        "median_solve_s": null,
-        "success_rate": 0.0,
-        "successful_runs": 0,
-        "total_runs": 16,
-        "worst_solve_s": null
+        "median_solve_s": 85,
+        "success_rate": 0.0588,
+        "successful_runs": 1,
+        "total_runs": 17,
+        "worst_solve_s": 85
       },
       "supplier": "trishullab",
       "top": "putnam-v1-suite"
