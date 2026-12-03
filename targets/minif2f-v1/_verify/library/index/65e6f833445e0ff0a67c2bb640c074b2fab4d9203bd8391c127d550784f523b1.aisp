@@ -1,0 +1,8 @@
+𝔸5.1.lemma.65e6f833445e0ff0@2026-12-02
+γ≔unsorry.lemma.index
+⟦Ω:Lemma⟧{sha≜65e6f833445e0ff0a67c2bb640c074b2fab4d9203bd8391c127d550784f523b1; goal≜amc12-2001-p9; name≜amc12_2001_p9}
+⟦Σ:Source⟧{src≜goals/amc12-2001-p9.lean}
+⟦Γ:Tags⟧{tags≜⟨⟩}
+⟦Λ:Meta⟧{use≜0; aff≜0}
+⟦Π:Provenance⟧{solver≜inov8ru; agent≜inov8ru-qwen36-35b; provider≜llamacpp; model≜unsloth/Qwen3.6-35B-A3B-UD-Q4_K_M; attempts≜2; solve_s≜280}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩
