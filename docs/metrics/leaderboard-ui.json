@@ -160,6 +160,37 @@
       "verified_proofs": 41
     },
     {
+      "attempt_yield": 0.6167,
+      "avatar_url": "https://github.com/xiejiamincyq.png?size=96",
+      "badges": {
+        "difficulty": 22,
+        "proofs": 22,
+        "success_rate_percent": 100.0
+      },
+      "credit_source_summary": "explicit",
+      "credit_sources": [
+        "explicit-solver"
+      ],
+      "credited_proofs": 22,
+      "difficulty_points": 22,
+      "dispatch_points": 0.0,
+      "dispatch_proofs": 0,
+      "display_name": "@xiejiamincyq",
+      "explicit_solver_proofs": 22,
+      "failed_attempts": 23,
+      "github": "xiejiamincyq",
+      "inferred_git_proofs": 0,
+      "median_solve_s": 111,
+      "profile_url": "https://github.com/xiejiamincyq",
+      "rank": 6,
+      "run_success_rate": 1.0,
+      "runs": 37,
+      "score": 2750,
+      "solver": "xiejiamincyq",
+      "successes": 37,
+      "verified_proofs": 22
+    },
+    {
       "attempt_yield": 0.0,
       "avatar_url": "https://github.com/adam91holt.png?size=96",
       "badges": {
@@ -182,7 +213,7 @@
       "inferred_git_proofs": 0,
       "median_solve_s": 458,
       "profile_url": "https://github.com/adam91holt",
-      "rank": 6,
+      "rank": 7,
       "run_success_rate": 0.0,
       "runs": 56,
       "score": 5075,
@@ -213,13 +244,44 @@
       "inferred_git_proofs": 9,
       "median_solve_s": null,
       "profile_url": "https://github.com/binto",
-      "rank": 7,
+      "rank": 8,
       "run_success_rate": null,
       "runs": 0,
       "score": 2125,
       "solver": "binto",
       "successes": 0,
       "verified_proofs": 9
+    },
+    {
+      "attempt_yield": 0.3514,
+      "avatar_url": "https://github.com/inov8ru.png?size=96",
+      "badges": {
+        "difficulty": 2,
+        "proofs": 2,
+        "success_rate_percent": 100.0
+      },
+      "credit_source_summary": "explicit",
+      "credit_sources": [
+        "explicit-solver"
+      ],
+      "credited_proofs": 2,
+      "difficulty_points": 2,
+      "dispatch_points": 0.0,
+      "dispatch_proofs": 0,
+      "display_name": "@inov8ru",
+      "explicit_solver_proofs": 2,
+      "failed_attempts": 24,
+      "github": "inov8ru",
+      "inferred_git_proofs": 0,
+      "median_solve_s": 218,
+      "profile_url": "https://github.com/inov8ru",
+      "rank": 9,
+      "run_success_rate": 1.0,
+      "runs": 13,
+      "score": 250,
+      "solver": "inov8ru",
+      "successes": 13,
+      "verified_proofs": 2
     },
     {
       "attempt_yield": 0.0465,
@@ -244,75 +306,13 @@
       "inferred_git_proofs": 0,
       "median_solve_s": 1130,
       "profile_url": "https://github.com/Rauxon",
-      "rank": 8,
+      "rank": 10,
       "run_success_rate": 0.125,
       "runs": 16,
       "score": 250,
       "solver": "Rauxon",
       "successes": 2,
       "verified_proofs": 2
-    },
-    {
-      "attempt_yield": 0.1667,
-      "avatar_url": "https://github.com/inov8ru.png?size=96",
-      "badges": {
-        "difficulty": 1,
-        "proofs": 1,
-        "success_rate_percent": 100.0
-      },
-      "credit_source_summary": "explicit",
-      "credit_sources": [
-        "explicit-solver"
-      ],
-      "credited_proofs": 1,
-      "difficulty_points": 1,
-      "dispatch_points": 0.0,
-      "dispatch_proofs": 0,
-      "display_name": "@inov8ru",
-      "explicit_solver_proofs": 1,
-      "failed_attempts": 5,
-      "github": "inov8ru",
-      "inferred_git_proofs": 0,
-      "median_solve_s": 1500,
-      "profile_url": "https://github.com/inov8ru",
-      "rank": 9,
-      "run_success_rate": 1.0,
-      "runs": 1,
-      "score": 125,
-      "solver": "inov8ru",
-      "successes": 1,
-      "verified_proofs": 1
-    },
-    {
-      "attempt_yield": 0.5,
-      "avatar_url": "https://github.com/xiejiamincyq.png?size=96",
-      "badges": {
-        "difficulty": 1,
-        "proofs": 1,
-        "success_rate_percent": 100.0
-      },
-      "credit_source_summary": "explicit",
-      "credit_sources": [
-        "explicit-solver"
-      ],
-      "credited_proofs": 1,
-      "difficulty_points": 1,
-      "dispatch_points": 0.0,
-      "dispatch_proofs": 0,
-      "display_name": "@xiejiamincyq",
-      "explicit_solver_proofs": 1,
-      "failed_attempts": 1,
-      "github": "xiejiamincyq",
-      "inferred_git_proofs": 0,
-      "median_solve_s": 1535,
-      "profile_url": "https://github.com/xiejiamincyq",
-      "rank": 10,
-      "run_success_rate": 1.0,
-      "runs": 1,
-      "score": 125,
-      "solver": "xiejiamincyq",
-      "successes": 1,
-      "verified_proofs": 1
     },
     {
       "attempt_yield": null,
@@ -346,7 +346,7 @@
       "verified_proofs": 1
     }
   ],
-  "generated_at": "2026-11-30T01:14:21Z",
+  "generated_at": "2026-12-03T05:44:12Z",
   "generated_from": "docs/metrics/community-stats.json",
   "historical_contributors": [
     {
@@ -513,9 +513,9 @@
     },
     {
       "provider_model": "codex / unknown",
-      "run_success_rate": 0.0533,
-      "runs": 75,
-      "verified_proofs": 39
+      "run_success_rate": 0.3545,
+      "runs": 110,
+      "verified_proofs": 59
     },
     {
       "provider_model": "openai / leanstral-2603",
@@ -550,6 +550,18 @@
     {
       "provider_model": "llamacpp / goedel-prover-v2-8b",
       "run_success_rate": 1.0,
+      "runs": 3,
+      "verified_proofs": 1
+    },
+    {
+      "provider_model": "codex / gpt-6.2-astra",
+      "run_success_rate": 1.0,
+      "runs": 1,
+      "verified_proofs": 1
+    },
+    {
+      "provider_model": "glm / glm-5.3-flash",
+      "run_success_rate": 1.0,
       "runs": 1,
       "verified_proofs": 1
     },
@@ -563,6 +575,12 @@
       "provider_model": "openai / jackcloudman/Leanstral-2603-GGUF",
       "run_success_rate": 0.0,
       "runs": 47,
+      "verified_proofs": 0
+    },
+    {
+      "provider_model": "llamacpp / unsloth/Qwen3.6-35B-A3B-UD-Q4_K_M",
+      "run_success_rate": 1.0,
+      "runs": 8,
       "verified_proofs": 0
     },
     {
@@ -584,6 +602,12 @@
       "verified_proofs": 0
     },
     {
+      "provider_model": "eterial-ai / glm-5.3-flash",
+      "run_success_rate": 1.0,
+      "runs": 1,
+      "verified_proofs": 0
+    },
+    {
       "provider_model": "openai / leanstral-2603-sovereign",
       "run_success_rate": 0.0,
       "runs": 1,
@@ -593,19 +617,19 @@
   "schema_version": 1,
   "score_policy": "rank by score desc; score = difficulty_points * 100 + credited_proofs * 25 + dispatch_points * 100 (dispatch_points = 0.9 flat for each proof PR you opened/landed for another contributor; self-dispatch excluded — the system does not run without dispatchers)",
   "summary": {
-    "attributed_proofs": 4448,
+    "attributed_proofs": 4470,
     "attribution_gap_count": 309,
     "credited_contributors": 11,
-    "credited_proofs": 4756,
-    "explicit_solver_proofs": 4448,
+    "credited_proofs": 4778,
+    "explicit_solver_proofs": 4470,
     "git_attributed_index_files": 4750,
     "historical_contributors": 10,
     "historical_unknown_proofs": 309,
     "inferred_git_proofs": 308,
-    "proof_run_coverage": 0.0084,
-    "terminal_runs": 413,
+    "proof_run_coverage": 0.0184,
+    "terminal_runs": 461,
     "uncredited_proofs": 1,
-    "verified_proofs": 4757
+    "verified_proofs": 4779
   },
   "timelines": {
     "default": "merge",
@@ -2164,6 +2188,11 @@
         "cumulative_proofs": 4783,
         "proofs": 5,
         "t": "2026-11-30T01:00:00Z"
+      },
+      {
+        "cumulative_proofs": 4829,
+        "proofs": 46,
+        "t": "2026-12-03T05:00:00Z"
       }
     ],
     "solve": [
@@ -2261,6 +2290,21 @@
         "cumulative_proofs": 4785,
         "proofs": 1,
         "t": "2026-11-26"
+      },
+      {
+        "cumulative_proofs": 4796,
+        "proofs": 11,
+        "t": "2026-11-30"
+      },
+      {
+        "cumulative_proofs": 4797,
+        "proofs": 1,
+        "t": "2026-12-01"
+      },
+      {
+        "cumulative_proofs": 4833,
+        "proofs": 36,
+        "t": "2026-12-02"
       }
     ]
   }

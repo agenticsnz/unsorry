@@ -1,0 +1,8 @@
+𝔸5.1.run.aime-1984-p15.inov8ru-orchestrator.20261202t092400569766z-9f1b8b7a@2026-12-02
+γ≔unsorry.proof.run
+⟦Ω:Run⟧{id≜20261202t092400569766z-9f1b8b7a; goal≜aime-1984-p15; agent≜inov8ru-orchestrator; outcome≜proved}
+⟦Π:Provenance⟧{solver≜inov8ru; provider≜eterial-ai; model≜glm-5.3-flash}
+⟦Γ:Goal⟧{goal≜aime-1984-p15}
+⟦Λ:Metrics⟧{attempts≜1; solve_s≜1800; ended≜2026-12-02T09:24:00Z}
+⟦Σ:Artifact⟧{sha≜8273a3ef78ea2a64ee19035695f7da5ac31b26758182ad7a1d6d1e8d361a943f}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩

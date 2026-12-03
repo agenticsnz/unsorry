@@ -1,0 +1,8 @@
+𝔸5.1.run.putnam-1966-a6-s2.xie-huashuotx-6c7f.20261130t152046182000z-52cca350@2026-11-30
+γ≔unsorry.proof.run
+⟦Ω:Run⟧{id≜20261130t152046182000z-52cca350; goal≜putnam-1966-a6-s2; agent≜xie-huashuotx-6c7f; outcome≜proved}
+⟦Π:Provenance⟧{solver≜xiejiamincyq; provider≜codex; model≜gpt-6.2-astra; effort≜high}
+⟦Γ:Goal⟧{goal≜putnam-1966-a6-s2}
+⟦Λ:Metrics⟧{attempts≜1; solve_s≜394; ended≜2026-11-30T15:20:46Z}
+⟦Σ:Artifact⟧{sha≜36dbb6c5b633f82a3a07d5f9e12d233bc3c8374a4c45b5d44caaf7e236acb529}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩

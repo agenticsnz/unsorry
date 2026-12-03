@@ -1,6 +1,6 @@
 {
   "generated_by": "python3 -m tools.adr_index --write",
-  "count": 118,
+  "count": 119,
   "adrs": [
     {
       "id": "ADR-001",
@@ -945,6 +945,14 @@
       "status": "Accepted",
       "date": "2026-07-29",
       "file": "ADR-118-Check-In-Failure-Is-Not-Goal-Evidence.md"
+    },
+    {
+      "id": "ADR-119",
+      "number": 119,
+      "title": "The Fork Auto-Merge Enabler Arms Benchmark-Suite Proof Paths",
+      "status": "Proposed",
+      "date": "2026-12-03",
+      "file": "ADR-119-Fork-Enabler-Arms-Benchmark-Suite-Proof-Paths.md"
     }
   ]
 }

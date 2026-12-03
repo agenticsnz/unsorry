@@ -267,6 +267,127 @@
         "run_id": "20260729t211111205044z-f8e08920",
         "solve_s": 265,
         "verification": "kernel"
+      },
+      {
+        "contributor": "inov8ru",
+        "ended": "2026-11-30T19:07:52Z",
+        "goal": "algebra-amgm-sqrtxymulxmyeqxpy-xpygeq4",
+        "model": "llamacpp/goedel-prover-v2-8b",
+        "outcome": "proved",
+        "passed": true,
+        "run_id": "20261130t190752018329z-aa60d75a",
+        "solve_s": 2600,
+        "verification": "kernel"
+      },
+      {
+        "contributor": "inov8ru",
+        "ended": "2026-11-30T20:30:00Z",
+        "goal": "aime-1988-p4",
+        "model": "llamacpp/goedel-prover-v2-8b",
+        "outcome": "proved",
+        "passed": true,
+        "run_id": "20261130t212356041976z-59f97b71",
+        "solve_s": 2600,
+        "verification": "kernel"
+      },
+      {
+        "contributor": "inov8ru",
+        "ended": "2026-12-02T09:24:00Z",
+        "goal": "aime-1984-p15",
+        "model": "eterial-ai/glm-5.3-flash",
+        "outcome": "proved",
+        "passed": true,
+        "run_id": "20261202t092400569766z-9f1b8b7a",
+        "solve_s": 1800,
+        "verification": "kernel"
+      },
+      {
+        "contributor": "inov8ru",
+        "ended": "2026-12-02T17:16:28Z",
+        "goal": "amc12-2000-p5",
+        "model": "llamacpp/unsloth/Qwen3.6-35B-A3B-UD-Q4_K_M",
+        "outcome": "proved",
+        "passed": true,
+        "run_id": "20261202t171628344358z-adc53872",
+        "solve_s": 218,
+        "verification": "kernel"
+      },
+      {
+        "contributor": "inov8ru",
+        "ended": "2026-12-02T17:16:28Z",
+        "goal": "amc12-2001-p9",
+        "model": "llamacpp/unsloth/Qwen3.6-35B-A3B-UD-Q4_K_M",
+        "outcome": "proved",
+        "passed": true,
+        "run_id": "20261202t171628346384z-b3dfd8af",
+        "solve_s": 280,
+        "verification": "kernel"
+      },
+      {
+        "contributor": "inov8ru",
+        "ended": "2026-12-02T17:16:28Z",
+        "goal": "algebra-sqineq-4bap1lt4bsqpap1sq",
+        "model": "llamacpp/unsloth/Qwen3.6-35B-A3B-UD-Q4_K_M",
+        "outcome": "proved",
+        "passed": true,
+        "run_id": "20261202t171628347854z-21e1b214",
+        "solve_s": 31,
+        "verification": "kernel"
+      },
+      {
+        "contributor": "inov8ru",
+        "ended": "2026-12-02T17:16:28Z",
+        "goal": "algebra-sqineq-2at2pclta2c2p41pc",
+        "model": "llamacpp/unsloth/Qwen3.6-35B-A3B-UD-Q4_K_M",
+        "outcome": "proved",
+        "passed": true,
+        "run_id": "20261202t171628349212z-3464ebc7",
+        "solve_s": 24,
+        "verification": "kernel"
+      },
+      {
+        "contributor": "inov8ru",
+        "ended": "2026-12-02T17:16:28Z",
+        "goal": "algebra-sqineq-36azm9asqle36zsq",
+        "model": "llamacpp/unsloth/Qwen3.6-35B-A3B-UD-Q4_K_M",
+        "outcome": "proved",
+        "passed": true,
+        "run_id": "20261202t171628350524z-c6f76d45",
+        "solve_s": 32,
+        "verification": "kernel"
+      },
+      {
+        "contributor": "inov8ru",
+        "ended": "2026-12-02T17:16:28Z",
+        "goal": "algebra-2rootspoly-apatapbeq2asqp2ab",
+        "model": "llamacpp/unsloth/Qwen3.6-35B-A3B-UD-Q4_K_M",
+        "outcome": "proved",
+        "passed": true,
+        "run_id": "20261202t171628352547z-0f05e624",
+        "solve_s": 34,
+        "verification": "kernel"
+      },
+      {
+        "contributor": "inov8ru",
+        "ended": "2026-12-02T17:16:28Z",
+        "goal": "algebra-2complexrootspoly-xsqp49eqxp7itxpn7i",
+        "model": "llamacpp/unsloth/Qwen3.6-35B-A3B-UD-Q4_K_M",
+        "outcome": "proved",
+        "passed": true,
+        "run_id": "20261202t171628353902z-306fa00b",
+        "solve_s": 103,
+        "verification": "kernel"
+      },
+      {
+        "contributor": "inov8ru",
+        "ended": "2026-12-02T17:16:28Z",
+        "goal": "algebra-manipexpr-2erprsqpesqeqnrpnesq",
+        "model": "llamacpp/unsloth/Qwen3.6-35B-A3B-UD-Q4_K_M",
+        "outcome": "proved",
+        "passed": true,
+        "run_id": "20261202t171628355226z-6682f33f",
+        "solve_s": 22,
+        "verification": "kernel"
       }
     ],
     "putnam-v1": [
@@ -445,6 +566,171 @@
         "run_id": "20260626t174932232770z-e2877681",
         "solve_s": 5566,
         "verification": "—"
+      },
+      {
+        "contributor": "xiejiamincyq",
+        "ended": "2026-12-02T05:07:21Z",
+        "goal": "putnam-1962-a6",
+        "model": "codex",
+        "outcome": "proved",
+        "passed": true,
+        "run_id": "20261202t050721451087z-97bf756d",
+        "solve_s": 85,
+        "verification": "kernel"
+      },
+      {
+        "contributor": "xiejiamincyq",
+        "ended": "2026-12-02T05:07:53Z",
+        "goal": "putnam-1962-b1",
+        "model": "codex",
+        "outcome": "proved",
+        "passed": true,
+        "run_id": "20261202t050753236278z-d5fade62",
+        "solve_s": 111,
+        "verification": "kernel"
+      },
+      {
+        "contributor": "xiejiamincyq",
+        "ended": "2026-12-02T05:08:21Z",
+        "goal": "putnam-1969-b1",
+        "model": "codex",
+        "outcome": "proved",
+        "passed": true,
+        "run_id": "20261202t050821100606z-a8e9697f",
+        "solve_s": 132,
+        "verification": "kernel"
+      },
+      {
+        "contributor": "xiejiamincyq",
+        "ended": "2026-12-02T05:10:59Z",
+        "goal": "putnam-1968-b2",
+        "model": "codex",
+        "outcome": "proved",
+        "passed": true,
+        "run_id": "20261202t051058874417z-f65cb113",
+        "solve_s": 74,
+        "verification": "kernel"
+      },
+      {
+        "contributor": "xiejiamincyq",
+        "ended": "2026-12-02T05:12:24Z",
+        "goal": "putnam-1968-a2",
+        "model": "codex",
+        "outcome": "proved",
+        "passed": true,
+        "run_id": "20261202t051224531016z-c869e1aa",
+        "solve_s": 165,
+        "verification": "kernel"
+      },
+      {
+        "contributor": "xiejiamincyq",
+        "ended": "2026-12-02T05:12:30Z",
+        "goal": "putnam-1968-a1",
+        "model": "codex",
+        "outcome": "proved",
+        "passed": true,
+        "run_id": "20261202t051229974270z-cd8804d2",
+        "solve_s": 186,
+        "verification": "kernel"
+      },
+      {
+        "contributor": "xiejiamincyq",
+        "ended": "2026-12-02T05:15:46Z",
+        "goal": "putnam-1967-a1",
+        "model": "codex",
+        "outcome": "proved",
+        "passed": true,
+        "run_id": "20261202t051546547344z-9ba115dc",
+        "solve_s": 96,
+        "verification": "kernel"
+      },
+      {
+        "contributor": "xiejiamincyq",
+        "ended": "2026-12-02T05:17:02Z",
+        "goal": "putnam-1965-a6",
+        "model": "codex",
+        "outcome": "proved",
+        "passed": true,
+        "run_id": "20261202t051702567466z-768080a0",
+        "solve_s": 116,
+        "verification": "kernel"
+      },
+      {
+        "contributor": "xiejiamincyq",
+        "ended": "2026-12-02T05:17:02Z",
+        "goal": "putnam-1965-b3",
+        "model": "codex",
+        "outcome": "proved",
+        "passed": true,
+        "run_id": "20261202t051702568090z-6e6b1f54",
+        "solve_s": 102,
+        "verification": "kernel"
+      },
+      {
+        "contributor": "xiejiamincyq",
+        "ended": "2026-12-02T05:19:01Z",
+        "goal": "putnam-1969-a5",
+        "model": "codex",
+        "outcome": "proved",
+        "passed": true,
+        "run_id": "20261202t051901370195z-7667c250",
+        "solve_s": 111,
+        "verification": "kernel"
+      },
+      {
+        "contributor": "xiejiamincyq",
+        "ended": "2026-12-02T05:22:40Z",
+        "goal": "putnam-1966-a5",
+        "model": "codex",
+        "outcome": "proved",
+        "passed": true,
+        "run_id": "20261202t052240709477z-efb88f8e",
+        "solve_s": 39,
+        "verification": "kernel"
+      },
+      {
+        "contributor": "xiejiamincyq",
+        "ended": "2026-12-02T05:23:36Z",
+        "goal": "putnam-1965-a4",
+        "model": "codex",
+        "outcome": "proved",
+        "passed": true,
+        "run_id": "20261202t052336074040z-f3e02047",
+        "solve_s": 42,
+        "verification": "kernel"
+      },
+      {
+        "contributor": "xiejiamincyq",
+        "ended": "2026-12-02T05:24:53Z",
+        "goal": "putnam-1965-b2",
+        "model": "codex",
+        "outcome": "proved",
+        "passed": true,
+        "run_id": "20261202t052453751834z-75d2a079",
+        "solve_s": 112,
+        "verification": "kernel"
+      },
+      {
+        "contributor": "xiejiamincyq",
+        "ended": "2026-12-02T05:26:27Z",
+        "goal": "putnam-1970-a4",
+        "model": "codex",
+        "outcome": "proved",
+        "passed": true,
+        "run_id": "20261202t052627124385z-c6e8fbb6",
+        "solve_s": 95,
+        "verification": "kernel"
+      },
+      {
+        "contributor": "xiejiamincyq",
+        "ended": "2026-12-02T05:26:57Z",
+        "goal": "putnam-1964-b2",
+        "model": "codex",
+        "outcome": "proved",
+        "passed": true,
+        "run_id": "20261202t052657230292z-f918a233",
+        "solve_s": 57,
+        "verification": "kernel"
       }
     ]
   }

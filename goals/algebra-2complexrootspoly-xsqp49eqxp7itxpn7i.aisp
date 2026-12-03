@@ -3,7 +3,7 @@
 ⟦Ω:Goal⟧{
   id≜algebra-2complexrootspoly-xsqp49eqxp7itxpn7i
   phase≜prove
-  status≜open
+  status≜proved
   difficulty≜4
 }
 ⟦Σ:Source⟧{
@@ -14,7 +14,7 @@
 }
 ⟦Λ:Artifact⟧{
   lean≜goals/algebra-2complexrootspoly-xsqp49eqxp7itxpn7i.lean
-  sha≜∅
+  sha≜eca779e4519b780dd3d4402b99b4a8557d89e42a51e9c2cf7b97038072d692a2
   aff≜-30
 }
 ⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩
