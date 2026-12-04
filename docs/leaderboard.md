@@ -4,34 +4,34 @@
 
 Verified output comes from active `library/index` records plus archived index records only after their active copy has been retired; append-only terminal-run telemetry comes from `proof-runs/`. Rates cover only logged runs and never guess historical failures from Git history. Timing is contributor-reported local proof plus verification time.
 
-**4781 verified proofs · 4472 attributed · 309 historical/unknown · 468 logged terminal runs.**
+**4782 verified proofs · 4473 attributed · 309 historical/unknown · 469 logged terminal runs.**
 
 ## Efficiency Baseline
 
 | Metric | Value |
 |--------|------:|
-| Successful terminal runs | 95 |
+| Successful terminal runs | 96 |
 | Failed terminal runs | 373 |
 | Decomposed after failure | 35 |
 | Failed without decomposition | 338 |
-| Run success rate | 20.3% |
-| Provider attempts | 655 |
-| Failed attempts | 560 |
+| Run success rate | 20.5% |
+| Provider attempts | 660 |
+| Failed attempts | 564 |
 | Attempt yield | 14.5% |
-| Recorded run time | 126h 24m |
-| Median / p90 run time | 7m 43s / 32m 6s |
-| Verified successes per recorded hour | 0.75 |
-| Proofs with run telemetry | 95 (2.0%) |
+| Recorded run time | 126h 49m |
+| Median / p90 run time | 7m 47s / 32m 6s |
+| Verified successes per recorded hour | 0.76 |
+| Proofs with run telemetry | 96 (2.0%) |
 
 ## Work Queue
 
-**5026 goals · 4747 archived · 13 blocked · 2 flagged · 162 open · 93 proved · 9 translated.**
+**5026 goals · 4747 archived · 13 blocked · 2 flagged · 161 open · 94 proved · 9 translated.**
 
 ## Efficiency by Difficulty
 
 | Difficulty | Runs | Successes | Run success | Failed attempts | Median time |
 |-----------:|-----:|----------:|------------:|----------------:|------------:|
-| 1 | 200 | 41 | 20.5% | 258 | 8m 22s |
+| 1 | 201 | 42 | 20.9% | 262 | 8m 24s |
 | 2 | 109 | 1 | 0.9% | 125 | 6m 54s |
 | 3 | 67 | 3 | 4.5% | 73 | 9m 24s |
 | 4 | 90 | 50 | 55.6% | 102 | 4m 50s |
@@ -66,15 +66,15 @@ Rank uses Score (difficulty points + dispatch credit). Explicit `solver≜...` p
 | 6 | [@adam91holt](https://github.com/adam91holt) | 19 | 19 | 0 | 56 | 0.0% | 46 | 0.0 | 5075 |
 | 7 | [@xiejiamincyq](https://github.com/xiejiamincyq) | 22 | 22 | 0 | 40 | 100.0% | 22 | 0.0 | 2750 |
 | 8 | [@binto](https://github.com/binto) | 9 | 0 | 9 | 0 | — | 19 | 0.0 | 2125 |
-| 9 | [@inov8ru](https://github.com/inov8ru) | 4 | 4 | 0 | 17 | 100.0% | 4 | 0.0 | 500 |
+| 9 | [@inov8ru](https://github.com/inov8ru) | 5 | 5 | 0 | 18 | 100.0% | 5 | 0.0 | 625 |
 | 10 | [@Rauxon](https://github.com/Rauxon) | 2 | 2 | 0 | 16 | 12.5% | 2 | 0.0 | 250 |
 | 11 | [@yarcles](https://github.com/yarcles) | 1 | 1 | 0 | 0 | — | 1 | 0.0 | 125 |
 
 ## Attribution Notes
 
-**4472 explicit solver credits · 308 inferred git credits · 1 uncredited proof records.**
+**4473 explicit solver credits · 308 inferred git credits · 1 uncredited proof records.**
 
-Git add-author attribution covers 4750 of 4781 proof index files. It is used only where explicit `solver≜` provenance is missing.
+Git add-author attribution covers 4750 of 4782 proof index files. It is used only where explicit `solver≜` provenance is missing.
 
 ## Providers and Models
 
@@ -90,7 +90,7 @@ Git add-author attribution covers 4750 of 4781 proof index files. It is used onl
 | `gemini / gemini-3.1-pro-preview` | 7 | 2 | 0.0% | 6 | 1 | 10m 59s | 0.00 |
 | `claude / fable` | 5 | 15 | 86.7% | 7 | 2 | 3m 28s | 6.81 |
 | `manual / gpt-5.5` | 4 | 0 | — | 0 | 1 | — | — |
-| `hermes / glm-5.3-flash` | 2 | 3 | 100.0% | 8 | 1 | 25m 0s | 1.83 |
+| `hermes / glm-5.3-flash` | 3 | 4 | 100.0% | 12 | 1 | 25m 0s | 1.95 |
 | `claude / sonnet` | 2 | 1 | 100.0% | 1 | 2 | 25m 35s | 2.35 |
 | `llamacpp / goedel-prover-v2-8b` | 1 | 3 | 100.0% | 17 | 1 | 43m 20s | 1.61 |
 | `codex / gpt-6.2-astra` | 1 | 1 | 100.0% | 0 | 1 | 6m 34s | 9.14 |
@@ -108,6 +108,7 @@ Git add-author attribution covers 4750 of 4781 proof index files. It is used onl
 
 | Ended (UTC) | Goal | Solver | Provider / model | Outcome | Attempts | Failed attempts | Time |
 |-------------|------|--------|------------------|---------|---------:|----------------:|-----:|
+| `2026-12-04T21:34:44Z` | `putnam-1966-b1-s1` | [@inov8ru](https://github.com/inov8ru) | `hermes / glm-5.3-flash` | `proved` | 5 | 4 | 25m 0s |
 | `2026-12-03T21:51:35Z` | `putnam-1966-a1-s3` | [@inov8ru](https://github.com/inov8ru) | `hermes / glm-5.3-flash` | `proved` | 5 | 4 | 13m 20s |
 | `2026-12-03T21:08:07Z` | `putnam-1966-a1-s2` | [@inov8ru](https://github.com/inov8ru) | `hermes / glm-5.3-flash` | `proved` | 5 | 4 | 25m 0s |
 | `2026-12-03T09:13:20Z` | `aime-1991-p1` | [@inov8ru](https://github.com/inov8ru) | `hermes / glm-5.3-flash` | `proved` | 1 | 0 | 1h 0m |
@@ -127,7 +128,6 @@ Git add-author attribution covers 4750 of 4781 proof index files. It is used onl
 | `2026-12-02T05:28:17Z` | `putnam-1966-b4-s2` | [@xiejiamincyq](https://github.com/xiejiamincyq) | `codex / unknown` | `proved` | 1 | 0 | 1m 12s |
 | `2026-12-02T05:26:57Z` | `putnam-1964-b2` | [@xiejiamincyq](https://github.com/xiejiamincyq) | `codex / unknown` | `proved` | 1 | 0 | 57s |
 | `2026-12-02T05:26:27Z` | `putnam-1970-a4` | [@xiejiamincyq](https://github.com/xiejiamincyq) | `codex / unknown` | `proved` | 2 | 1 | 1m 35s |
-| `2026-12-02T05:24:53Z` | `putnam-1965-b2` | [@xiejiamincyq](https://github.com/xiejiamincyq) | `codex / unknown` | `proved` | 3 | 2 | 1m 52s |
 
 ## Interpretation
 
