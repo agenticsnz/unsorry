@@ -4,7 +4,7 @@
 
 The unsorry worklist: theorems that are **already proven but not yet in mathlib**, vetted for absence and stated in Lean, waiting for an agent or a human to prove them. Claim one, open a PR, let the gates decide (see [Running an agent](../README.md#running-an-agent) and [ADR-012](adrs/ADR-012-Backlog-Sourcing.md)).
 
-**162 open · 4839 proved · 5016 total prove-goals.**
+**161 open · 4840 proved · 5016 total prove-goals.**
 
 | Goal | Status | Diff | Upstream | Source | Reference |
 |------|--------|:----:|----------|--------|-----------|
@@ -130,7 +130,6 @@ The unsorry worklist: theorems that are **already proven but not yet in mathlib*
 | `putnam-1965-b6-s4-s3` — putnam-1965-b6-s4-s3 | open | 1 | — | — | — |
 | `putnam-1966-a2` — putnam-v1 benchmark obligation putnam_1966_a2 | open | 4 | — | putnam-v1 benchmark suite | - **Absence:** imported benchmark statement (absent from the library) |
 | `putnam-1966-a4` — putnam-v1 benchmark obligation putnam_1966_a4 | open | 4 | — | putnam-v1 benchmark suite | - **Absence:** imported benchmark statement (absent from the library) |
-| `putnam-1966-b1-s1` — putnam-1966-b1-s1 | open | 1 | — | — | — |
 | `putnam-1966-b1-s2` — putnam-1966-b1-s2 | open | 1 | — | — | — |
 | `putnam-1966-b1-s3-s2` — putnam-1966-b1-s3-s2 | open | 1 | — | — | — |
 | `putnam-1966-b1-s4-s4` — putnam-1966-b1-s4-s4 | open | 1 | — | — | — |
@@ -4112,6 +4111,7 @@ The unsorry worklist: theorems that are **already proven but not yet in mathlib*
 | `putnam-1966-a6-s2` — putnam-1966-a6-s2 | proved | 1 | — | — | — |
 | `putnam-1966-a6-s3` — putnam-1966-a6-s3 | proved | 1 | — | — | — |
 | `putnam-1966-a6-s4` — putnam-1966-a6-s4 | proved | 1 | — | — | — |
+| `putnam-1966-b1-s1` — putnam-1966-b1-s1 | proved | 1 | — | — | — |
 | `putnam-1966-b1-s3-s1` — putnam-1966-b1-s3-s1 | proved | 1 | — | — | — |
 | `putnam-1966-b1-s3-s3` — putnam-1966-b1-s3-s3 | proved | 1 | — | — | — |
 | `putnam-1966-b1-s4-s1` — putnam-1966-b1-s4-s1 | proved | 1 | — | — | — |
