@@ -4,7 +4,7 @@
 <rect width="900" height="100%" rx="18" fill="#ffffff"/>
 <rect x="0.5" y="0.5" width="899" height="445" rx="18" fill="none" stroke="#e2e8f0"/>
 <text x="32" y="44" font-family="Inter, system-ui, sans-serif" font-size="28" font-weight="700" fill="#334155">Unsorry Proof Graph</text>
-<text x="32" y="72" font-family="Inter, system-ui, sans-serif" font-size="13" fill="#64748b">5026 goals · 92 proved · 20 decomposition families</text>
+<text x="32" y="72" font-family="Inter, system-ui, sans-serif" font-size="13" fill="#64748b">5026 goals · 93 proved · 20 decomposition families</text>
 <rect x="32" y="123" width="15" height="15" rx="3" fill="#edf2f7" stroke="#94a3b8"/>
 <text x="58" y="136" font-family="Inter, system-ui, sans-serif" font-size="16" font-weight="650" fill="#334155">archived</text>
 <text x="58" y="154" font-family="Inter, system-ui, sans-serif" font-size="12" fill="#64748b">4747 of 5026 goals · 94%</text>
@@ -19,16 +19,16 @@
 <text x="740" y="195" font-family="Inter, system-ui, sans-serif" font-size="14" font-weight="700" fill="#334155">162</text>
 <rect x="32" y="227" width="15" height="15" rx="3" fill="#c6f6d5" stroke="#94a3b8"/>
 <text x="58" y="240" font-family="Inter, system-ui, sans-serif" font-size="16" font-weight="650" fill="#334155">proved</text>
-<text x="58" y="258" font-family="Inter, system-ui, sans-serif" font-size="12" fill="#64748b">92 of 5026 goals · 2%</text>
+<text x="58" y="258" font-family="Inter, system-ui, sans-serif" font-size="12" fill="#64748b">93 of 5026 goals · 2%</text>
 <rect x="300" y="229" width="420" height="24" rx="12" fill="#f1f5f9"/>
 <rect x="300" y="229" width="8" height="24" rx="12" fill="#c6f6d5"/>
-<text x="740" y="247" font-family="Inter, system-ui, sans-serif" font-size="14" font-weight="700" fill="#334155">92</text>
+<text x="740" y="247" font-family="Inter, system-ui, sans-serif" font-size="14" font-weight="700" fill="#334155">93</text>
 <rect x="32" y="279" width="15" height="15" rx="3" fill="#feebc8" stroke="#94a3b8"/>
 <text x="58" y="292" font-family="Inter, system-ui, sans-serif" font-size="16" font-weight="650" fill="#334155">blocked</text>
-<text x="58" y="310" font-family="Inter, system-ui, sans-serif" font-size="12" fill="#64748b">14 of 5026 goals · 0%</text>
+<text x="58" y="310" font-family="Inter, system-ui, sans-serif" font-size="12" fill="#64748b">13 of 5026 goals · 0%</text>
 <rect x="300" y="281" width="420" height="24" rx="12" fill="#f1f5f9"/>
 <rect x="300" y="281" width="6" height="24" rx="12" fill="#feebc8"/>
-<text x="740" y="299" font-family="Inter, system-ui, sans-serif" font-size="14" font-weight="700" fill="#334155">14</text>
+<text x="740" y="299" font-family="Inter, system-ui, sans-serif" font-size="14" font-weight="700" fill="#334155">13</text>
 <rect x="32" y="331" width="15" height="15" rx="3" fill="#bee3f8" stroke="#94a3b8"/>
 <text x="58" y="344" font-family="Inter, system-ui, sans-serif" font-size="16" font-weight="650" fill="#334155">translated</text>
 <text x="58" y="362" font-family="Inter, system-ui, sans-serif" font-size="12" fill="#64748b">9 of 5026 goals · 0%</text>
