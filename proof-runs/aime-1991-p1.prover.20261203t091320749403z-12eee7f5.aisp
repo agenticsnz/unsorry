@@ -1,0 +1,8 @@
+𝔸5.1.run.aime-1991-p1.prover.20261203t091320749403z-12eee7f5@2026-12-03
+γ≔unsorry.proof.run
+⟦Ω:Run⟧{id≜20261203t091320749403z-12eee7f5; goal≜aime-1991-p1; agent≜prover; outcome≜proved}
+⟦Π:Provenance⟧{solver≜inov8ru; provider≜hermes; model≜glm-5.3-flash}
+⟦Γ:Goal⟧{goal≜aime-1991-p1}
+⟦Λ:Metrics⟧{attempts≜1; solve_s≜3600; ended≜2026-12-03T09:13:20Z}
+⟦Σ:Artifact⟧{sha≜de97c3aefd8d019aac2b3a2ed26fc3f229bb92756b60a0aa2074ce557682d3ec}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩
