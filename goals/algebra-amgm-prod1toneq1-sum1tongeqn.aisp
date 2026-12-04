@@ -3,7 +3,7 @@
 ⟦Ω:Goal⟧{
   id≜algebra-amgm-prod1toneq1-sum1tongeqn
   phase≜prove
-  status≜open
+  status≜proved
   difficulty≜4
 }
 ⟦Σ:Source⟧{
@@ -14,7 +14,7 @@
 }
 ⟦Λ:Artifact⟧{
   lean≜goals/algebra-amgm-prod1toneq1-sum1tongeqn.lean
-  sha≜∅
-  aff≜-20
+  sha≜f5f57ebd69b2539f0097a6087ca0fc1af818cd4d95590520200b8fb06a4f8d58
+  aff≜-19
 }
 ⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩
