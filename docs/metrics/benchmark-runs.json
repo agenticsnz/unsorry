@@ -303,6 +303,17 @@
       },
       {
         "contributor": "inov8ru",
+        "ended": "2026-12-02T13:50:09Z",
+        "goal": "aime-1987-p8",
+        "model": "eterial-ai/glm-5.3-flash",
+        "outcome": "proved",
+        "passed": true,
+        "run_id": "20261202t135009441000z-2265b1f5",
+        "solve_s": 1178,
+        "verification": "kernel"
+      },
+      {
+        "contributor": "inov8ru",
         "ended": "2026-12-02T17:16:28Z",
         "goal": "amc12-2000-p5",
         "model": "llamacpp/unsloth/Qwen3.6-35B-A3B-UD-Q4_K_M",
@@ -387,6 +398,17 @@
         "passed": true,
         "run_id": "20261202t171628355226z-6682f33f",
         "solve_s": 22,
+        "verification": "kernel"
+      },
+      {
+        "contributor": "inov8ru",
+        "ended": "2026-12-03T09:13:20Z",
+        "goal": "aime-1991-p1",
+        "model": "hermes/glm-5.3-flash",
+        "outcome": "proved",
+        "passed": true,
+        "run_id": "20261203t091320749403z-12eee7f5",
+        "solve_s": 3600,
         "verification": "kernel"
       }
     ],
@@ -730,6 +752,39 @@
         "passed": true,
         "run_id": "20261202t052657230292z-f918a233",
         "solve_s": 57,
+        "verification": "kernel"
+      },
+      {
+        "contributor": "xiejiamincyq",
+        "ended": "2026-12-03T08:58:50Z",
+        "goal": "putnam-1966-b4",
+        "model": "codex",
+        "outcome": "proved",
+        "passed": true,
+        "run_id": "20261203t085850645690z-c33e686c",
+        "solve_s": 178,
+        "verification": "kernel"
+      },
+      {
+        "contributor": "xiejiamincyq",
+        "ended": "2026-12-03T08:59:18Z",
+        "goal": "putnam-1966-a6",
+        "model": "codex",
+        "outcome": "proved",
+        "passed": true,
+        "run_id": "20261203t085918610750z-14bb3411",
+        "solve_s": 30,
+        "verification": "kernel"
+      },
+      {
+        "contributor": "xiejiamincyq",
+        "ended": "2026-12-03T08:59:18Z",
+        "goal": "putnam-1969-b2",
+        "model": "codex",
+        "outcome": "proved",
+        "passed": true,
+        "run_id": "20261203t085918610820z-5f9739c0",
+        "solve_s": 222,
         "verification": "kernel"
       }
     ]
