@@ -1,12 +1,12 @@
 {
-  "prove_prs": 744,
-  "fork_prove_prs": 81,
-  "fork_merged": 79,
-  "fork_open": 1,
+  "prove_prs": 749,
+  "fork_prove_prs": 98,
+  "fork_merged": 80,
+  "fork_open": 17,
   "fork_closed_unmerged": 1,
-  "fork_waste_ratio": 0.0123,
-  "goals_with_multiple_prove_prs": 5,
-  "goals_with_fork_collision": 2,
+  "fork_waste_ratio": 0.0102,
+  "goals_with_multiple_prove_prs": 7,
+  "goals_with_fork_collision": 4,
   "estimated_wasted_gate_a_runs": 1,
   "top_collisions": [
     {
@@ -14,6 +14,18 @@
       "prove_prs": 2,
       "fork_prove_prs": 2,
       "merged": 2
+    },
+    {
+      "goal": "putnam-1966-b1-s1",
+      "prove_prs": 2,
+      "fork_prove_prs": 2,
+      "merged": 2
+    },
+    {
+      "goal": "putnam-1966-b1-s2",
+      "prove_prs": 2,
+      "fork_prove_prs": 2,
+      "merged": 1
     },
     {
       "goal": "putnam-1966-a1-s3",
