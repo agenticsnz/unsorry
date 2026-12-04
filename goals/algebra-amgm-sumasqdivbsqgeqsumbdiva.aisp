@@ -3,7 +3,7 @@
 ⟦Ω:Goal⟧{
   id≜algebra-amgm-sumasqdivbsqgeqsumbdiva
   phase≜prove
-  status≜open
+  status≜proved
   difficulty≜4
 }
 ⟦Σ:Source⟧{
@@ -14,7 +14,7 @@
 }
 ⟦Λ:Artifact⟧{
   lean≜goals/algebra-amgm-sumasqdivbsqgeqsumbdiva.lean
-  sha≜∅
-  aff≜-20
+  sha≜b7af9787ae768582a911ff1adb1dd2781a829b44bd20bcafadc49babf01dd2ab
+  aff≜-19
 }
 ⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩
