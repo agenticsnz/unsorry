@@ -3,7 +3,7 @@
 ⟦Ω:Goal⟧{
   id≜aimei-2000-p7
   phase≜prove
-  status≜open
+  status≜proved
   difficulty≜4
 }
 ⟦Σ:Source⟧{
@@ -14,7 +14,7 @@
 }
 ⟦Λ:Artifact⟧{
   lean≜goals/aimei-2000-p7.lean
-  sha≜∅
-  aff≜-20
+  sha≜f052e3fa669a59faa44df07c4ca009c4eb6cd89334bd07c6649e0c0fc122278b
+  aff≜-19
 }
 ⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩

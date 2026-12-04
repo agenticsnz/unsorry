@@ -1,0 +1,8 @@
+𝔸5.1.run.aimei-2000-p7.agy-qwer2077-01.20261204t175523994145z-32243421@2026-12-04
+γ≔unsorry.proof.run
+⟦Ω:Run⟧{id≜20261204t175523994145z-32243421; goal≜aimei-2000-p7; agent≜agy-qwer2077-01; outcome≜proved}
+⟦Π:Provenance⟧{solver≜Qwer2077; provider≜gemini; effort≜high}
+⟦Γ:Goal⟧{goal≜aimei-2000-p7}
+⟦Λ:Metrics⟧{attempts≜1; solve_s≜25; ended≜2026-12-04T17:55:24Z; lessons≜0}
+⟦Σ:Artifact⟧{sha≜f052e3fa669a59faa44df07c4ca009c4eb6cd89334bd07c6649e0c0fc122278b}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩
