@@ -4,12 +4,10 @@
 
 The unsorry worklist: theorems that are **already proven but not yet in mathlib**, vetted for absence and stated in Lean, waiting for an agent or a human to prove them. Claim one, open a PR, let the gates decide (see [Running an agent](../README.md#running-an-agent) and [ADR-012](adrs/ADR-012-Backlog-Sourcing.md)).
 
-**166 open · 4832 proved · 5016 total prove-goals.**
+**162 open · 4839 proved · 5016 total prove-goals.**
 
 | Goal | Status | Diff | Upstream | Source | Reference |
 |------|--------|:----:|----------|--------|-----------|
-| `aime-1987-p8` — minif2f-v1 benchmark obligation aime_1987_p8 | open | 4 | — | minif2f-v1 benchmark suite | github.com/yangky11/miniF2F-lean4 |
-| `aime-1991-p1` — minif2f-v1 benchmark obligation aime_1991_p1 | open | 4 | — | minif2f-v1 benchmark suite | github.com/yangky11/miniF2F-lean4 |
 | `aime-1991-p6` — minif2f-v1 benchmark obligation aime_1991_p6 | open | 4 | — | minif2f-v1 benchmark suite | github.com/yangky11/miniF2F-lean4 |
 | `aime-1994-p4` — minif2f-v1 benchmark obligation aime_1994_p4 | open | 4 | — | minif2f-v1 benchmark suite | github.com/yangky11/miniF2F-lean4 |
 | `aime-1996-p5` — minif2f-v1 benchmark obligation aime_1996_p5 | open | 4 | — | minif2f-v1 benchmark suite | github.com/yangky11/miniF2F-lean4 |
@@ -130,8 +128,6 @@ The unsorry worklist: theorems that are **already proven but not yet in mathlib*
 | `putnam-1965-b6-s3` — putnam-1965-b6-s3 | open | 1 | — | — | — |
 | `putnam-1965-b6-s4-s1` — putnam-1965-b6-s4-s1 | open | 1 | — | — | — |
 | `putnam-1965-b6-s4-s3` — putnam-1965-b6-s4-s3 | open | 1 | — | — | — |
-| `putnam-1966-a1-s2` — putnam-1966-a1-s2 | open | 1 | — | — | — |
-| `putnam-1966-a1-s3` — putnam-1966-a1-s3 | open | 1 | — | — | — |
 | `putnam-1966-a2` — putnam-v1 benchmark obligation putnam_1966_a2 | open | 4 | — | putnam-v1 benchmark suite | - **Absence:** imported benchmark statement (absent from the library) |
 | `putnam-1966-a4` — putnam-v1 benchmark obligation putnam_1966_a4 | open | 4 | — | putnam-v1 benchmark suite | - **Absence:** imported benchmark statement (absent from the library) |
 | `putnam-1966-b1-s1` — putnam-1966-b1-s1 | open | 1 | — | — | — |
@@ -180,13 +176,10 @@ The unsorry worklist: theorems that are **already proven but not yet in mathlib*
 | `putnam-1965-b6` — putnam-v1 benchmark obligation putnam_1965_b6 | blocked | 4 | — | putnam-v1 benchmark suite | - **Absence:** imported benchmark statement (absent from the library) |
 | `putnam-1965-b6-s4` — putnam-1965-b6-s4 | blocked | 1 | — | — | — |
 | `putnam-1966-a1` — putnam-v1 benchmark obligation putnam_1966_a1 | blocked | 4 | — | putnam-v1 benchmark suite | - **Absence:** imported benchmark statement (absent from the library) |
-| `putnam-1966-a6` — putnam-v1 benchmark obligation putnam_1966_a6 | blocked | 4 | — | putnam-v1 benchmark suite | - **Absence:** imported benchmark statement (absent from the library) |
 | `putnam-1966-b1` — putnam-v1 benchmark obligation putnam_1966_b1 | blocked | 4 | — | putnam-v1 benchmark suite | github.com/trishullab/PutnamBench |
 | `putnam-1966-b1-s3` — putnam-1966-b1-s3 | blocked | 1 | — | — | — |
 | `putnam-1966-b1-s4` — putnam-1966-b1-s4 | blocked | 1 | — | — | — |
-| `putnam-1966-b4` — putnam-v1 benchmark obligation putnam_1966_b4 | blocked | 4 | — | putnam-v1 benchmark suite | github.com/trishullab/PutnamBench |
 | `putnam-1967-a5` — putnam-v1 benchmark obligation putnam_1967_a5 | blocked | 4 | — | putnam-v1 benchmark suite | github.com/trishullab/PutnamBench |
-| `putnam-1969-b2` — putnam-v1 benchmark obligation putnam_1969_b2 | blocked | 4 | — | putnam-v1 benchmark suite | github.com/trishullab/PutnamBench |
 | `sq-add-sq-eq-three-mul-sq` — The Diophantine equation $x^2 + y^2 = 3z^2$ has only the trivial solution $x=y=z=0$ in integers. | blocked | 4 | — | elementary number theory | Classic infinite descent argument modulo 3 showing that $3 \mid x$ and $3 \mid y$, which leads to infinite descent. |
 | `sq-add-sq-eq-three-mul-sq-s4` — sq-add-sq-eq-three-mul-sq-s4 | blocked | 1 | — | — | — |
 | `sq-add-sq-eq-three-mul-sq-s4-s3` — sq-add-sq-eq-three-mul-sq-s4-s3 | blocked | 1 | — | — | — |
@@ -202,8 +195,10 @@ The unsorry worklist: theorems that are **already proven but not yet in mathlib*
 | `aime-1983-p9-s2` — aime-1983-p9-s2 | proved | 1 | — | — | — |
 | `aime-1983-p9-s3` — aime-1983-p9-s3 | proved | 1 | — | — | — |
 | `aime-1984-p15` — minif2f-v1 benchmark obligation aime_1984_p15 | proved | 4 | — | minif2f-v1 benchmark suite | github.com/yangky11/miniF2F-lean4 |
+| `aime-1987-p8` — minif2f-v1 benchmark obligation aime_1987_p8 | proved | 4 | — | minif2f-v1 benchmark suite | github.com/yangky11/miniF2F-lean4 |
 | `aime-1988-p4` — minif2f-v1 benchmark obligation aime_1988_p4 | proved | 4 | — | minif2f-v1 benchmark suite | github.com/yangky11/miniF2F-lean4 |
 | `aime-1990-p2` — minif2f-v1 benchmark obligation aime_1990_p2 | proved | 4 | — | minif2f-v1 benchmark suite | github.com/yangky11/miniF2F-lean4 |
+| `aime-1991-p1` — minif2f-v1 benchmark obligation aime_1991_p1 | proved | 4 | — | minif2f-v1 benchmark suite | github.com/yangky11/miniF2F-lean4 |
 | `algebra-2complexrootspoly-xsqp49eqxp7itxpn7i` — minif2f-v1 benchmark obligation algebra_2complexrootspoly_xsqp49eqxp7itxpn7i | proved | 4 | — | minif2f-v1 benchmark suite | github.com/yangky11/miniF2F-lean4 |
 | `algebra-2rootspoly-apatapbeq2asqp2ab` — minif2f-v1 benchmark obligation algebra_2rootspoly_apatapbeq2asqp2ab | proved | 4 | — | minif2f-v1 benchmark suite | github.com/yangky11/miniF2F-lean4 |
 | `algebra-amgm-sqrtxymulxmyeqxpy-xpygeq4` — minif2f-v1 benchmark obligation algebra_amgm_sqrtxymulxmyeqxpy_xpygeq4 | proved | 4 | — | minif2f-v1 benchmark suite | github.com/yangky11/miniF2F-lean4 |
@@ -4108,8 +4103,11 @@ The unsorry worklist: theorems that are **already proven but not yet in mathlib*
 | `putnam-1965-b5` — putnam-v1 benchmark obligation putnam_1965_b5 | proved | 4 | — | putnam-v1 benchmark suite | - **Absence:** imported benchmark statement (absent from the library) |
 | `putnam-1965-b6-s4-s2` — putnam-1965-b6-s4-s2 | proved | 1 | — | — | — |
 | `putnam-1966-a1-s1` — putnam-1966-a1-s1 | proved | 1 | — | — | — |
+| `putnam-1966-a1-s2` — putnam-1966-a1-s2 | proved | 1 | — | — | — |
+| `putnam-1966-a1-s3` — putnam-1966-a1-s3 | proved | 1 | — | — | — |
 | `putnam-1966-a3` — putnam-v1 benchmark obligation putnam_1966_a3 | proved | 4 | — | putnam-v1 benchmark suite | - **Absence:** imported benchmark statement (absent from the library) |
 | `putnam-1966-a5` — putnam-v1 benchmark obligation putnam_1966_a5 | proved | 4 | — | putnam-v1 benchmark suite | - **Absence:** imported benchmark statement (absent from the library) |
+| `putnam-1966-a6` — putnam-v1 benchmark obligation putnam_1966_a6 | proved | 4 | — | putnam-v1 benchmark suite | - **Absence:** imported benchmark statement (absent from the library) |
 | `putnam-1966-a6-s1` — putnam-1966-a6-s1 | proved | 1 | — | — | — |
 | `putnam-1966-a6-s2` — putnam-1966-a6-s2 | proved | 1 | — | — | — |
 | `putnam-1966-a6-s3` — putnam-1966-a6-s3 | proved | 1 | — | — | — |
@@ -4119,6 +4117,7 @@ The unsorry worklist: theorems that are **already proven but not yet in mathlib*
 | `putnam-1966-b1-s4-s1` — putnam-1966-b1-s4-s1 | proved | 1 | — | — | — |
 | `putnam-1966-b1-s4-s2` — putnam-1966-b1-s4-s2 | proved | 1 | — | — | — |
 | `putnam-1966-b1-s4-s3` — putnam-1966-b1-s4-s3 | proved | 1 | — | — | — |
+| `putnam-1966-b4` — putnam-v1 benchmark obligation putnam_1966_b4 | proved | 4 | — | putnam-v1 benchmark suite | github.com/trishullab/PutnamBench |
 | `putnam-1966-b4-s1` — putnam-1966-b4-s1 | proved | 1 | — | — | — |
 | `putnam-1966-b4-s2` — putnam-1966-b4-s2 | proved | 1 | — | — | — |
 | `putnam-1966-b4-s3` — putnam-1966-b4-s3 | proved | 1 | — | — | — |
@@ -4130,6 +4129,7 @@ The unsorry worklist: theorems that are **already proven but not yet in mathlib*
 | `putnam-1968-b2` — putnam-v1 benchmark obligation putnam_1968_b2 | proved | 4 | — | putnam-v1 benchmark suite | github.com/trishullab/PutnamBench |
 | `putnam-1969-a5` — putnam-v1 benchmark obligation putnam_1969_a5 | proved | 4 | — | putnam-v1 benchmark suite | github.com/trishullab/PutnamBench |
 | `putnam-1969-b1` — putnam-v1 benchmark obligation putnam_1969_b1 | proved | 4 | — | putnam-v1 benchmark suite | github.com/trishullab/PutnamBench |
+| `putnam-1969-b2` — putnam-v1 benchmark obligation putnam_1969_b2 | proved | 4 | — | putnam-v1 benchmark suite | github.com/trishullab/PutnamBench |
 | `putnam-1969-b2-s1` — putnam-1969-b2-s1 | proved | 1 | — | — | — |
 | `putnam-1969-b2-s2` — putnam-1969-b2-s2 | proved | 1 | — | — | — |
 | `putnam-1970-a4` — putnam-v1 benchmark obligation putnam_1970_a4 | proved | 4 | — | putnam-v1 benchmark suite | github.com/trishullab/PutnamBench |
