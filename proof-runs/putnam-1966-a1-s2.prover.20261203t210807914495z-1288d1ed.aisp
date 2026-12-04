@@ -1,0 +1,8 @@
+𝔸5.1.run.putnam-1966-a1-s2.prover.20261203t210807914495z-1288d1ed@2026-12-03
+γ≔unsorry.proof.run
+⟦Ω:Run⟧{id≜20261203t210807914495z-1288d1ed; goal≜putnam-1966-a1-s2; agent≜prover; outcome≜proved}
+⟦Π:Provenance⟧{solver≜inov8ru; provider≜hermes; model≜glm-5.3-flash}
+⟦Γ:Goal⟧{goal≜putnam-1966-a1-s2}
+⟦Λ:Metrics⟧{attempts≜5; solve_s≜1500; ended≜2026-12-03T21:08:07Z}
+⟦Σ:Artifact⟧{sha≜a3e88f12c97dbb7f84039962a76ec273488815d8e8330da67bad10fd6c1a6ca3}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩
