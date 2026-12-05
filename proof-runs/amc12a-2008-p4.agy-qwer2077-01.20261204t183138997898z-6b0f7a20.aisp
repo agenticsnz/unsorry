@@ -1,0 +1,8 @@
+𝔸5.1.run.amc12a-2008-p4.agy-qwer2077-01.20261204t183138997898z-6b0f7a20@2026-12-04
+γ≔unsorry.proof.run
+⟦Ω:Run⟧{id≜20261204t183138997898z-6b0f7a20; goal≜amc12a-2008-p4; agent≜agy-qwer2077-01; outcome≜proved}
+⟦Π:Provenance⟧{solver≜Qwer2077; provider≜gemini; effort≜high}
+⟦Γ:Goal⟧{goal≜amc12a-2008-p4}
+⟦Λ:Metrics⟧{attempts≜2; solve_s≜21; ended≜2026-12-04T18:31:39Z; lessons≜0}
+⟦Σ:Artifact⟧{sha≜bafd268e30367eac77496025622b21303ad1ac5ab18b61499e2692afea16a6a5}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩
