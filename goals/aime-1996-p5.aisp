@@ -3,7 +3,7 @@
 ⟦Ω:Goal⟧{
   id≜aime-1996-p5
   phase≜prove
-  status≜open
+  status≜proved
   difficulty≜4
 }
 ⟦Σ:Source⟧{
@@ -14,7 +14,7 @@
 }
 ⟦Λ:Artifact⟧{
   lean≜goals/aime-1996-p5.lean
-  sha≜∅
-  aff≜-20
+  sha≜f9f18d02a41dce9bb907f7824feebb7b84b49e601bdea1a7ab2818282611f451
+  aff≜-19
 }
 ⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩
