@@ -4,7 +4,7 @@
 
 The unsorry worklist: theorems that are **already proven but not yet in mathlib**, vetted for absence and stated in Lean, waiting for an agent or a human to prove them. Claim one, open a PR, let the gates decide (see [Running an agent](../README.md#running-an-agent) and [ADR-012](adrs/ADR-012-Backlog-Sourcing.md)).
 
-**160 open · 4841 proved · 5016 total prove-goals.**
+**159 open · 4842 proved · 5016 total prove-goals.**
 
 | Goal | Status | Diff | Upstream | Source | Reference |
 |------|--------|:----:|----------|--------|-----------|
@@ -12,7 +12,6 @@ The unsorry worklist: theorems that are **already proven but not yet in mathlib*
 | `aime-1994-p4` — minif2f-v1 benchmark obligation aime_1994_p4 | open | 4 | — | minif2f-v1 benchmark suite | github.com/yangky11/miniF2F-lean4 |
 | `aime-1996-p5` — minif2f-v1 benchmark obligation aime_1996_p5 | open | 4 | — | minif2f-v1 benchmark suite | github.com/yangky11/miniF2F-lean4 |
 | `aime-1997-p11` — minif2f-v1 benchmark obligation aime_1997_p11 | open | 4 | — | minif2f-v1 benchmark suite | github.com/yangky11/miniF2F-lean4 |
-| `aimei-2000-p7` — minif2f-v1 benchmark obligation aimeI_2000_p7 | open | 4 | — | minif2f-v1 benchmark suite | github.com/yangky11/miniF2F-lean4 |
 | `aimeii-2001-p3` — minif2f-v1 benchmark obligation aimeII_2001_p3 | open | 4 | — | minif2f-v1 benchmark suite | github.com/yangky11/miniF2F-lean4 |
 | `aimeii-2020-p6` — minif2f-v1 benchmark obligation aimeII_2020_p6 | open | 4 | — | minif2f-v1 benchmark suite | github.com/yangky11/miniF2F-lean4 |
 | `algebra-2rootsintpoly-am10tap11eqasqpam110` — minif2f-v1 benchmark obligation algebra_2rootsintpoly_am10tap11eqasqpam110 | open | 4 | — | minif2f-v1 benchmark suite | github.com/yangky11/miniF2F-lean4 |
@@ -197,6 +196,7 @@ The unsorry worklist: theorems that are **already proven but not yet in mathlib*
 | `aime-1988-p4` — minif2f-v1 benchmark obligation aime_1988_p4 | proved | 4 | — | minif2f-v1 benchmark suite | github.com/yangky11/miniF2F-lean4 |
 | `aime-1990-p2` — minif2f-v1 benchmark obligation aime_1990_p2 | proved | 4 | — | minif2f-v1 benchmark suite | github.com/yangky11/miniF2F-lean4 |
 | `aime-1991-p1` — minif2f-v1 benchmark obligation aime_1991_p1 | proved | 4 | — | minif2f-v1 benchmark suite | github.com/yangky11/miniF2F-lean4 |
+| `aimei-2000-p7` — minif2f-v1 benchmark obligation aimeI_2000_p7 | proved | 4 | — | minif2f-v1 benchmark suite | github.com/yangky11/miniF2F-lean4 |
 | `algebra-2complexrootspoly-xsqp49eqxp7itxpn7i` — minif2f-v1 benchmark obligation algebra_2complexrootspoly_xsqp49eqxp7itxpn7i | proved | 4 | — | minif2f-v1 benchmark suite | github.com/yangky11/miniF2F-lean4 |
 | `algebra-2rootspoly-apatapbeq2asqp2ab` — minif2f-v1 benchmark obligation algebra_2rootspoly_apatapbeq2asqp2ab | proved | 4 | — | minif2f-v1 benchmark suite | github.com/yangky11/miniF2F-lean4 |
 | `algebra-amgm-sqrtxymulxmyeqxpy-xpygeq4` — minif2f-v1 benchmark obligation algebra_amgm_sqrtxymulxmyeqxpy_xpygeq4 | proved | 4 | — | minif2f-v1 benchmark suite | github.com/yangky11/miniF2F-lean4 |
