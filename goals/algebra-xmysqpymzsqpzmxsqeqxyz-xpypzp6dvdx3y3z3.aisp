@@ -3,7 +3,7 @@
 ⟦Ω:Goal⟧{
   id≜algebra-xmysqpymzsqpzmxsqeqxyz-xpypzp6dvdx3y3z3
   phase≜prove
-  status≜open
+  status≜proved
   difficulty≜4
 }
 ⟦Σ:Source⟧{
@@ -14,7 +14,7 @@
 }
 ⟦Λ:Artifact⟧{
   lean≜goals/algebra-xmysqpymzsqpzmxsqeqxyz-xpypzp6dvdx3y3z3.lean
-  sha≜∅
-  aff≜-20
+  sha≜dcba11ae78a78c8c5f3245223f33350cea94bcbcae3074044a55a85b2c3ac18d
+  aff≜-19
 }
 ⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩
