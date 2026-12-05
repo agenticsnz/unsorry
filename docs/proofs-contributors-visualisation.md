@@ -6,9 +6,9 @@ A visualiser for the swarm's proof graph (issue #371): every prove-goal, its sta
 
 > An **interactive** version — pan/zoom, click-to-detail panel, filterable table — is generated alongside this file at [`docs/proofs-contributors-visualisation.html`](proofs-contributors-visualisation.html) (open it locally or via GitHub Pages; the browser renders it, GitHub shows the source).
 
-**5026 goals — 155 open · 13 blocked · 2 flagged · 9 translated · 100 proved · 4747 archived.** 20 decomposition families shown below; standalone goals (no lineage) are folded into one summary cluster per status — the interactive page expands a cluster into its goals on click, and every goal is listed individually in the table.
+**5026 goals — 154 open · 13 blocked · 2 flagged · 9 translated · 101 proved · 4747 archived.** 20 decomposition families shown below; standalone goals (no lineage) are folded into one summary cluster per status — the interactive page expands a cluster into its goals on click, and every goal is listed individually in the table.
 
-Solving agent, PR and the GitHub user who merged it are resolved from the `prove(…)` merge commits (45 of 100 proved goals carry a per-goal prove-PR; the rest predate that convention and are left blank). The **solver** shows the recorded AISP login only — never guessed (ADR-023), so a goal with no recorded solver shows “—”; **merged by** is the GitHub user who landed the PR (who merged it, not who solved it), shown in its own column so the two are never conflated. The model comes from recorded provenance only.
+Solving agent, PR and the GitHub user who merged it are resolved from the `prove(…)` merge commits (46 of 101 proved goals carry a per-goal prove-PR; the rest predate that convention and are left blank). The **solver** shows the recorded AISP login only — never guessed (ADR-023), so a goal with no recorded solver shows “—”; **merged by** is the GitHub user who landed the PR (who merged it, not who solved it), shown in its own column so the two are never conflated. The model comes from recorded provenance only.
 
 ## Dependency lineage
 
@@ -326,13 +326,13 @@ flowchart LR
   g_sq_add_sq_eq_three_mul_sq_s4_s3 --> g_sq_add_sq_eq_three_mul_sq_s4_s3_s1
   g_sq_add_sq_eq_three_mul_sq_s4_s3 --> g_sq_add_sq_eq_three_mul_sq_s4_s3_s2
   g_sq_add_sq_eq_three_mul_sq_s4_s3 --> g_sq_add_sq_eq_three_mul_sq_s4_s3_s3
-  cluster_open(["open · 140"])
+  cluster_open(["open · 139"])
   class cluster_open open;
   cluster_flagged(["flagged · 2"])
   class cluster_flagged flagged;
   cluster_translated(["translated · 9"])
   class cluster_translated translated;
-  cluster_proved(["proved · 49"])
+  cluster_proved(["proved · 50"])
   class cluster_proved proved;
   cluster_archived(["archived · 4747"])
   class cluster_archived unknown;
@@ -347,7 +347,6 @@ Legend: proved #c6f6d5 · open #e2e8f0 · blocked #feebc8 · flagged #fed7d7 · 
 | [`aime-1994-p4`](https://github.com/agenticsnz/unsorry/blob/main/goals/aime-1994-p4.lean) | open | 4 | — | — | — | — | — |
 | [`aime-1996-p5`](https://github.com/agenticsnz/unsorry/blob/main/goals/aime-1996-p5.lean) | open | 4 | — | — | — | — | — |
 | [`aime-1997-p11`](https://github.com/agenticsnz/unsorry/blob/main/goals/aime-1997-p11.lean) | open | 4 | — | — | — | — | — |
-| [`aimeii-2001-p3`](https://github.com/agenticsnz/unsorry/blob/main/goals/aimeii-2001-p3.lean) | open | 4 | — | — | — | — | — |
 | [`algebra-2rootsintpoly-am10tap11eqasqpam110`](https://github.com/agenticsnz/unsorry/blob/main/goals/algebra-2rootsintpoly-am10tap11eqasqpam110.lean) | open | 4 | — | — | — | — | — |
 | [`algebra-2varlineareq-xpeeq7-2xpeeq3-eeq11-xeqn4`](https://github.com/agenticsnz/unsorry/blob/main/goals/algebra-2varlineareq-xpeeq7-2xpeeq3-eeq11-xeqn4.lean) | open | 4 | — | — | — | — | — |
 | [`algebra-3rootspoly-amdtamctambeqnasqmbpctapcbtdpasqmbpctapcbta`](https://github.com/agenticsnz/unsorry/blob/main/goals/algebra-3rootspoly-amdtamctambeqnasqmbpctapcbtdpasqmbpctapcbta.lean) | open | 4 | — | — | — | — | — |
@@ -536,6 +535,7 @@ Legend: proved #c6f6d5 · open #e2e8f0 · blocked #feebc8 · flagged #fed7d7 · 
 | [`aime-1991-p1`](https://github.com/agenticsnz/unsorry/blob/main/goals/aime-1991-p1.lean) | proved | 4 | — | inov8ru · `glm-5.3-flash` | — | — | 2026-12-03 |
 | [`aime-1991-p6`](https://github.com/agenticsnz/unsorry/blob/main/goals/aime-1991-p6.lean) | proved | 4 | agy-qwer2077-01 | Qwer2077 | Qwer2077 | [#7305](https://github.com/agenticsnz/unsorry/pull/7305) | 2026-12-05 |
 | [`aimei-2000-p7`](https://github.com/agenticsnz/unsorry/blob/main/goals/aimei-2000-p7.lean) | proved | 4 | agy-qwer2077-01 | Qwer2077 | Qwer2077 | [#7301](https://github.com/agenticsnz/unsorry/pull/7301) | 2026-12-05 |
+| [`aimeii-2001-p3`](https://github.com/agenticsnz/unsorry/blob/main/goals/aimeii-2001-p3.lean) | proved | 4 | agy-qwer2077-01 | Qwer2077 | Qwer2077 | [#7304](https://github.com/agenticsnz/unsorry/pull/7304) | 2026-12-05 |
 | [`aimeii-2020-p6`](https://github.com/agenticsnz/unsorry/blob/main/goals/aimeii-2020-p6.lean) | proved | 4 | agy-qwer2077-01 | Qwer2077 | Qwer2077 | [#7302](https://github.com/agenticsnz/unsorry/pull/7302) | 2026-12-05 |
 | [`algebra-2complexrootspoly-xsqp49eqxp7itxpn7i`](https://github.com/agenticsnz/unsorry/blob/main/goals/algebra-2complexrootspoly-xsqp49eqxp7itxpn7i.lean) | proved | 4 | — | inov8ru · `unsloth/Qwen3.6-35B-A3B-UD-Q4_K_M` | — | — | 2026-12-02 |
 | [`algebra-2rootspoly-apatapbeq2asqp2ab`](https://github.com/agenticsnz/unsorry/blob/main/goals/algebra-2rootspoly-apatapbeq2asqp2ab.lean) | proved | 4 | — | inov8ru · `unsloth/Qwen3.6-35B-A3B-UD-Q4_K_M` | — | — | 2026-12-02 |
