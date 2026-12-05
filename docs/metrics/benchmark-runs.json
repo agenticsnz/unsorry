@@ -410,6 +410,17 @@
         "run_id": "20261203t091320749403z-12eee7f5",
         "solve_s": 3600,
         "verification": "kernel"
+      },
+      {
+        "contributor": "Qwer2077",
+        "ended": "2026-12-04T17:55:24Z",
+        "goal": "aimei-2000-p7",
+        "model": "gemini",
+        "outcome": "proved",
+        "passed": true,
+        "run_id": "20261204t175523994145z-32243421",
+        "solve_s": 25,
+        "verification": "kernel"
       }
     ],
     "putnam-v1": [

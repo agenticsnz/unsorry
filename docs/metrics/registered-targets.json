@@ -932,7 +932,7 @@
           "difficulty": 4,
           "id": "aimei-2000-p7",
           "run_snippet": "./swarm/run.sh --goal aimei-2000-p7",
-          "status": "open"
+          "status": "proved"
         },
         {
           "credit": "credited",
@@ -2556,16 +2556,16 @@
       "license": "MIT",
       "mathlib_pin": "f897ebcf72cd16f89ab4577d0c826cd14afaafc7",
       "pass_at": {},
-      "proved": 17,
+      "proved": 18,
       "run_snippet": "./swarm/run.sh --goal minif2f-v1-suite",
       "stats": {
         "best_solve_s": 22,
-        "contributors": 2,
+        "contributors": 3,
         "failed_runs": 8,
-        "median_solve_s": 255,
-        "success_rate": 0.68,
-        "successful_runs": 17,
-        "total_runs": 25,
+        "median_solve_s": 250,
+        "success_rate": 0.6923,
+        "successful_runs": 18,
+        "total_runs": 26,
         "worst_solve_s": 3600
       },
       "supplier": "yangky11",
