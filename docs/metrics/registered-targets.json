@@ -75,7 +75,7 @@
           "difficulty": 4,
           "id": "brualdi-ch11-20",
           "run_snippet": "./swarm/run.sh --goal brualdi-ch11-20",
-          "status": "open"
+          "status": "proved"
         },
         {
           "credit": "credited",
@@ -173,14 +173,14 @@
           "difficulty": 4,
           "id": "brualdi-ch3-18",
           "run_snippet": "./swarm/run.sh --goal brualdi-ch3-18",
-          "status": "open"
+          "status": "proved"
         },
         {
           "credit": "credited",
           "difficulty": 4,
           "id": "brualdi-ch3-27",
           "run_snippet": "./swarm/run.sh --goal brualdi-ch3-27",
-          "status": "open"
+          "status": "proved"
         },
         {
           "credit": "credited",
@@ -250,14 +250,14 @@
           "difficulty": 4,
           "id": "brualdi-ch6-9",
           "run_snippet": "./swarm/run.sh --goal brualdi-ch6-9",
-          "status": "open"
+          "status": "proved"
         },
         {
           "credit": "credited",
           "difficulty": 4,
           "id": "brualdi-ch7-15",
           "run_snippet": "./swarm/run.sh --goal brualdi-ch7-15",
-          "status": "open"
+          "status": "proved"
         },
         {
           "credit": "credited",
@@ -677,16 +677,16 @@
       "license": "MIT",
       "mathlib_pin": "f897ebcf72cd16f89ab4577d0c826cd14afaafc7",
       "pass_at": {},
-      "proved": 12,
+      "proved": 17,
       "run_snippet": "./swarm/run.sh --goal combibench-v1-suite",
       "stats": {
         "best_solve_s": 18,
-        "contributors": 1,
+        "contributors": 2,
         "failed_runs": 0,
-        "median_solve_s": 59,
+        "median_solve_s": 38,
         "success_rate": 1.0,
-        "successful_runs": 12,
-        "total_runs": 12,
+        "successful_runs": 17,
+        "total_runs": 17,
         "worst_solve_s": 778
       },
       "supplier": "MoonshotAI",
@@ -911,21 +911,21 @@
           "difficulty": 4,
           "id": "aime-1994-p4",
           "run_snippet": "./swarm/run.sh --goal aime-1994-p4",
-          "status": "open"
+          "status": "proved"
         },
         {
           "credit": "credited",
           "difficulty": 4,
           "id": "aime-1996-p5",
           "run_snippet": "./swarm/run.sh --goal aime-1996-p5",
-          "status": "open"
+          "status": "proved"
         },
         {
           "credit": "credited",
           "difficulty": 4,
           "id": "aime-1997-p11",
           "run_snippet": "./swarm/run.sh --goal aime-1997-p11",
-          "status": "open"
+          "status": "proved"
         },
         {
           "credit": "credited",
@@ -995,7 +995,7 @@
           "difficulty": 4,
           "id": "algebra-amgm-prod1toneq1-sum1tongeqn",
           "run_snippet": "./swarm/run.sh --goal algebra-amgm-prod1toneq1-sum1tongeqn",
-          "status": "open"
+          "status": "proved"
         },
         {
           "credit": "credited",
@@ -1079,14 +1079,14 @@
           "difficulty": 4,
           "id": "amc12-2000-p11",
           "run_snippet": "./swarm/run.sh --goal amc12-2000-p11",
-          "status": "open"
+          "status": "proved"
         },
         {
           "credit": "credited",
           "difficulty": 4,
           "id": "amc12-2000-p15",
           "run_snippet": "./swarm/run.sh --goal amc12-2000-p15",
-          "status": "open"
+          "status": "proved"
         },
         {
           "credit": "credited",
@@ -1100,7 +1100,7 @@
           "difficulty": 4,
           "id": "amc12-2001-p2",
           "run_snippet": "./swarm/run.sh --goal amc12-2001-p2",
-          "status": "open"
+          "status": "proved"
         },
         {
           "credit": "credited",
@@ -1114,14 +1114,14 @@
           "difficulty": 4,
           "id": "amc12a-2002-p1",
           "run_snippet": "./swarm/run.sh --goal amc12a-2002-p1",
-          "status": "open"
+          "status": "proved"
         },
         {
           "credit": "credited",
           "difficulty": 4,
           "id": "amc12a-2002-p12",
           "run_snippet": "./swarm/run.sh --goal amc12a-2002-p12",
-          "status": "open"
+          "status": "proved"
         },
         {
           "credit": "credited",
@@ -1170,7 +1170,7 @@
           "difficulty": 4,
           "id": "amc12a-2008-p4",
           "run_snippet": "./swarm/run.sh --goal amc12a-2008-p4",
-          "status": "open"
+          "status": "proved"
         },
         {
           "credit": "credited",
@@ -1184,7 +1184,7 @@
           "difficulty": 4,
           "id": "amc12a-2009-p15",
           "run_snippet": "./swarm/run.sh --goal amc12a-2009-p15",
-          "status": "open"
+          "status": "proved"
         },
         {
           "credit": "credited",
@@ -2556,16 +2556,16 @@
       "license": "MIT",
       "mathlib_pin": "f897ebcf72cd16f89ab4577d0c826cd14afaafc7",
       "pass_at": {},
-      "proved": 23,
+      "proved": 34,
       "run_snippet": "./swarm/run.sh --goal minif2f-v1-suite",
       "stats": {
         "best_solve_s": 15,
         "contributors": 3,
         "failed_runs": 8,
-        "median_solve_s": 103,
-        "success_rate": 0.7419,
-        "successful_runs": 23,
-        "total_runs": 31,
+        "median_solve_s": 28,
+        "success_rate": 0.8095,
+        "successful_runs": 34,
+        "total_runs": 42,
         "worst_solve_s": 3600
       },
       "supplier": "yangky11",

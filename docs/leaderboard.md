@@ -4,28 +4,28 @@
 
 Verified output comes from active `library/index` records plus archived index records only after their active copy has been retired; append-only terminal-run telemetry comes from `proof-runs/`. Rates cover only logged runs and never guess historical failures from Git history. Timing is contributor-reported local proof plus verification time.
 
-**4783 verified proofs · 4474 attributed · 309 historical/unknown · 476 logged terminal runs.**
+**4783 verified proofs · 4474 attributed · 309 historical/unknown · 492 logged terminal runs.**
 
 ## Efficiency Baseline
 
 | Metric | Value |
 |--------|------:|
-| Successful terminal runs | 103 |
+| Successful terminal runs | 119 |
 | Failed terminal runs | 373 |
 | Decomposed after failure | 35 |
 | Failed without decomposition | 338 |
-| Run success rate | 21.6% |
-| Provider attempts | 673 |
-| Failed attempts | 570 |
-| Attempt yield | 15.3% |
-| Recorded run time | 127h 16m |
-| Median / p90 run time | 7m 37s / 32m 6s |
-| Verified successes per recorded hour | 0.81 |
-| Proofs with run telemetry | 103 (2.1%) |
+| Run success rate | 24.2% |
+| Provider attempts | 702 |
+| Failed attempts | 583 |
+| Attempt yield | 17.0% |
+| Recorded run time | 127h 30m |
+| Median / p90 run time | 7m 24s / 32m 5s |
+| Verified successes per recorded hour | 0.93 |
+| Proofs with run telemetry | 119 (2.5%) |
 
 ## Work Queue
 
-**5026 goals · 4747 archived · 13 blocked · 2 flagged · 154 open · 101 proved · 9 translated.**
+**5026 goals · 4747 archived · 13 blocked · 2 flagged · 138 open · 117 proved · 9 translated.**
 
 ## Efficiency by Difficulty
 
@@ -34,7 +34,7 @@ Verified output comes from active `library/index` records plus archived index re
 | 1 | 202 | 43 | 21.3% | 266 | 8m 26s |
 | 2 | 109 | 1 | 0.9% | 125 | 6m 54s |
 | 3 | 67 | 3 | 4.5% | 73 | 9m 24s |
-| 4 | 96 | 56 | 58.3% | 104 | 4m 20s |
+| 4 | 112 | 72 | 64.3% | 117 | 3m 14s |
 | 5 | 2 | 0 | 0.0% | 2 | 31m 25s |
 
 ## Unresolved Effort
@@ -92,12 +92,12 @@ Git add-author attribution covers 4750 of 4783 proof index files. It is used onl
 | `hermes / glm-5.3-flash` | 4 | 5 | 100.0% | 16 | 1 | 25m 0s | 2.02 |
 | `manual / gpt-5.5` | 4 | 0 | — | 0 | 1 | — | — |
 | `claude / sonnet` | 2 | 1 | 100.0% | 1 | 2 | 25m 35s | 2.35 |
+| `codex / gpt-6.2-astra` | 1 | 3 | 100.0% | 1 | 2 | 6m 4s | 12.15 |
 | `llamacpp / goedel-prover-v2-8b` | 1 | 3 | 100.0% | 17 | 1 | 43m 20s | 1.61 |
-| `codex / gpt-6.2-astra` | 1 | 1 | 100.0% | 0 | 1 | 6m 34s | 9.14 |
 | `glm / glm-5.3-flash` | 1 | 1 | 100.0% | 3 | 1 | 20m 0s | 3.00 |
 | `claude / unknown` | 1 | 0 | — | 0 | 1 | — | — |
 | `openai / jackcloudman/Leanstral-2603-GGUF` | 0 | 47 | 0.0% | 47 | 1 | 31m 57s | 0.00 |
-| `gemini / unknown` | 0 | 10 | 100.0% | 2 | 2 | 23s | 20.30 |
+| `gemini / unknown` | 0 | 24 | 100.0% | 14 | 2 | 22s | 41.64 |
 | `llamacpp / unsloth/Qwen3.6-35B-A3B-UD-Q4_K_M` | 0 | 8 | 100.0% | 4 | 1 | 33s | 38.71 |
 | `codex / gpt-6-astra` | 0 | 4 | 100.0% | 0 | 1 | 59s | 51.99 |
 | `eterial-ai / glm-5.3-flash` | 0 | 2 | 100.0% | 0 | 1 | 24m 49s | 2.42 |
@@ -108,26 +108,26 @@ Git add-author attribution covers 4750 of 4783 proof index files. It is used onl
 
 | Ended (UTC) | Goal | Solver | Provider / model | Outcome | Attempts | Failed attempts | Time |
 |-------------|------|--------|------------------|---------|---------:|----------------:|-----:|
+| `2026-12-05T14:41:20Z` | `amc12-2001-p2` | [@Qwer2077](https://github.com/Qwer2077) | `codex / gpt-6.2-astra` | `proved` | 1 | 0 | 2m 11s |
+| `2026-12-05T04:48:42Z` | `amc12-2000-p11` | [@Qwer2077](https://github.com/Qwer2077) | `codex / gpt-6.2-astra` | `proved` | 2 | 1 | 6m 4s |
+| `2026-12-04T23:26:18Z` | `brualdi-ch6-9` | [@Qwer2077](https://github.com/Qwer2077) | `gemini / unknown` | `proved` | 3 | 2 | 21s |
+| `2026-12-04T23:22:52Z` | `brualdi-ch7-15` | [@Qwer2077](https://github.com/Qwer2077) | `gemini / unknown` | `proved` | 2 | 1 | 21s |
+| `2026-12-04T23:20:29Z` | `brualdi-ch11-20` | [@Qwer2077](https://github.com/Qwer2077) | `gemini / unknown` | `proved` | 2 | 1 | 22s |
+| `2026-12-04T23:18:27Z` | `brualdi-ch3-27` | [@Qwer2077](https://github.com/Qwer2077) | `gemini / unknown` | `proved` | 1 | 0 | 22s |
+| `2026-12-04T23:14:57Z` | `brualdi-ch3-18` | [@Qwer2077](https://github.com/Qwer2077) | `gemini / unknown` | `proved` | 1 | 0 | 22s |
 | `2026-12-04T21:34:44Z` | `putnam-1966-b1-s2` | [@inov8ru](https://github.com/inov8ru) | `hermes / glm-5.3-flash` | `proved` | 5 | 4 | 25m 0s |
 | `2026-12-04T21:34:44Z` | `putnam-1966-b1-s1` | [@inov8ru](https://github.com/inov8ru) | `hermes / glm-5.3-flash` | `proved` | 5 | 4 | 25m 0s |
+| `2026-12-04T18:31:39Z` | `amc12a-2008-p4` | [@Qwer2077](https://github.com/Qwer2077) | `gemini / unknown` | `proved` | 2 | 1 | 21s |
+| `2026-12-04T18:29:20Z` | `amc12a-2002-p1` | [@Qwer2077](https://github.com/Qwer2077) | `gemini / unknown` | `proved` | 1 | 0 | 22s |
+| `2026-12-04T18:27:26Z` | `aime-1997-p11` | [@Qwer2077](https://github.com/Qwer2077) | `gemini / unknown` | `proved` | 3 | 2 | 21s |
+| `2026-12-04T18:24:53Z` | `amc12-2000-p15` | [@Qwer2077](https://github.com/Qwer2077) | `gemini / unknown` | `proved` | 1 | 0 | 21s |
+| `2026-12-04T18:23:06Z` | `amc12a-2009-p15` | [@Qwer2077](https://github.com/Qwer2077) | `gemini / unknown` | `proved` | 2 | 1 | 22s |
+| `2026-12-04T18:21:19Z` | `algebra-amgm-prod1toneq1-sum1tongeqn` | [@Qwer2077](https://github.com/Qwer2077) | `gemini / unknown` | `proved` | 2 | 1 | 22s |
+| `2026-12-04T18:18:47Z` | `aime-1994-p4` | [@Qwer2077](https://github.com/Qwer2077) | `gemini / unknown` | `proved` | 2 | 1 | 22s |
+| `2026-12-04T18:17:01Z` | `aime-1996-p5` | [@Qwer2077](https://github.com/Qwer2077) | `gemini / unknown` | `proved` | 3 | 2 | 21s |
+| `2026-12-04T18:14:00Z` | `amc12a-2002-p12` | [@Qwer2077](https://github.com/Qwer2077) | `gemini / unknown` | `proved` | 1 | 0 | 22s |
 | `2026-12-04T18:10:23Z` | `aime-1991-p6` | [@Qwer2077](https://github.com/Qwer2077) | `gemini / unknown` | `proved` | 2 | 1 | 22s |
 | `2026-12-04T18:08:09Z` | `aimeii-2001-p3` | [@Qwer2077](https://github.com/Qwer2077) | `gemini / unknown` | `proved` | 2 | 1 | 21s |
-| `2026-12-04T18:05:37Z` | `algebra-amgm-sumasqdivbsqgeqsumbdiva` | [@Qwer2077](https://github.com/Qwer2077) | `gemini / unknown` | `proved` | 1 | 0 | 22s |
-| `2026-12-04T18:02:56Z` | `aimeii-2020-p6` | [@Qwer2077](https://github.com/Qwer2077) | `gemini / unknown` | `proved` | 1 | 0 | 21s |
-| `2026-12-04T17:55:24Z` | `aimei-2000-p7` | [@Qwer2077](https://github.com/Qwer2077) | `gemini / unknown` | `proved` | 1 | 0 | 25s |
-| `2026-12-04T17:41:35Z` | `algebra-xmysqpymzsqpzmxsqeqxyz-xpypzp6dvdx3y3z3` | [@Qwer2077](https://github.com/Qwer2077) | `gemini / unknown` | `proved` | 1 | 0 | 15s |
-| `2026-12-03T21:51:35Z` | `putnam-1966-a1-s3` | [@inov8ru](https://github.com/inov8ru) | `hermes / glm-5.3-flash` | `proved` | 5 | 4 | 13m 20s |
-| `2026-12-03T21:08:07Z` | `putnam-1966-a1-s2` | [@inov8ru](https://github.com/inov8ru) | `hermes / glm-5.3-flash` | `proved` | 5 | 4 | 25m 0s |
-| `2026-12-03T09:13:20Z` | `aime-1991-p1` | [@inov8ru](https://github.com/inov8ru) | `hermes / glm-5.3-flash` | `proved` | 1 | 0 | 1h 0m |
-| `2026-12-03T08:59:18Z` | `putnam-1969-b2` | [@xiejiamincyq](https://github.com/xiejiamincyq) | `codex / unknown` | `proved` | 2 | 1 | 3m 42s |
-| `2026-12-03T08:59:18Z` | `putnam-1966-a6` | [@xiejiamincyq](https://github.com/xiejiamincyq) | `codex / unknown` | `proved` | 1 | 0 | 30s |
-| `2026-12-03T08:58:50Z` | `putnam-1966-b4` | [@xiejiamincyq](https://github.com/xiejiamincyq) | `codex / unknown` | `proved` | 1 | 0 | 2m 58s |
-| `2026-12-02T17:16:28Z` | `algebra-manipexpr-2erprsqpesqeqnrpnesq` | [@inov8ru](https://github.com/inov8ru) | `llamacpp / unsloth/Qwen3.6-35B-A3B-UD-Q4_K_M` | `proved` | 1 | 0 | 22s |
-| `2026-12-02T17:16:28Z` | `algebra-2complexrootspoly-xsqp49eqxp7itxpn7i` | [@inov8ru](https://github.com/inov8ru) | `llamacpp / unsloth/Qwen3.6-35B-A3B-UD-Q4_K_M` | `proved` | 2 | 1 | 1m 43s |
-| `2026-12-02T17:16:28Z` | `algebra-2rootspoly-apatapbeq2asqp2ab` | [@inov8ru](https://github.com/inov8ru) | `llamacpp / unsloth/Qwen3.6-35B-A3B-UD-Q4_K_M` | `proved` | 2 | 1 | 34s |
-| `2026-12-02T17:16:28Z` | `algebra-sqineq-36azm9asqle36zsq` | [@inov8ru](https://github.com/inov8ru) | `llamacpp / unsloth/Qwen3.6-35B-A3B-UD-Q4_K_M` | `proved` | 1 | 0 | 32s |
-| `2026-12-02T17:16:28Z` | `algebra-sqineq-2at2pclta2c2p41pc` | [@inov8ru](https://github.com/inov8ru) | `llamacpp / unsloth/Qwen3.6-35B-A3B-UD-Q4_K_M` | `proved` | 1 | 0 | 24s |
-| `2026-12-02T17:16:28Z` | `algebra-sqineq-4bap1lt4bsqpap1sq` | [@inov8ru](https://github.com/inov8ru) | `llamacpp / unsloth/Qwen3.6-35B-A3B-UD-Q4_K_M` | `proved` | 1 | 0 | 31s |
 
 ## Interpretation
 

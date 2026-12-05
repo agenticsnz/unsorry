@@ -133,6 +133,61 @@
         "run_id": "20261123t031748746919z-d3ae6bd2",
         "solve_s": 149,
         "verification": "kernel"
+      },
+      {
+        "contributor": "Qwer2077",
+        "ended": "2026-12-04T23:14:57Z",
+        "goal": "brualdi-ch3-18",
+        "model": "gemini",
+        "outcome": "proved",
+        "passed": true,
+        "run_id": "20261204t231456577761z-cb50a8d8",
+        "solve_s": 22,
+        "verification": "kernel"
+      },
+      {
+        "contributor": "Qwer2077",
+        "ended": "2026-12-04T23:18:27Z",
+        "goal": "brualdi-ch3-27",
+        "model": "gemini",
+        "outcome": "proved",
+        "passed": true,
+        "run_id": "20261204t231827200030z-8e86bd64",
+        "solve_s": 22,
+        "verification": "kernel"
+      },
+      {
+        "contributor": "Qwer2077",
+        "ended": "2026-12-04T23:20:29Z",
+        "goal": "brualdi-ch11-20",
+        "model": "gemini",
+        "outcome": "proved",
+        "passed": true,
+        "run_id": "20261204t232029151474z-06f72845",
+        "solve_s": 22,
+        "verification": "kernel"
+      },
+      {
+        "contributor": "Qwer2077",
+        "ended": "2026-12-04T23:22:52Z",
+        "goal": "brualdi-ch7-15",
+        "model": "gemini",
+        "outcome": "proved",
+        "passed": true,
+        "run_id": "20261204t232252004137z-fdf43c2a",
+        "solve_s": 21,
+        "verification": "kernel"
+      },
+      {
+        "contributor": "Qwer2077",
+        "ended": "2026-12-04T23:26:18Z",
+        "goal": "brualdi-ch6-9",
+        "model": "gemini",
+        "outcome": "proved",
+        "passed": true,
+        "run_id": "20261204t232618169122z-bad54863",
+        "solve_s": 21,
+        "verification": "kernel"
       }
     ],
     "minif2f-v1": [
@@ -475,6 +530,127 @@
         "passed": true,
         "run_id": "20261204t181023415674z-dad9389a",
         "solve_s": 22,
+        "verification": "kernel"
+      },
+      {
+        "contributor": "Qwer2077",
+        "ended": "2026-12-04T18:14:00Z",
+        "goal": "amc12a-2002-p12",
+        "model": "gemini",
+        "outcome": "proved",
+        "passed": true,
+        "run_id": "20261204t181400446534z-f182f343",
+        "solve_s": 22,
+        "verification": "kernel"
+      },
+      {
+        "contributor": "Qwer2077",
+        "ended": "2026-12-04T18:17:01Z",
+        "goal": "aime-1996-p5",
+        "model": "gemini",
+        "outcome": "proved",
+        "passed": true,
+        "run_id": "20261204t181701102570z-e6f9b73b",
+        "solve_s": 21,
+        "verification": "kernel"
+      },
+      {
+        "contributor": "Qwer2077",
+        "ended": "2026-12-04T18:18:47Z",
+        "goal": "aime-1994-p4",
+        "model": "gemini",
+        "outcome": "proved",
+        "passed": true,
+        "run_id": "20261204t181846685935z-33d9afc0",
+        "solve_s": 22,
+        "verification": "kernel"
+      },
+      {
+        "contributor": "Qwer2077",
+        "ended": "2026-12-04T18:21:19Z",
+        "goal": "algebra-amgm-prod1toneq1-sum1tongeqn",
+        "model": "gemini",
+        "outcome": "proved",
+        "passed": true,
+        "run_id": "20261204t182118759067z-cfb4bd4b",
+        "solve_s": 22,
+        "verification": "kernel"
+      },
+      {
+        "contributor": "Qwer2077",
+        "ended": "2026-12-04T18:23:06Z",
+        "goal": "amc12a-2009-p15",
+        "model": "gemini",
+        "outcome": "proved",
+        "passed": true,
+        "run_id": "20261204t182305648988z-72d2447c",
+        "solve_s": 22,
+        "verification": "kernel"
+      },
+      {
+        "contributor": "Qwer2077",
+        "ended": "2026-12-04T18:24:53Z",
+        "goal": "amc12-2000-p15",
+        "model": "gemini",
+        "outcome": "proved",
+        "passed": true,
+        "run_id": "20261204t182453200556z-b6831425",
+        "solve_s": 21,
+        "verification": "kernel"
+      },
+      {
+        "contributor": "Qwer2077",
+        "ended": "2026-12-04T18:27:26Z",
+        "goal": "aime-1997-p11",
+        "model": "gemini",
+        "outcome": "proved",
+        "passed": true,
+        "run_id": "20261204t182726373787z-c5d8b7b3",
+        "solve_s": 21,
+        "verification": "kernel"
+      },
+      {
+        "contributor": "Qwer2077",
+        "ended": "2026-12-04T18:29:20Z",
+        "goal": "amc12a-2002-p1",
+        "model": "gemini",
+        "outcome": "proved",
+        "passed": true,
+        "run_id": "20261204t182920606280z-5a26138f",
+        "solve_s": 22,
+        "verification": "kernel"
+      },
+      {
+        "contributor": "Qwer2077",
+        "ended": "2026-12-04T18:31:39Z",
+        "goal": "amc12a-2008-p4",
+        "model": "gemini",
+        "outcome": "proved",
+        "passed": true,
+        "run_id": "20261204t183138997898z-6b0f7a20",
+        "solve_s": 21,
+        "verification": "kernel"
+      },
+      {
+        "contributor": "Qwer2077",
+        "ended": "2026-12-05T04:48:42Z",
+        "goal": "amc12-2000-p11",
+        "model": "codex/gpt-6.2-astra",
+        "outcome": "proved",
+        "passed": true,
+        "run_id": "20261205t044842809077z-cceb9be4",
+        "solve_s": 364,
+        "verification": "kernel"
+      },
+      {
+        "contributor": "Qwer2077",
+        "ended": "2026-12-05T14:41:20Z",
+        "goal": "amc12-2001-p2",
+        "model": "codex/gpt-6.2-astra",
+        "outcome": "proved",
+        "passed": true,
+        "run_id": "20261205t144120136875z-bd810d32",
+        "solve_s": 131,
         "verification": "kernel"
       }
     ],
