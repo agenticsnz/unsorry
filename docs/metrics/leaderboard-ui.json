@@ -346,7 +346,7 @@
       "verified_proofs": 1
     }
   ],
-  "generated_at": "2026-12-05T16:58:57Z",
+  "generated_at": "2026-12-05T17:01:37Z",
   "generated_from": "docs/metrics/community-stats.json",
   "historical_contributors": [
     {
@@ -584,15 +584,15 @@
       "verified_proofs": 0
     },
     {
-      "provider_model": "llamacpp / unsloth/Qwen3.6-35B-A3B-UD-Q4_K_M",
+      "provider_model": "gemini / unknown",
       "run_success_rate": 1.0,
-      "runs": 8,
+      "runs": 10,
       "verified_proofs": 0
     },
     {
-      "provider_model": "gemini / unknown",
+      "provider_model": "llamacpp / unsloth/Qwen3.6-35B-A3B-UD-Q4_K_M",
       "run_success_rate": 1.0,
-      "runs": 5,
+      "runs": 8,
       "verified_proofs": 0
     },
     {
@@ -632,8 +632,8 @@
     "historical_contributors": 10,
     "historical_unknown_proofs": 309,
     "inferred_git_proofs": 308,
-    "proof_run_coverage": 0.0205,
-    "terminal_runs": 471,
+    "proof_run_coverage": 0.0215,
+    "terminal_runs": 476,
     "uncredited_proofs": 1,
     "verified_proofs": 4783
   },
@@ -2209,6 +2209,11 @@
         "cumulative_proofs": 4838,
         "proofs": 1,
         "t": "2026-12-05T16:00:00Z"
+      },
+      {
+        "cumulative_proofs": 4843,
+        "proofs": 5,
+        "t": "2026-12-05T17:00:00Z"
       }
     ],
     "solve": [
@@ -2328,8 +2333,8 @@
         "t": "2026-12-03"
       },
       {
-        "cumulative_proofs": 4843,
-        "proofs": 3,
+        "cumulative_proofs": 4848,
+        "proofs": 8,
         "t": "2026-12-04"
       }
     ]

@@ -413,6 +413,17 @@
       },
       {
         "contributor": "Qwer2077",
+        "ended": "2026-12-04T17:41:35Z",
+        "goal": "algebra-xmysqpymzsqpzmxsqeqxyz-xpypzp6dvdx3y3z3",
+        "model": "gemini",
+        "outcome": "proved",
+        "passed": true,
+        "run_id": "20261204t174134837635z-c3910958",
+        "solve_s": 15,
+        "verification": "kernel"
+      },
+      {
+        "contributor": "Qwer2077",
         "ended": "2026-12-04T17:55:24Z",
         "goal": "aimei-2000-p7",
         "model": "gemini",
@@ -420,6 +431,50 @@
         "passed": true,
         "run_id": "20261204t175523994145z-32243421",
         "solve_s": 25,
+        "verification": "kernel"
+      },
+      {
+        "contributor": "Qwer2077",
+        "ended": "2026-12-04T18:02:56Z",
+        "goal": "aimeii-2020-p6",
+        "model": "gemini",
+        "outcome": "proved",
+        "passed": true,
+        "run_id": "20261204t180256059883z-96d2e734",
+        "solve_s": 21,
+        "verification": "kernel"
+      },
+      {
+        "contributor": "Qwer2077",
+        "ended": "2026-12-04T18:05:37Z",
+        "goal": "algebra-amgm-sumasqdivbsqgeqsumbdiva",
+        "model": "gemini",
+        "outcome": "proved",
+        "passed": true,
+        "run_id": "20261204t180537333650z-3b438bac",
+        "solve_s": 22,
+        "verification": "kernel"
+      },
+      {
+        "contributor": "Qwer2077",
+        "ended": "2026-12-04T18:08:09Z",
+        "goal": "aimeii-2001-p3",
+        "model": "gemini",
+        "outcome": "proved",
+        "passed": true,
+        "run_id": "20261204t180809319799z-0e04f5eb",
+        "solve_s": 21,
+        "verification": "kernel"
+      },
+      {
+        "contributor": "Qwer2077",
+        "ended": "2026-12-04T18:10:23Z",
+        "goal": "aime-1991-p6",
+        "model": "gemini",
+        "outcome": "proved",
+        "passed": true,
+        "run_id": "20261204t181023415674z-dad9389a",
+        "solve_s": 22,
         "verification": "kernel"
       }
     ],

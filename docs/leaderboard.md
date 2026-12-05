@@ -4,28 +4,28 @@
 
 Verified output comes from active `library/index` records plus archived index records only after their active copy has been retired; append-only terminal-run telemetry comes from `proof-runs/`. Rates cover only logged runs and never guess historical failures from Git history. Timing is contributor-reported local proof plus verification time.
 
-**4783 verified proofs · 4474 attributed · 309 historical/unknown · 471 logged terminal runs.**
+**4783 verified proofs · 4474 attributed · 309 historical/unknown · 476 logged terminal runs.**
 
 ## Efficiency Baseline
 
 | Metric | Value |
 |--------|------:|
-| Successful terminal runs | 98 |
+| Successful terminal runs | 103 |
 | Failed terminal runs | 373 |
 | Decomposed after failure | 35 |
 | Failed without decomposition | 338 |
-| Run success rate | 20.8% |
-| Provider attempts | 666 |
-| Failed attempts | 568 |
-| Attempt yield | 14.7% |
-| Recorded run time | 127h 15m |
-| Median / p90 run time | 7m 47s / 32m 6s |
-| Verified successes per recorded hour | 0.77 |
-| Proofs with run telemetry | 98 (2.1%) |
+| Run success rate | 21.6% |
+| Provider attempts | 673 |
+| Failed attempts | 570 |
+| Attempt yield | 15.3% |
+| Recorded run time | 127h 16m |
+| Median / p90 run time | 7m 37s / 32m 6s |
+| Verified successes per recorded hour | 0.81 |
+| Proofs with run telemetry | 103 (2.1%) |
 
 ## Work Queue
 
-**5026 goals · 4747 archived · 13 blocked · 2 flagged · 159 open · 96 proved · 9 translated.**
+**5026 goals · 4747 archived · 13 blocked · 2 flagged · 154 open · 101 proved · 9 translated.**
 
 ## Efficiency by Difficulty
 
@@ -34,7 +34,7 @@ Verified output comes from active `library/index` records plus archived index re
 | 1 | 202 | 43 | 21.3% | 266 | 8m 26s |
 | 2 | 109 | 1 | 0.9% | 125 | 6m 54s |
 | 3 | 67 | 3 | 4.5% | 73 | 9m 24s |
-| 4 | 91 | 51 | 56.0% | 102 | 4m 47s |
+| 4 | 96 | 56 | 58.3% | 104 | 4m 20s |
 | 5 | 2 | 0 | 0.0% | 2 | 31m 25s |
 
 ## Unresolved Effort
@@ -97,8 +97,8 @@ Git add-author attribution covers 4750 of 4783 proof index files. It is used onl
 | `glm / glm-5.3-flash` | 1 | 1 | 100.0% | 3 | 1 | 20m 0s | 3.00 |
 | `claude / unknown` | 1 | 0 | — | 0 | 1 | — | — |
 | `openai / jackcloudman/Leanstral-2603-GGUF` | 0 | 47 | 0.0% | 47 | 1 | 31m 57s | 0.00 |
+| `gemini / unknown` | 0 | 10 | 100.0% | 2 | 2 | 23s | 20.30 |
 | `llamacpp / unsloth/Qwen3.6-35B-A3B-UD-Q4_K_M` | 0 | 8 | 100.0% | 4 | 1 | 33s | 38.71 |
-| `gemini / unknown` | 0 | 5 | 100.0% | 0 | 2 | 5m 7s | 10.77 |
 | `codex / gpt-6-astra` | 0 | 4 | 100.0% | 0 | 1 | 59s | 51.99 |
 | `eterial-ai / glm-5.3-flash` | 0 | 2 | 100.0% | 0 | 1 | 24m 49s | 2.42 |
 | `codex / gpt-5.3-codex-spark` | 0 | 1 | 0.0% | 3 | 1 | 1m 34s | 0.00 |
@@ -110,7 +110,12 @@ Git add-author attribution covers 4750 of 4783 proof index files. It is used onl
 |-------------|------|--------|------------------|---------|---------:|----------------:|-----:|
 | `2026-12-04T21:34:44Z` | `putnam-1966-b1-s2` | [@inov8ru](https://github.com/inov8ru) | `hermes / glm-5.3-flash` | `proved` | 5 | 4 | 25m 0s |
 | `2026-12-04T21:34:44Z` | `putnam-1966-b1-s1` | [@inov8ru](https://github.com/inov8ru) | `hermes / glm-5.3-flash` | `proved` | 5 | 4 | 25m 0s |
+| `2026-12-04T18:10:23Z` | `aime-1991-p6` | [@Qwer2077](https://github.com/Qwer2077) | `gemini / unknown` | `proved` | 2 | 1 | 22s |
+| `2026-12-04T18:08:09Z` | `aimeii-2001-p3` | [@Qwer2077](https://github.com/Qwer2077) | `gemini / unknown` | `proved` | 2 | 1 | 21s |
+| `2026-12-04T18:05:37Z` | `algebra-amgm-sumasqdivbsqgeqsumbdiva` | [@Qwer2077](https://github.com/Qwer2077) | `gemini / unknown` | `proved` | 1 | 0 | 22s |
+| `2026-12-04T18:02:56Z` | `aimeii-2020-p6` | [@Qwer2077](https://github.com/Qwer2077) | `gemini / unknown` | `proved` | 1 | 0 | 21s |
 | `2026-12-04T17:55:24Z` | `aimei-2000-p7` | [@Qwer2077](https://github.com/Qwer2077) | `gemini / unknown` | `proved` | 1 | 0 | 25s |
+| `2026-12-04T17:41:35Z` | `algebra-xmysqpymzsqpzmxsqeqxyz-xpypzp6dvdx3y3z3` | [@Qwer2077](https://github.com/Qwer2077) | `gemini / unknown` | `proved` | 1 | 0 | 15s |
 | `2026-12-03T21:51:35Z` | `putnam-1966-a1-s3` | [@inov8ru](https://github.com/inov8ru) | `hermes / glm-5.3-flash` | `proved` | 5 | 4 | 13m 20s |
 | `2026-12-03T21:08:07Z` | `putnam-1966-a1-s2` | [@inov8ru](https://github.com/inov8ru) | `hermes / glm-5.3-flash` | `proved` | 5 | 4 | 25m 0s |
 | `2026-12-03T09:13:20Z` | `aime-1991-p1` | [@inov8ru](https://github.com/inov8ru) | `hermes / glm-5.3-flash` | `proved` | 1 | 0 | 1h 0m |
@@ -123,11 +128,6 @@ Git add-author attribution covers 4750 of 4783 proof index files. It is used onl
 | `2026-12-02T17:16:28Z` | `algebra-sqineq-36azm9asqle36zsq` | [@inov8ru](https://github.com/inov8ru) | `llamacpp / unsloth/Qwen3.6-35B-A3B-UD-Q4_K_M` | `proved` | 1 | 0 | 32s |
 | `2026-12-02T17:16:28Z` | `algebra-sqineq-2at2pclta2c2p41pc` | [@inov8ru](https://github.com/inov8ru) | `llamacpp / unsloth/Qwen3.6-35B-A3B-UD-Q4_K_M` | `proved` | 1 | 0 | 24s |
 | `2026-12-02T17:16:28Z` | `algebra-sqineq-4bap1lt4bsqpap1sq` | [@inov8ru](https://github.com/inov8ru) | `llamacpp / unsloth/Qwen3.6-35B-A3B-UD-Q4_K_M` | `proved` | 1 | 0 | 31s |
-| `2026-12-02T17:16:28Z` | `amc12-2001-p9` | [@inov8ru](https://github.com/inov8ru) | `llamacpp / unsloth/Qwen3.6-35B-A3B-UD-Q4_K_M` | `proved` | 2 | 1 | 4m 40s |
-| `2026-12-02T17:16:28Z` | `amc12-2000-p5` | [@inov8ru](https://github.com/inov8ru) | `llamacpp / unsloth/Qwen3.6-35B-A3B-UD-Q4_K_M` | `proved` | 2 | 1 | 3m 38s |
-| `2026-12-02T13:50:09Z` | `aime-1987-p8` | [@inov8ru](https://github.com/inov8ru) | `eterial-ai / glm-5.3-flash` | `proved` | 1 | 0 | 19m 38s |
-| `2026-12-02T09:24:00Z` | `aime-1984-p15` | [@inov8ru](https://github.com/inov8ru) | `eterial-ai / glm-5.3-flash` | `proved` | 1 | 0 | 30m 0s |
-| `2026-12-02T05:28:17Z` | `putnam-1966-b4-s2` | [@xiejiamincyq](https://github.com/xiejiamincyq) | `codex / unknown` | `proved` | 1 | 0 | 1m 12s |
 
 ## Interpretation
 

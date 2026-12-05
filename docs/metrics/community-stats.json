@@ -177,28 +177,28 @@
       "verified_proofs": 0
     },
     {
-      "attempt_yield": 1.0,
-      "attempts": 1,
+      "attempt_yield": 0.75,
+      "attempts": 8,
       "difficulty_points": 0,
-      "failed_attempts": 0,
+      "failed_attempts": 2,
       "failures": 0,
-      "median_solve_s": 25,
+      "median_solve_s": 21,
       "p90_solve_s": 25,
       "run_success_rate": 1.0,
-      "runs": 1,
+      "runs": 6,
       "solver": "Qwer2077",
-      "successes": 1,
-      "successes_per_recorded_hour": 144.0,
-      "total_solve_s": 25,
+      "successes": 6,
+      "successes_per_recorded_hour": 171.429,
+      "total_solve_s": 126,
       "verified_proofs": 0
     }
   ],
   "coverage": {
     "attributed_proofs": 4474,
     "historical_unknown_proofs": 309,
-    "proof_run_coverage": 0.0205,
-    "successful_proofs_with_run_telemetry": 98,
-    "terminal_runs": 471,
+    "proof_run_coverage": 0.0215,
+    "successful_proofs_with_run_telemetry": 103,
+    "terminal_runs": 476,
     "verified_proofs": 4783
   },
   "credit": {
@@ -854,18 +854,18 @@
       "total_solve_s": 6330
     },
     {
-      "attempt_yield": 0.2727,
-      "attempts": 11,
+      "attempt_yield": 0.4444,
+      "attempts": 18,
       "date": "2026-12-04",
-      "failed_attempts": 8,
+      "failed_attempts": 10,
       "failures": 0,
-      "median_solve_s": 1500,
+      "median_solve_s": 22,
       "p90_solve_s": 1500,
       "run_success_rate": 1.0,
-      "runs": 3,
-      "successes": 3,
-      "successes_per_recorded_hour": 3.57,
-      "total_solve_s": 3025
+      "runs": 8,
+      "successes": 8,
+      "successes_per_recorded_hour": 9.213,
+      "total_solve_s": 3126
     }
   ],
   "difficulty": [
@@ -912,18 +912,18 @@
       "total_solve_s": 63224
     },
     {
-      "attempt_yield": 0.3333,
-      "attempts": 153,
+      "attempt_yield": 0.35,
+      "attempts": 160,
       "difficulty": 4,
-      "failed_attempts": 102,
+      "failed_attempts": 104,
       "failures": 40,
-      "median_solve_s": 287,
+      "median_solve_s": 260,
       "p90_solve_s": 3600,
-      "run_success_rate": 0.5604,
-      "runs": 91,
-      "successes": 51,
-      "successes_per_recorded_hour": 1.75,
-      "total_solve_s": 104910
+      "run_success_rate": 0.5833,
+      "runs": 96,
+      "successes": 56,
+      "successes_per_recorded_hour": 1.92,
+      "total_solve_s": 105011
     },
     {
       "attempt_yield": 0.0,
@@ -942,18 +942,18 @@
   ],
   "effort": [
     {
-      "attempt_yield": 0.0915,
-      "attempts": 284,
+      "attempt_yield": 0.1065,
+      "attempts": 291,
       "effort": "high",
-      "failed_attempts": 258,
+      "failed_attempts": 260,
       "failures": 258,
-      "median_solve_s": 534,
+      "median_solve_s": 483,
       "p90_solve_s": 1925,
-      "run_success_rate": 0.0915,
-      "runs": 284,
-      "successes": 26,
-      "successes_per_recorded_hour": 0.327,
-      "total_solve_s": 285807
+      "run_success_rate": 0.1073,
+      "runs": 289,
+      "successes": 31,
+      "successes_per_recorded_hour": 0.39,
+      "total_solve_s": 285908
     },
     {
       "attempt_yield": 0.0081,
@@ -5590,6 +5590,38 @@
       "total_solve_s": 34
     },
     {
+      "attempt_yield": 0.5,
+      "attempts": 2,
+      "difficulty": 4,
+      "failed_attempts": 1,
+      "failures": 0,
+      "goal": "aime-1991-p6",
+      "median_solve_s": 22,
+      "p90_solve_s": 22,
+      "run_success_rate": 1.0,
+      "runs": 1,
+      "status": "proved",
+      "successes": 1,
+      "successes_per_recorded_hour": 163.636,
+      "total_solve_s": 22
+    },
+    {
+      "attempt_yield": 0.5,
+      "attempts": 2,
+      "difficulty": 4,
+      "failed_attempts": 1,
+      "failures": 0,
+      "goal": "aimeii-2001-p3",
+      "median_solve_s": 21,
+      "p90_solve_s": 21,
+      "run_success_rate": 1.0,
+      "runs": 1,
+      "status": "proved",
+      "successes": 1,
+      "successes_per_recorded_hour": 171.429,
+      "total_solve_s": 21
+    },
+    {
       "attempt_yield": 1.0,
       "attempts": 1,
       "difficulty": 4,
@@ -6443,6 +6475,22 @@
       "difficulty": 4,
       "failed_attempts": 0,
       "failures": 0,
+      "goal": "algebra-amgm-sumasqdivbsqgeqsumbdiva",
+      "median_solve_s": 22,
+      "p90_solve_s": 22,
+      "run_success_rate": 1.0,
+      "runs": 1,
+      "status": "proved",
+      "successes": 1,
+      "successes_per_recorded_hour": 163.636,
+      "total_solve_s": 22
+    },
+    {
+      "attempt_yield": 1.0,
+      "attempts": 1,
+      "difficulty": 4,
+      "failed_attempts": 0,
+      "failures": 0,
       "goal": "algebra-manipexpr-2erprsqpesqeqnrpnesq",
       "median_solve_s": 22,
       "p90_solve_s": 22,
@@ -6452,6 +6500,22 @@
       "successes": 1,
       "successes_per_recorded_hour": 163.636,
       "total_solve_s": 22
+    },
+    {
+      "attempt_yield": 1.0,
+      "attempts": 1,
+      "difficulty": 4,
+      "failed_attempts": 0,
+      "failures": 0,
+      "goal": "aimeii-2020-p6",
+      "median_solve_s": 21,
+      "p90_solve_s": 21,
+      "run_success_rate": 1.0,
+      "runs": 1,
+      "status": "proved",
+      "successes": 1,
+      "successes_per_recorded_hour": 171.429,
+      "total_solve_s": 21
     },
     {
       "attempt_yield": 1.0,
@@ -6484,6 +6548,22 @@
       "successes": 1,
       "successes_per_recorded_hour": 200.0,
       "total_solve_s": 18
+    },
+    {
+      "attempt_yield": 1.0,
+      "attempts": 1,
+      "difficulty": 4,
+      "failed_attempts": 0,
+      "failures": 0,
+      "goal": "algebra-xmysqpymzsqpzmxsqeqxyz-xpypzp6dvdx3y3z3",
+      "median_solve_s": 15,
+      "p90_solve_s": 15,
+      "run_success_rate": 1.0,
+      "runs": 1,
+      "status": "proved",
+      "successes": 1,
+      "successes_per_recorded_hour": 240.0,
+      "total_solve_s": 15
     }
   ],
   "historical_attribution": {
@@ -6931,6 +7011,22 @@
       "verified_proofs": 0
     },
     {
+      "attempt_yield": 0.8333,
+      "attempts": 12,
+      "failed_attempts": 2,
+      "failures": 0,
+      "median_solve_s": 23,
+      "p90_solve_s": 413,
+      "provider_model": "gemini / unknown",
+      "run_success_rate": 1.0,
+      "runs": 10,
+      "solvers": 2,
+      "successes": 10,
+      "successes_per_recorded_hour": 20.305,
+      "total_solve_s": 1773,
+      "verified_proofs": 0
+    },
+    {
       "attempt_yield": 0.6667,
       "attempts": 12,
       "failed_attempts": 4,
@@ -6944,22 +7040,6 @@
       "successes": 8,
       "successes_per_recorded_hour": 38.71,
       "total_solve_s": 744,
-      "verified_proofs": 0
-    },
-    {
-      "attempt_yield": 1.0,
-      "attempts": 5,
-      "failed_attempts": 0,
-      "failures": 0,
-      "median_solve_s": 307,
-      "p90_solve_s": 778,
-      "provider_model": "gemini / unknown",
-      "run_success_rate": 1.0,
-      "runs": 5,
-      "solvers": 2,
-      "successes": 5,
-      "successes_per_recorded_hour": 10.766,
-      "total_solve_s": 1672,
       "verified_proofs": 0
     },
     {
@@ -7030,20 +7110,20 @@
   "outcome_counts": {
     "decomposed": 35,
     "failed": 338,
-    "proved": 98
+    "proved": 103
   },
   "outcomes": {
-    "attempt_yield": 0.1471,
-    "attempts": 666,
-    "failed_attempts": 568,
+    "attempt_yield": 0.153,
+    "attempts": 673,
+    "failed_attempts": 570,
     "failures": 373,
-    "median_solve_s": 467,
+    "median_solve_s": 457,
     "p90_solve_s": 1926,
-    "run_success_rate": 0.2081,
-    "runs": 471,
-    "successes": 98,
-    "successes_per_recorded_hour": 0.77,
-    "total_solve_s": 458112
+    "run_success_rate": 0.2164,
+    "runs": 476,
+    "successes": 103,
+    "successes_per_recorded_hour": 0.809,
+    "total_solve_s": 458213
   },
   "queue": {
     "difficulty_counts": {
@@ -7059,8 +7139,8 @@
       "archived": 4747,
       "blocked": 13,
       "flagged": 2,
-      "open": 159,
-      "proved": 96,
+      "open": 154,
+      "proved": 101,
       "translated": 9
     }
   },
@@ -7095,6 +7175,62 @@
     },
     {
       "agent": "agy-qwer2077-01",
+      "attempts": 2,
+      "difficulty": 4,
+      "effort": "high",
+      "ended": "2026-12-04T18:10:23Z",
+      "goal": "aime-1991-p6",
+      "id": "20261204t181023415674z-dad9389a",
+      "model": null,
+      "outcome": "proved",
+      "provider": "gemini",
+      "solve_s": 22,
+      "solver": "Qwer2077"
+    },
+    {
+      "agent": "agy-qwer2077-01",
+      "attempts": 2,
+      "difficulty": 4,
+      "effort": "high",
+      "ended": "2026-12-04T18:08:09Z",
+      "goal": "aimeii-2001-p3",
+      "id": "20261204t180809319799z-0e04f5eb",
+      "model": null,
+      "outcome": "proved",
+      "provider": "gemini",
+      "solve_s": 21,
+      "solver": "Qwer2077"
+    },
+    {
+      "agent": "agy-qwer2077-01",
+      "attempts": 1,
+      "difficulty": 4,
+      "effort": "high",
+      "ended": "2026-12-04T18:05:37Z",
+      "goal": "algebra-amgm-sumasqdivbsqgeqsumbdiva",
+      "id": "20261204t180537333650z-3b438bac",
+      "model": null,
+      "outcome": "proved",
+      "provider": "gemini",
+      "solve_s": 22,
+      "solver": "Qwer2077"
+    },
+    {
+      "agent": "agy-qwer2077-01",
+      "attempts": 1,
+      "difficulty": 4,
+      "effort": "high",
+      "ended": "2026-12-04T18:02:56Z",
+      "goal": "aimeii-2020-p6",
+      "id": "20261204t180256059883z-96d2e734",
+      "model": null,
+      "outcome": "proved",
+      "provider": "gemini",
+      "solve_s": 21,
+      "solver": "Qwer2077"
+    },
+    {
+      "agent": "agy-qwer2077-01",
       "attempts": 1,
       "difficulty": 4,
       "effort": "high",
@@ -7105,6 +7241,20 @@
       "outcome": "proved",
       "provider": "gemini",
       "solve_s": 25,
+      "solver": "Qwer2077"
+    },
+    {
+      "agent": "agy-qwer2077-01",
+      "attempts": 1,
+      "difficulty": 4,
+      "effort": "high",
+      "ended": "2026-12-04T17:41:35Z",
+      "goal": "algebra-xmysqpymzsqpzmxsqeqxyz-xpypzp6dvdx3y3z3",
+      "id": "20261204t174134837635z-c3910958",
+      "model": null,
+      "outcome": "proved",
+      "provider": "gemini",
+      "solve_s": 15,
       "solver": "Qwer2077"
     },
     {
@@ -7274,76 +7424,6 @@
       "provider": "llamacpp",
       "solve_s": 31,
       "solver": "inov8ru"
-    },
-    {
-      "agent": "inov8ru-qwen36-35b",
-      "attempts": 2,
-      "difficulty": 4,
-      "effort": null,
-      "ended": "2026-12-02T17:16:28Z",
-      "goal": "amc12-2001-p9",
-      "id": "20261202t171628346384z-b3dfd8af",
-      "model": "unsloth/Qwen3.6-35B-A3B-UD-Q4_K_M",
-      "outcome": "proved",
-      "provider": "llamacpp",
-      "solve_s": 280,
-      "solver": "inov8ru"
-    },
-    {
-      "agent": "inov8ru-qwen36-35b",
-      "attempts": 2,
-      "difficulty": 4,
-      "effort": null,
-      "ended": "2026-12-02T17:16:28Z",
-      "goal": "amc12-2000-p5",
-      "id": "20261202t171628344358z-adc53872",
-      "model": "unsloth/Qwen3.6-35B-A3B-UD-Q4_K_M",
-      "outcome": "proved",
-      "provider": "llamacpp",
-      "solve_s": 218,
-      "solver": "inov8ru"
-    },
-    {
-      "agent": "inov8ru-orchestrator",
-      "attempts": 1,
-      "difficulty": 4,
-      "effort": null,
-      "ended": "2026-12-02T13:50:09Z",
-      "goal": "aime-1987-p8",
-      "id": "20261202t135009441000z-2265b1f5",
-      "model": "glm-5.3-flash",
-      "outcome": "proved",
-      "provider": "eterial-ai",
-      "solve_s": 1178,
-      "solver": "inov8ru"
-    },
-    {
-      "agent": "inov8ru-orchestrator",
-      "attempts": 1,
-      "difficulty": 4,
-      "effort": null,
-      "ended": "2026-12-02T09:24:00Z",
-      "goal": "aime-1984-p15",
-      "id": "20261202t092400569766z-9f1b8b7a",
-      "model": "glm-5.3-flash",
-      "outcome": "proved",
-      "provider": "eterial-ai",
-      "solve_s": 1800,
-      "solver": "inov8ru"
-    },
-    {
-      "agent": "xie-huashuotx-6c7f",
-      "attempts": 1,
-      "difficulty": 1,
-      "effort": null,
-      "ended": "2026-12-02T05:28:17Z",
-      "goal": "putnam-1966-b4-s2",
-      "id": "20261202t052817729044z-a7a876b2",
-      "model": null,
-      "outcome": "proved",
-      "provider": "codex",
-      "solve_s": 72,
-      "solver": "xiejiamincyq"
     }
   ],
   "schema_version": 1

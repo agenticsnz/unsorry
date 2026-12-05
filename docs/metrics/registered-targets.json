@@ -904,7 +904,7 @@
           "difficulty": 4,
           "id": "aime-1991-p6",
           "run_snippet": "./swarm/run.sh --goal aime-1991-p6",
-          "status": "open"
+          "status": "proved"
         },
         {
           "credit": "credited",
@@ -939,14 +939,14 @@
           "difficulty": 4,
           "id": "aimeii-2001-p3",
           "run_snippet": "./swarm/run.sh --goal aimeii-2001-p3",
-          "status": "open"
+          "status": "proved"
         },
         {
           "credit": "credited",
           "difficulty": 4,
           "id": "aimeii-2020-p6",
           "run_snippet": "./swarm/run.sh --goal aimeii-2020-p6",
-          "status": "open"
+          "status": "proved"
         },
         {
           "credit": "credited",
@@ -1009,7 +1009,7 @@
           "difficulty": 4,
           "id": "algebra-amgm-sumasqdivbsqgeqsumbdiva",
           "run_snippet": "./swarm/run.sh --goal algebra-amgm-sumasqdivbsqgeqsumbdiva",
-          "status": "open"
+          "status": "proved"
         },
         {
           "credit": "credited",
@@ -1072,7 +1072,7 @@
           "difficulty": 4,
           "id": "algebra-xmysqpymzsqpzmxsqeqxyz-xpypzp6dvdx3y3z3",
           "run_snippet": "./swarm/run.sh --goal algebra-xmysqpymzsqpzmxsqeqxyz-xpypzp6dvdx3y3z3",
-          "status": "open"
+          "status": "proved"
         },
         {
           "credit": "credited",
@@ -2556,16 +2556,16 @@
       "license": "MIT",
       "mathlib_pin": "f897ebcf72cd16f89ab4577d0c826cd14afaafc7",
       "pass_at": {},
-      "proved": 18,
+      "proved": 23,
       "run_snippet": "./swarm/run.sh --goal minif2f-v1-suite",
       "stats": {
-        "best_solve_s": 22,
+        "best_solve_s": 15,
         "contributors": 3,
         "failed_runs": 8,
-        "median_solve_s": 250,
-        "success_rate": 0.6923,
-        "successful_runs": 18,
-        "total_runs": 26,
+        "median_solve_s": 103,
+        "success_rate": 0.7419,
+        "successful_runs": 23,
+        "total_runs": 31,
         "worst_solve_s": 3600
       },
       "supplier": "yangky11",
