@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "source": "queued/prove/* refs + library/index provenance",
-  "generated_at": "2026-12-04T01:43:23Z",
+  "generated_at": "2026-12-04T21:42:43Z",
   "pr_status_known": true,
   "summary": {
     "queued_submissions": 0,
