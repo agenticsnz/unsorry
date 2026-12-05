@@ -1,0 +1,8 @@
+𝔸5.1.run.brualdi-ch3-27.agy-qwer2077-01.20261204t231827200030z-8e86bd64@2026-12-04
+γ≔unsorry.proof.run
+⟦Ω:Run⟧{id≜20261204t231827200030z-8e86bd64; goal≜brualdi-ch3-27; agent≜agy-qwer2077-01; outcome≜proved}
+⟦Π:Provenance⟧{solver≜Qwer2077; provider≜gemini; effort≜high}
+⟦Γ:Goal⟧{goal≜brualdi-ch3-27}
+⟦Λ:Metrics⟧{attempts≜1; solve_s≜22; ended≜2026-12-04T23:18:27Z; lessons≜0}
+⟦Σ:Artifact⟧{sha≜2f1d9754d8c46523d06c4bc2cfd8b91bb3c99bd410e25eead09a2450453fe9cf}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩
