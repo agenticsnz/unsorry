@@ -1,0 +1,8 @@
+𝔸5.1.run.amc12-2000-p11.qwer2077-codex.20261205t044842809077z-cceb9be4@2026-12-05
+γ≔unsorry.proof.run
+⟦Ω:Run⟧{id≜20261205t044842809077z-cceb9be4; goal≜amc12-2000-p11; agent≜qwer2077-codex; outcome≜proved}
+⟦Π:Provenance⟧{solver≜Qwer2077; provider≜codex; model≜gpt-6.2-astra}
+⟦Γ:Goal⟧{goal≜amc12-2000-p11}
+⟦Λ:Metrics⟧{attempts≜2; solve_s≜364; ended≜2026-12-05T04:48:42Z}
+⟦Σ:Artifact⟧{sha≜003e2e03ac00ef44172538bb869d0909b9289a19f48b7ae1f490746aacb31e95}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩
