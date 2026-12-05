@@ -3,7 +3,7 @@
 ⟦Ω:Goal⟧{
   id≜aimeii-2020-p6
   phase≜prove
-  status≜open
+  status≜proved
   difficulty≜4
 }
 ⟦Σ:Source⟧{
@@ -14,7 +14,7 @@
 }
 ⟦Λ:Artifact⟧{
   lean≜goals/aimeii-2020-p6.lean
-  sha≜∅
-  aff≜-20
+  sha≜8849361d3e576dbbbc58eb0900619a42ddb00826d039bee686a31dee407035d4
+  aff≜-19
 }
 ⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩
