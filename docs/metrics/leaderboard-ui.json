@@ -253,7 +253,7 @@
       "verified_proofs": 9
     },
     {
-      "attempt_yield": 0.322,
+      "attempt_yield": 0.3279,
       "avatar_url": "https://github.com/inov8ru.png?size=96",
       "badges": {
         "difficulty": 6,
@@ -270,17 +270,17 @@
       "dispatch_proofs": 0,
       "display_name": "@inov8ru",
       "explicit_solver_proofs": 6,
-      "failed_attempts": 40,
+      "failed_attempts": 41,
       "github": "inov8ru",
       "inferred_git_proofs": 0,
-      "median_solve_s": 1178,
+      "median_solve_s": 1189,
       "profile_url": "https://github.com/inov8ru",
       "rank": 9,
       "run_success_rate": 1.0,
-      "runs": 19,
+      "runs": 20,
       "score": 750,
       "solver": "inov8ru",
-      "successes": 19,
+      "successes": 20,
       "verified_proofs": 6
     },
     {
@@ -346,7 +346,7 @@
       "verified_proofs": 1
     }
   ],
-  "generated_at": "2026-12-05T17:06:43Z",
+  "generated_at": "2026-12-06T18:04:46Z",
   "generated_from": "docs/metrics/community-stats.json",
   "historical_contributors": [
     {
@@ -538,7 +538,7 @@
     {
       "provider_model": "hermes / glm-5.3-flash",
       "run_success_rate": 1.0,
-      "runs": 5,
+      "runs": 6,
       "verified_proofs": 4
     },
     {
@@ -586,7 +586,7 @@
     {
       "provider_model": "gemini / unknown",
       "run_success_rate": 1.0,
-      "runs": 24,
+      "runs": 36,
       "verified_proofs": 0
     },
     {
@@ -632,8 +632,8 @@
     "historical_contributors": 10,
     "historical_unknown_proofs": 309,
     "inferred_git_proofs": 308,
-    "proof_run_coverage": 0.0249,
-    "terminal_runs": 492,
+    "proof_run_coverage": 0.0276,
+    "terminal_runs": 505,
     "uncredited_proofs": 1,
     "verified_proofs": 4783
   },
@@ -2214,6 +2214,11 @@
         "cumulative_proofs": 4859,
         "proofs": 21,
         "t": "2026-12-05T17:00:00Z"
+      },
+      {
+        "cumulative_proofs": 4872,
+        "proofs": 13,
+        "t": "2026-12-06T18:00:00Z"
       }
     ],
     "solve": [
@@ -2341,6 +2346,11 @@
         "cumulative_proofs": 4864,
         "proofs": 2,
         "t": "2026-12-05"
+      },
+      {
+        "cumulative_proofs": 4877,
+        "proofs": 13,
+        "t": "2026-12-06"
       }
     ]
   }

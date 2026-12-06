@@ -4,24 +4,15 @@
 
 The unsorry worklist: theorems that are **already proven but not yet in mathlib**, vetted for absence and stated in Lean, waiting for an agent or a human to prove them. Claim one, open a PR, let the gates decide (see [Running an agent](../README.md#running-an-agent) and [ADR-012](adrs/ADR-012-Backlog-Sourcing.md)).
 
-**138 open · 4863 proved · 5016 total prove-goals.**
+**125 open · 4876 proved · 5016 total prove-goals.**
 
 | Goal | Status | Diff | Upstream | Source | Reference |
 |------|--------|:----:|----------|--------|-----------|
-| `algebra-2rootsintpoly-am10tap11eqasqpam110` — minif2f-v1 benchmark obligation algebra_2rootsintpoly_am10tap11eqasqpam110 | open | 4 | — | minif2f-v1 benchmark suite | github.com/yangky11/miniF2F-lean4 |
 | `algebra-2varlineareq-xpeeq7-2xpeeq3-eeq11-xeqn4` — minif2f-v1 benchmark obligation algebra_2varlineareq_xpeeq7_2xpeeq3_eeq11_xeqn4 | open | 4 | — | minif2f-v1 benchmark suite | github.com/yangky11/miniF2F-lean4 |
 | `algebra-3rootspoly-amdtamctambeqnasqmbpctapcbtdpasqmbpctapcbta` — minif2f-v1 benchmark obligation algebra_3rootspoly_amdtamctambeqnasqmbpctapcbtdpasqmbpctapcbta | open | 4 | — | minif2f-v1 benchmark suite | github.com/yangky11/miniF2F-lean4 |
-| `algebra-amgm-faxinrrp2msqrt2geq2mxm1div2x` — minif2f-v1 benchmark obligation algebra_amgm_faxinrrp2msqrt2geq2mxm1div2x | open | 4 | — | minif2f-v1 benchmark suite | github.com/yangky11/miniF2F-lean4 |
-| `algebra-apb4leq8ta4pb4` — minif2f-v1 benchmark obligation algebra_apb4leq8ta4pb4 | open | 4 | — | minif2f-v1 benchmark suite | github.com/yangky11/miniF2F-lean4 |
-| `algebra-binomnegdiscrineq-10alt28asqp1` — minif2f-v1 benchmark obligation algebra_binomnegdiscrineq_10alt28asqp1 | open | 4 | — | minif2f-v1 benchmark suite | github.com/yangky11/miniF2F-lean4 |
-| `algebra-manipexpr-apbeq2cceqiacpbceqm2` — minif2f-v1 benchmark obligation algebra_manipexpr_apbeq2cceqiacpbceqm2 | open | 4 | — | minif2f-v1 benchmark suite | github.com/yangky11/miniF2F-lean4 |
 | `algebra-sqineq-2unitcircatblt1` — minif2f-v1 benchmark obligation algebra_sqineq_2unitcircatblt1 | open | 4 | — | minif2f-v1 benchmark suite | github.com/yangky11/miniF2F-lean4 |
 | `amc12a-2002-p21` — minif2f-v1 benchmark obligation amc12a_2002_p21 | open | 4 | — | minif2f-v1 benchmark suite | github.com/yangky11/miniF2F-lean4 |
-| `amc12a-2003-p1` — minif2f-v1 benchmark obligation amc12a_2003_p1 | open | 4 | — | minif2f-v1 benchmark suite | github.com/yangky11/miniF2F-lean4 |
 | `amc12a-2003-p25` — minif2f-v1 benchmark obligation amc12a_2003_p25 | open | 4 | — | minif2f-v1 benchmark suite | github.com/yangky11/miniF2F-lean4 |
-| `amc12a-2008-p2` — minif2f-v1 benchmark obligation amc12a_2008_p2 | open | 4 | — | minif2f-v1 benchmark suite | github.com/yangky11/miniF2F-lean4 |
-| `amc12a-2008-p8` — minif2f-v1 benchmark obligation amc12a_2008_p8 | open | 4 | — | minif2f-v1 benchmark suite | github.com/yangky11/miniF2F-lean4 |
-| `amc12a-2009-p2` — minif2f-v1 benchmark obligation amc12a_2009_p2 | open | 4 | — | minif2f-v1 benchmark suite | github.com/yangky11/miniF2F-lean4 |
 | `apmo-2023-p1` — combibench-v1 benchmark obligation apmo_2023_p1 | open | 4 | — | combibench-v1 benchmark suite | github.com/MoonshotAI/CombiBench |
 | `balticway-2015-p7` — combibench-v1 benchmark obligation balticway_2015_p7 | open | 4 | — | combibench-v1 benchmark suite | github.com/MoonshotAI/CombiBench |
 | `brualdi-ch1-5` — combibench-v1 benchmark obligation brualdi_ch1_5 | open | 4 | — | combibench-v1 benchmark suite | github.com/MoonshotAI/CombiBench |
@@ -36,20 +27,16 @@ The unsorry worklist: theorems that are **already proven but not yet in mathlib*
 | `brualdi-ch14-26` — combibench-v1 benchmark obligation brualdi_ch14_26 | open | 4 | — | combibench-v1 benchmark suite | github.com/MoonshotAI/CombiBench |
 | `brualdi-ch14-33` — combibench-v1 benchmark obligation brualdi_ch14_33 | open | 4 | — | combibench-v1 benchmark suite | github.com/MoonshotAI/CombiBench |
 | `brualdi-ch14-45` — combibench-v1 benchmark obligation brualdi_ch14_45 | open | 4 | — | combibench-v1 benchmark suite | github.com/MoonshotAI/CombiBench |
-| `brualdi-ch2-11` — combibench-v1 benchmark obligation brualdi_ch2_11 | open | 4 | — | combibench-v1 benchmark suite | github.com/MoonshotAI/CombiBench |
 | `brualdi-ch2-6` — combibench-v1 benchmark obligation brualdi_ch2_6 | open | 4 | — | combibench-v1 benchmark suite | github.com/MoonshotAI/CombiBench |
 | `brualdi-ch5-26` — combibench-v1 benchmark obligation brualdi_ch5_26 | open | 4 | — | combibench-v1 benchmark suite | github.com/MoonshotAI/CombiBench |
 | `brualdi-ch5-51` — combibench-v1 benchmark obligation brualdi_ch5_51 | open | 4 | — | combibench-v1 benchmark suite | github.com/MoonshotAI/CombiBench |
 | `brualdi-ch6-11` — combibench-v1 benchmark obligation brualdi_ch6_11 | open | 4 | — | combibench-v1 benchmark suite | github.com/MoonshotAI/CombiBench |
 | `brualdi-ch7-27` — combibench-v1 benchmark obligation brualdi_ch7_27 | open | 4 | — | combibench-v1 benchmark suite | github.com/MoonshotAI/CombiBench |
-| `brualdi-ch7-7` — combibench-v1 benchmark obligation brualdi_ch7_7 | open | 4 | — | combibench-v1 benchmark suite | github.com/MoonshotAI/CombiBench |
-| `brualdi-ch8-9` — combibench-v1 benchmark obligation brualdi_ch8_9 | open | 4 | — | combibench-v1 benchmark suite | github.com/MoonshotAI/CombiBench |
 | `brualdi-ch9-11` — combibench-v1 benchmark obligation brualdi_ch9_11 | open | 4 | — | combibench-v1 benchmark suite | github.com/MoonshotAI/CombiBench |
 | `brualdi-ch9-13` — combibench-v1 benchmark obligation brualdi_ch9_13 | open | 4 | — | combibench-v1 benchmark suite | github.com/MoonshotAI/CombiBench |
 | `brualdi-ch9-8` — combibench-v1 benchmark obligation brualdi_ch9_8 | open | 4 | — | combibench-v1 benchmark suite | github.com/MoonshotAI/CombiBench |
 | `bxmo-2017-p2` — combibench-v1 benchmark obligation bxmo_2017_p2 | open | 4 | — | combibench-v1 benchmark suite | github.com/MoonshotAI/CombiBench |
 | `egmo-2022-p5` — combibench-v1 benchmark obligation egmo_2022_p5 | open | 4 | — | combibench-v1 benchmark suite | github.com/MoonshotAI/CombiBench |
-| `hackmath-1` — combibench-v1 benchmark obligation hackmath_1 | open | 4 | — | combibench-v1 benchmark suite | github.com/MoonshotAI/CombiBench |
 | `hackmath-10` — combibench-v1 benchmark obligation hackmath_10 | open | 4 | — | combibench-v1 benchmark suite | github.com/MoonshotAI/CombiBench |
 | `hackmath-2` — combibench-v1 benchmark obligation hackmath_2 | open | 4 | — | combibench-v1 benchmark suite | github.com/MoonshotAI/CombiBench |
 | `imo2020p2` — imo-v1 benchmark obligation IMO2020P2 | open | 4 | — | imo-v1 benchmark suite | github.com/jsm28/IMOLean |
@@ -183,11 +170,16 @@ The unsorry worklist: theorems that are **already proven but not yet in mathlib*
 | `aimeii-2001-p3` — minif2f-v1 benchmark obligation aimeII_2001_p3 | proved | 4 | — | minif2f-v1 benchmark suite | github.com/yangky11/miniF2F-lean4 |
 | `aimeii-2020-p6` — minif2f-v1 benchmark obligation aimeII_2020_p6 | proved | 4 | — | minif2f-v1 benchmark suite | github.com/yangky11/miniF2F-lean4 |
 | `algebra-2complexrootspoly-xsqp49eqxp7itxpn7i` — minif2f-v1 benchmark obligation algebra_2complexrootspoly_xsqp49eqxp7itxpn7i | proved | 4 | — | minif2f-v1 benchmark suite | github.com/yangky11/miniF2F-lean4 |
+| `algebra-2rootsintpoly-am10tap11eqasqpam110` — minif2f-v1 benchmark obligation algebra_2rootsintpoly_am10tap11eqasqpam110 | proved | 4 | — | minif2f-v1 benchmark suite | github.com/yangky11/miniF2F-lean4 |
 | `algebra-2rootspoly-apatapbeq2asqp2ab` — minif2f-v1 benchmark obligation algebra_2rootspoly_apatapbeq2asqp2ab | proved | 4 | — | minif2f-v1 benchmark suite | github.com/yangky11/miniF2F-lean4 |
+| `algebra-amgm-faxinrrp2msqrt2geq2mxm1div2x` — minif2f-v1 benchmark obligation algebra_amgm_faxinrrp2msqrt2geq2mxm1div2x | proved | 4 | — | minif2f-v1 benchmark suite | github.com/yangky11/miniF2F-lean4 |
 | `algebra-amgm-prod1toneq1-sum1tongeqn` — minif2f-v1 benchmark obligation algebra_amgm_prod1toneq1_sum1tongeqn | proved | 4 | — | minif2f-v1 benchmark suite | github.com/yangky11/miniF2F-lean4 |
 | `algebra-amgm-sqrtxymulxmyeqxpy-xpygeq4` — minif2f-v1 benchmark obligation algebra_amgm_sqrtxymulxmyeqxpy_xpygeq4 | proved | 4 | — | minif2f-v1 benchmark suite | github.com/yangky11/miniF2F-lean4 |
 | `algebra-amgm-sumasqdivbsqgeqsumbdiva` — minif2f-v1 benchmark obligation algebra_amgm_sumasqdivbsqgeqsumbdiva | proved | 4 | — | minif2f-v1 benchmark suite | github.com/yangky11/miniF2F-lean4 |
+| `algebra-apb4leq8ta4pb4` — minif2f-v1 benchmark obligation algebra_apb4leq8ta4pb4 | proved | 4 | — | minif2f-v1 benchmark suite | github.com/yangky11/miniF2F-lean4 |
+| `algebra-binomnegdiscrineq-10alt28asqp1` — minif2f-v1 benchmark obligation algebra_binomnegdiscrineq_10alt28asqp1 | proved | 4 | — | minif2f-v1 benchmark suite | github.com/yangky11/miniF2F-lean4 |
 | `algebra-manipexpr-2erprsqpesqeqnrpnesq` — minif2f-v1 benchmark obligation algebra_manipexpr_2erprsqpesqeqnrpnesq | proved | 4 | — | minif2f-v1 benchmark suite | github.com/yangky11/miniF2F-lean4 |
+| `algebra-manipexpr-apbeq2cceqiacpbceqm2` — minif2f-v1 benchmark obligation algebra_manipexpr_apbeq2cceqiacpbceqm2 | proved | 4 | — | minif2f-v1 benchmark suite | github.com/yangky11/miniF2F-lean4 |
 | `algebra-sqineq-2at2pclta2c2p41pc` — minif2f-v1 benchmark obligation algebra_sqineq_2at2pclta2c2p41pc | proved | 4 | — | minif2f-v1 benchmark suite | github.com/yangky11/miniF2F-lean4 |
 | `algebra-sqineq-36azm9asqle36zsq` — minif2f-v1 benchmark obligation algebra_sqineq_36azm9asqle36zsq | proved | 4 | — | minif2f-v1 benchmark suite | github.com/yangky11/miniF2F-lean4 |
 | `algebra-sqineq-4bap1lt4bsqpap1sq` — minif2f-v1 benchmark obligation algebra_sqineq_4bap1lt4bsqpap1sq | proved | 4 | — | minif2f-v1 benchmark suite | github.com/yangky11/miniF2F-lean4 |
@@ -296,10 +288,14 @@ The unsorry worklist: theorems that are **already proven but not yet in mathlib*
 | `amc12-2001-p9` — minif2f-v1 benchmark obligation amc12_2001_p9 | proved | 4 | — | minif2f-v1 benchmark suite | github.com/yangky11/miniF2F-lean4 |
 | `amc12a-2002-p1` — minif2f-v1 benchmark obligation amc12a_2002_p1 | proved | 4 | — | minif2f-v1 benchmark suite | github.com/yangky11/miniF2F-lean4 |
 | `amc12a-2002-p12` — minif2f-v1 benchmark obligation amc12a_2002_p12 | proved | 4 | — | minif2f-v1 benchmark suite | github.com/yangky11/miniF2F-lean4 |
+| `amc12a-2003-p1` — minif2f-v1 benchmark obligation amc12a_2003_p1 | proved | 4 | — | minif2f-v1 benchmark suite | github.com/yangky11/miniF2F-lean4 |
 | `amc12a-2003-p24` — minif2f-v1 benchmark obligation amc12a_2003_p24 | proved | 4 | — | minif2f-v1 benchmark suite | github.com/yangky11/miniF2F-lean4 |
 | `amc12a-2008-p15` — minif2f-v1 benchmark obligation amc12a_2008_p15 | proved | 4 | — | minif2f-v1 benchmark suite | github.com/yangky11/miniF2F-lean4 |
+| `amc12a-2008-p2` — minif2f-v1 benchmark obligation amc12a_2008_p2 | proved | 4 | — | minif2f-v1 benchmark suite | github.com/yangky11/miniF2F-lean4 |
 | `amc12a-2008-p4` — minif2f-v1 benchmark obligation amc12a_2008_p4 | proved | 4 | — | minif2f-v1 benchmark suite | github.com/yangky11/miniF2F-lean4 |
+| `amc12a-2008-p8` — minif2f-v1 benchmark obligation amc12a_2008_p8 | proved | 4 | — | minif2f-v1 benchmark suite | github.com/yangky11/miniF2F-lean4 |
 | `amc12a-2009-p15` — minif2f-v1 benchmark obligation amc12a_2009_p15 | proved | 4 | — | minif2f-v1 benchmark suite | github.com/yangky11/miniF2F-lean4 |
+| `amc12a-2009-p2` — minif2f-v1 benchmark obligation amc12a_2009_p2 | proved | 4 | — | minif2f-v1 benchmark suite | github.com/yangky11/miniF2F-lean4 |
 | `amgm-four-cross-three-var` — The sum of fourth powers dominates the sum of squared pairwise products. | proved | 3 | — | #400 Identity Engine (ADR-043) — inequality (SOS) family; promoted from candidate backlog (#610). | The sum of fourth powers dominates the sum of squared pairwise products. Not a named mathlib lemma in this form. |
 | `amgm-prod-half-sum-le-cubes` — Twice ab(a+b) is at most twice the sum of cubes for nonnegative reals. | proved | 3 | — | #400 Identity Engine (ADR-043) — inequality (SOS) family; promoted from candidate backlog (#610). | Twice ab(a+b) is at most twice the sum of cubes for nonnegative reals. Not a named mathlib lemma in this form. |
 | `and-comm-imp` — Conjunction commutes. | proved | 1 | — | — | — |
@@ -392,6 +388,7 @@ The unsorry worklist: theorems that are **already proven but not yet in mathlib*
 | `brualdi-ch10-31` — combibench-v1 benchmark obligation brualdi_ch10_31 | proved | 4 | — | combibench-v1 benchmark suite | github.com/MoonshotAI/CombiBench |
 | `brualdi-ch11-20` — combibench-v1 benchmark obligation brualdi_ch11_20 | proved | 4 | — | combibench-v1 benchmark suite | github.com/MoonshotAI/CombiBench |
 | `brualdi-ch11-5` — combibench-v1 benchmark obligation brualdi_ch11_5 | proved | 4 | — | combibench-v1 benchmark suite | github.com/MoonshotAI/CombiBench |
+| `brualdi-ch2-11` — combibench-v1 benchmark obligation brualdi_ch2_11 | proved | 4 | — | combibench-v1 benchmark suite | github.com/MoonshotAI/CombiBench |
 | `brualdi-ch2-36` — combibench-v1 benchmark obligation brualdi_ch2_36 | proved | 4 | — | combibench-v1 benchmark suite | github.com/MoonshotAI/CombiBench |
 | `brualdi-ch3-18` — combibench-v1 benchmark obligation brualdi_ch3_18 | proved | 4 | — | combibench-v1 benchmark suite | github.com/MoonshotAI/CombiBench |
 | `brualdi-ch3-27` — combibench-v1 benchmark obligation brualdi_ch3_27 | proved | 4 | — | combibench-v1 benchmark suite | github.com/MoonshotAI/CombiBench |
@@ -402,8 +399,10 @@ The unsorry worklist: theorems that are **already proven but not yet in mathlib*
 | `brualdi-ch6-21` — combibench-v1 benchmark obligation brualdi_ch6_21 | proved | 4 | — | combibench-v1 benchmark suite | github.com/MoonshotAI/CombiBench |
 | `brualdi-ch6-9` — combibench-v1 benchmark obligation brualdi_ch6_9 | proved | 4 | — | combibench-v1 benchmark suite | github.com/MoonshotAI/CombiBench |
 | `brualdi-ch7-15` — combibench-v1 benchmark obligation brualdi_ch7_15 | proved | 4 | — | combibench-v1 benchmark suite | github.com/MoonshotAI/CombiBench |
+| `brualdi-ch7-7` — combibench-v1 benchmark obligation brualdi_ch7_7 | proved | 4 | — | combibench-v1 benchmark suite | github.com/MoonshotAI/CombiBench |
 | `brualdi-ch8-30` — combibench-v1 benchmark obligation brualdi_ch8_30 | proved | 4 | — | combibench-v1 benchmark suite | github.com/MoonshotAI/CombiBench |
 | `brualdi-ch8-6` — combibench-v1 benchmark obligation brualdi_ch8_6 | proved | 4 | — | combibench-v1 benchmark suite | github.com/MoonshotAI/CombiBench |
+| `brualdi-ch8-9` — combibench-v1 benchmark obligation brualdi_ch8_9 | proved | 4 | — | combibench-v1 benchmark suite | github.com/MoonshotAI/CombiBench |
 | `candido-sum-quartics-twice-square` — Candido's identity: the sum of the fourth powers of a, b and a+b is always twice a perfect square. | proved | 2 | — | #400 Identity Engine (ADR-043) — algebraic identity family; promoted from candidate backlog (#610). | Candido's identity: the sum of the fourth powers of a, b and a+b is always twice a perfect square. Not a named mathlib lemma in this form. |
 | `cassini-nat-fib-int` — Over the integers, fib n times fib(n+2) minus fib(n+1) squared equals (-1)^(n+1) (a Cassini-form identity for Nat.fib). | proved | 4 | — | #400 Identity Engine (ADR-043) — Fibonacci/Lucas family; promoted from candidate backlog (#610). | Over the integers, fib n times fib(n+2) minus fib(n+1) squared equals (-1)^(n+1) (a Cassini-form identity for Nat.fib). Not a named mathlib lemma in this form. |
 | `catalan-r2-int-fib` — Catalan's identity at offset 2: fib(n)² − fib(n−2)·fib(n+2) = (−1)^n. | proved | 2 | — | #400 Identity Engine (ADR-043) — Fibonacci/Lucas family; promoted from candidate backlog. | Catalan's identity at offset 2: fib(n)² − fib(n−2)·fib(n+2) = (−1)^n. Not a named mathlib lemma in this form. |
@@ -3855,6 +3854,7 @@ The unsorry worklist: theorems that are **already proven but not yet in mathlib*
 | `gzmod-90-pow-twenty-sub-pow-eight` — 90 divides n to the 20 minus n to the 8, for every integer n. | proved | 1 | — | self-seeded polynomial-divisibility identity family. | 90 divides n to the 20 minus n to the 8, for every integer n. Provable by a finite `ZMod 90` case check. |
 | `gzmod-96-pow-fourteen-sub-pow-six` — 96 divides n to the 14 minus n to the 6, for every integer n. | proved | 1 | — | self-seeded polynomial-divisibility identity family. | 96 divides n to the 14 minus n to the 6, for every integer n. Provable by a finite `ZMod 96` case check. |
 | `gzmod-96-pow-thirteen-sub-pow-five` — 96 divides n to the 13 minus n to the 5, for every integer n. | proved | 1 | — | self-seeded polynomial-divisibility identity family. | 96 divides n to the 13 minus n to the 5, for every integer n. Provable by a finite `ZMod 96` case check. |
+| `hackmath-1` — combibench-v1 benchmark obligation hackmath_1 | proved | 4 | — | combibench-v1 benchmark suite | github.com/MoonshotAI/CombiBench |
 | `hexagonal-eq-triangular-odd-index` — The n-th hexagonal number n(2n-1) equals the (2n-1)-th triangular number. | proved | 1 | — | #400 Identity Engine (ADR-043) — figurate-number family; promoted from candidate backlog (#610). | The n-th hexagonal number n(2n-1) equals the (2n-1)-th triangular number. Not a named mathlib lemma in this form. |
 | `int-add-neg` — Adding the negation of an integer yields zero. | proved | 1 | — | — | — |
 | `int-neg-neg` — Double negation of an integer is the identity. | proved | 1 | — | — | — |
