@@ -1,0 +1,8 @@
+𝔸5.1.run.amc12a-2003-p1.prover.20261206t093740983645z-3a21e33b@2026-12-06
+γ≔unsorry.proof.run
+⟦Ω:Run⟧{id≜20261206t093740983645z-3a21e33b; goal≜amc12a-2003-p1; agent≜prover; outcome≜proved}
+⟦Π:Provenance⟧{solver≜inov8ru; provider≜hermes; model≜glm-5.3-flash}
+⟦Γ:Goal⟧{goal≜amc12a-2003-p1}
+⟦Λ:Metrics⟧{attempts≜2; solve_s≜1200; ended≜2026-12-06T09:37:40Z}
+⟦Σ:Artifact⟧{sha≜48e10e6f4640f65b5b4383fae33de600b9414807fdfd4c56b30eb8bee1d2b72a}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩
