@@ -3,7 +3,7 @@
 ⟦Ω:Goal⟧{
   id≜algebra-binomnegdiscrineq-10alt28asqp1
   phase≜prove
-  status≜open
+  status≜proved
   difficulty≜4
 }
 ⟦Σ:Source⟧{
@@ -14,7 +14,7 @@
 }
 ⟦Λ:Artifact⟧{
   lean≜goals/algebra-binomnegdiscrineq-10alt28asqp1.lean
-  sha≜∅
-  aff≜-20
+  sha≜bff144c751eb75d2f8c8c84358f229424e21ab0a68d1b3b4f541824afa4f270b
+  aff≜-19
 }
 ⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩
