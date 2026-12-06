@@ -3,7 +3,7 @@
 ⟦Ω:Goal⟧{
   id≜algebra-apb4leq8ta4pb4
   phase≜prove
-  status≜open
+  status≜proved
   difficulty≜4
 }
 ⟦Σ:Source⟧{
@@ -14,7 +14,7 @@
 }
 ⟦Λ:Artifact⟧{
   lean≜goals/algebra-apb4leq8ta4pb4.lean
-  sha≜∅
-  aff≜-20
+  sha≜1f55ceaeb1dbcc7b1d9d844a30a66b2fb89e825fcc9b82f53363659a133d074c
+  aff≜-19
 }
 ⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩
