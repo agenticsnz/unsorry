@@ -3,7 +3,7 @@
 ⟦Ω:Goal⟧{
   id≜algebra-2varlineareq-xpeeq7-2xpeeq3-eeq11-xeqn4
   phase≜prove
-  status≜open
+  status≜proved
   difficulty≜4
 }
 ⟦Σ:Source⟧{
@@ -14,7 +14,7 @@
 }
 ⟦Λ:Artifact⟧{
   lean≜goals/algebra-2varlineareq-xpeeq7-2xpeeq3-eeq11-xeqn4.lean
-  sha≜∅
-  aff≜-20
+  sha≜389583b96fdb9a3d1933da63ec36b1790cb21dcb13baf1591b1de4c00a6cfb33
+  aff≜-19
 }
 ⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩
