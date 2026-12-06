@@ -346,7 +346,7 @@
       "verified_proofs": 1
     }
   ],
-  "generated_at": "2026-12-06T18:04:29Z",
+  "generated_at": "2026-12-06T18:04:46Z",
   "generated_from": "docs/metrics/community-stats.json",
   "historical_contributors": [
     {
@@ -586,7 +586,7 @@
     {
       "provider_model": "gemini / unknown",
       "run_success_rate": 1.0,
-      "runs": 31,
+      "runs": 36,
       "verified_proofs": 0
     },
     {
@@ -632,8 +632,8 @@
     "historical_contributors": 10,
     "historical_unknown_proofs": 309,
     "inferred_git_proofs": 308,
-    "proof_run_coverage": 0.0266,
-    "terminal_runs": 500,
+    "proof_run_coverage": 0.0276,
+    "terminal_runs": 505,
     "uncredited_proofs": 1,
     "verified_proofs": 4783
   },
@@ -2216,8 +2216,8 @@
         "t": "2026-12-05T17:00:00Z"
       },
       {
-        "cumulative_proofs": 4867,
-        "proofs": 8,
+        "cumulative_proofs": 4872,
+        "proofs": 13,
         "t": "2026-12-06T18:00:00Z"
       }
     ],
@@ -2348,8 +2348,8 @@
         "t": "2026-12-05"
       },
       {
-        "cumulative_proofs": 4872,
-        "proofs": 8,
+        "cumulative_proofs": 4877,
+        "proofs": 13,
         "t": "2026-12-06"
       }
     ]
