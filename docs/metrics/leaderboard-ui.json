@@ -222,23 +222,23 @@
       "verified_proofs": 19
     },
     {
-      "attempt_yield": 0.7826,
+      "attempt_yield": 0.8171,
       "avatar_url": "https://github.com/Qwer2077.png?size=96",
       "badges": {
-        "difficulty": 10,
-        "proofs": 10,
+        "difficulty": 11,
+        "proofs": 11,
         "success_rate_percent": 100.0
       },
       "credit_source_summary": "explicit",
       "credit_sources": [
         "explicit-solver"
       ],
-      "credited_proofs": 10,
-      "difficulty_points": 10,
+      "credited_proofs": 11,
+      "difficulty_points": 11,
       "dispatch_points": 0.0,
       "dispatch_proofs": 0,
       "display_name": "@Qwer2077",
-      "explicit_solver_proofs": 10,
+      "explicit_solver_proofs": 11,
       "failed_attempts": 15,
       "github": "Qwer2077",
       "inferred_git_proofs": 0,
@@ -246,11 +246,11 @@
       "profile_url": "https://github.com/Qwer2077",
       "rank": 8,
       "run_success_rate": 1.0,
-      "runs": 54,
-      "score": 1250,
+      "runs": 67,
+      "score": 1375,
       "solver": "Qwer2077",
-      "successes": 54,
-      "verified_proofs": 10
+      "successes": 67,
+      "verified_proofs": 11
     },
     {
       "attempt_yield": null,
@@ -377,7 +377,7 @@
       "verified_proofs": 1
     }
   ],
-  "generated_at": "2026-12-07T07:55:54Z",
+  "generated_at": "2026-12-07T07:58:18Z",
   "generated_from": "docs/metrics/community-stats.json",
   "historical_contributors": [
     {
@@ -557,8 +557,8 @@
     {
       "provider_model": "gemini / unknown",
       "run_success_rate": 1.0,
-      "runs": 56,
-      "verified_proofs": 9
+      "runs": 69,
+      "verified_proofs": 10
     },
     {
       "provider_model": "gemini / gemini-3.1-pro-preview",
@@ -654,19 +654,19 @@
   "schema_version": 1,
   "score_policy": "rank by score desc; score = difficulty_points * 100 + credited_proofs * 25 + dispatch_points * 100 (dispatch_points = 0.9 flat for each proof PR you opened/landed for another contributor; self-dispatch excluded — the system does not run without dispatchers)",
   "summary": {
-    "attributed_proofs": 4484,
+    "attributed_proofs": 4485,
     "attribution_gap_count": 309,
     "credited_contributors": 12,
-    "credited_proofs": 4792,
-    "explicit_solver_proofs": 4484,
+    "credited_proofs": 4793,
+    "explicit_solver_proofs": 4485,
     "git_attributed_index_files": 4750,
     "historical_contributors": 10,
     "historical_unknown_proofs": 309,
     "inferred_git_proofs": 308,
-    "proof_run_coverage": 0.0317,
-    "terminal_runs": 525,
+    "proof_run_coverage": 0.0344,
+    "terminal_runs": 538,
     "uncredited_proofs": 1,
-    "verified_proofs": 4793
+    "verified_proofs": 4794
   },
   "timelines": {
     "default": "merge",
@@ -2062,203 +2062,203 @@
         "t": "2026-06-26T00:00:00Z"
       },
       {
-        "cumulative_proofs": 4400,
-        "proofs": 16,
+        "cumulative_proofs": 4401,
+        "proofs": 17,
         "t": "2026-06-26T01:00:00Z"
       },
       {
-        "cumulative_proofs": 4417,
+        "cumulative_proofs": 4418,
         "proofs": 17,
         "t": "2026-06-26T02:00:00Z"
       },
       {
-        "cumulative_proofs": 4432,
+        "cumulative_proofs": 4433,
         "proofs": 15,
         "t": "2026-06-26T03:00:00Z"
       },
       {
-        "cumulative_proofs": 4447,
+        "cumulative_proofs": 4448,
         "proofs": 15,
         "t": "2026-06-26T04:00:00Z"
       },
       {
-        "cumulative_proofs": 4466,
+        "cumulative_proofs": 4467,
         "proofs": 19,
         "t": "2026-06-26T05:00:00Z"
       },
       {
-        "cumulative_proofs": 4481,
+        "cumulative_proofs": 4482,
         "proofs": 15,
         "t": "2026-06-26T06:00:00Z"
       },
       {
-        "cumulative_proofs": 4497,
+        "cumulative_proofs": 4498,
         "proofs": 16,
         "t": "2026-06-26T07:00:00Z"
       },
       {
-        "cumulative_proofs": 4512,
+        "cumulative_proofs": 4513,
         "proofs": 15,
         "t": "2026-06-26T08:00:00Z"
       },
       {
-        "cumulative_proofs": 4532,
+        "cumulative_proofs": 4533,
         "proofs": 20,
         "t": "2026-06-26T09:00:00Z"
       },
       {
-        "cumulative_proofs": 4542,
+        "cumulative_proofs": 4543,
         "proofs": 10,
         "t": "2026-06-26T10:00:00Z"
       },
       {
-        "cumulative_proofs": 4560,
+        "cumulative_proofs": 4561,
         "proofs": 18,
         "t": "2026-06-26T11:00:00Z"
       },
       {
-        "cumulative_proofs": 4576,
+        "cumulative_proofs": 4577,
         "proofs": 16,
         "t": "2026-06-26T12:00:00Z"
       },
       {
-        "cumulative_proofs": 4583,
+        "cumulative_proofs": 4584,
         "proofs": 7,
         "t": "2026-06-26T13:00:00Z"
       },
       {
-        "cumulative_proofs": 4599,
+        "cumulative_proofs": 4600,
         "proofs": 16,
         "t": "2026-06-26T14:00:00Z"
       },
       {
-        "cumulative_proofs": 4619,
+        "cumulative_proofs": 4620,
         "proofs": 20,
         "t": "2026-06-26T15:00:00Z"
       },
       {
-        "cumulative_proofs": 4651,
+        "cumulative_proofs": 4652,
         "proofs": 32,
         "t": "2026-06-29T07:00:00Z"
       },
       {
-        "cumulative_proofs": 4680,
+        "cumulative_proofs": 4681,
         "proofs": 29,
         "t": "2026-06-29T10:00:00Z"
       },
       {
-        "cumulative_proofs": 4700,
+        "cumulative_proofs": 4701,
         "proofs": 20,
         "t": "2026-06-29T11:00:00Z"
       },
       {
-        "cumulative_proofs": 4708,
+        "cumulative_proofs": 4709,
         "proofs": 8,
         "t": "2026-06-29T12:00:00Z"
       },
       {
-        "cumulative_proofs": 4713,
+        "cumulative_proofs": 4714,
         "proofs": 5,
         "t": "2026-06-29T13:00:00Z"
       },
       {
-        "cumulative_proofs": 4714,
+        "cumulative_proofs": 4715,
         "proofs": 1,
         "t": "2026-06-29T14:00:00Z"
       },
       {
-        "cumulative_proofs": 4765,
+        "cumulative_proofs": 4766,
         "proofs": 51,
         "t": "2026-06-30T06:00:00Z"
       },
       {
-        "cumulative_proofs": 4766,
+        "cumulative_proofs": 4767,
         "proofs": 1,
         "t": "2026-06-30T08:00:00Z"
       },
       {
-        "cumulative_proofs": 4767,
+        "cumulative_proofs": 4768,
         "proofs": 1,
         "t": "2026-06-30T10:00:00Z"
       },
       {
-        "cumulative_proofs": 4769,
+        "cumulative_proofs": 4770,
         "proofs": 2,
         "t": "2026-06-30T21:00:00Z"
       },
       {
-        "cumulative_proofs": 4770,
+        "cumulative_proofs": 4771,
         "proofs": 1,
         "t": "2026-06-30T23:00:00Z"
       },
       {
-        "cumulative_proofs": 4773,
+        "cumulative_proofs": 4774,
         "proofs": 3,
         "t": "2026-07-28T01:00:00Z"
       },
       {
-        "cumulative_proofs": 4774,
+        "cumulative_proofs": 4775,
         "proofs": 1,
         "t": "2026-07-29T02:00:00Z"
       },
       {
-        "cumulative_proofs": 4775,
+        "cumulative_proofs": 4776,
         "proofs": 1,
         "t": "2026-07-29T05:00:00Z"
       },
       {
-        "cumulative_proofs": 4776,
+        "cumulative_proofs": 4777,
         "proofs": 1,
         "t": "2026-07-29T06:00:00Z"
       },
       {
-        "cumulative_proofs": 4777,
+        "cumulative_proofs": 4778,
         "proofs": 1,
         "t": "2026-07-29T21:00:00Z"
       },
       {
-        "cumulative_proofs": 4785,
+        "cumulative_proofs": 4786,
         "proofs": 8,
         "t": "2026-11-29T23:00:00Z"
       },
       {
-        "cumulative_proofs": 4790,
+        "cumulative_proofs": 4791,
         "proofs": 5,
         "t": "2026-11-30T01:00:00Z"
       },
       {
-        "cumulative_proofs": 4836,
+        "cumulative_proofs": 4837,
         "proofs": 46,
         "t": "2026-12-03T05:00:00Z"
       },
       {
-        "cumulative_proofs": 4841,
+        "cumulative_proofs": 4842,
         "proofs": 5,
         "t": "2026-12-04T01:00:00Z"
       },
       {
-        "cumulative_proofs": 4842,
+        "cumulative_proofs": 4843,
         "proofs": 1,
         "t": "2026-12-05T16:00:00Z"
       },
       {
-        "cumulative_proofs": 4863,
+        "cumulative_proofs": 4864,
         "proofs": 21,
         "t": "2026-12-05T17:00:00Z"
       },
       {
-        "cumulative_proofs": 4876,
+        "cumulative_proofs": 4877,
         "proofs": 13,
         "t": "2026-12-06T18:00:00Z"
       },
       {
-        "cumulative_proofs": 4887,
+        "cumulative_proofs": 4888,
         "proofs": 11,
         "t": "2026-12-07T00:00:00Z"
       },
       {
-        "cumulative_proofs": 4893,
-        "proofs": 6,
+        "cumulative_proofs": 4906,
+        "proofs": 18,
         "t": "2026-12-07T07:00:00Z"
       }
     ],
@@ -2394,8 +2394,8 @@
         "t": "2026-12-06"
       },
       {
-        "cumulative_proofs": 4898,
-        "proofs": 1,
+        "cumulative_proofs": 4911,
+        "proofs": 14,
         "t": "2026-12-07"
       }
     ]

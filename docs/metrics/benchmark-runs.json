@@ -1292,6 +1292,138 @@
         "run_id": "20261203t085918610820z-5f9739c0",
         "solve_s": 222,
         "verification": "kernel"
+      },
+      {
+        "contributor": "Qwer2077",
+        "ended": "2026-12-07T03:32:03Z",
+        "goal": "putnam-1967-b2",
+        "model": "gemini",
+        "outcome": "proved",
+        "passed": true,
+        "run_id": "20261207t033203048081z-ab39bc30",
+        "solve_s": 21,
+        "verification": "kernel"
+      },
+      {
+        "contributor": "Qwer2077",
+        "ended": "2026-12-07T03:34:14Z",
+        "goal": "putnam-1968-b1",
+        "model": "gemini",
+        "outcome": "proved",
+        "passed": true,
+        "run_id": "20261207t033413752422z-7eba69c8",
+        "solve_s": 21,
+        "verification": "kernel"
+      },
+      {
+        "contributor": "Qwer2077",
+        "ended": "2026-12-07T03:36:03Z",
+        "goal": "putnam-1969-b6",
+        "model": "gemini",
+        "outcome": "proved",
+        "passed": true,
+        "run_id": "20261207t033602869015z-cc37c331",
+        "solve_s": 21,
+        "verification": "kernel"
+      },
+      {
+        "contributor": "Qwer2077",
+        "ended": "2026-12-07T03:38:37Z",
+        "goal": "putnam-1964-a2",
+        "model": "gemini",
+        "outcome": "proved",
+        "passed": true,
+        "run_id": "20261207t033836976987z-89ecb85a",
+        "solve_s": 21,
+        "verification": "kernel"
+      },
+      {
+        "contributor": "Qwer2077",
+        "ended": "2026-12-07T03:40:32Z",
+        "goal": "putnam-1970-a2",
+        "model": "gemini",
+        "outcome": "proved",
+        "passed": true,
+        "run_id": "20261207t034032437594z-b277e08d",
+        "solve_s": 22,
+        "verification": "kernel"
+      },
+      {
+        "contributor": "Qwer2077",
+        "ended": "2026-12-07T03:42:49Z",
+        "goal": "putnam-1966-b2",
+        "model": "gemini",
+        "outcome": "proved",
+        "passed": true,
+        "run_id": "20261207t034248708937z-e064081a",
+        "solve_s": 21,
+        "verification": "kernel"
+      },
+      {
+        "contributor": "Qwer2077",
+        "ended": "2026-12-07T03:45:35Z",
+        "goal": "putnam-1964-b1",
+        "model": "gemini",
+        "outcome": "proved",
+        "passed": true,
+        "run_id": "20261207t034535045446z-660cd59e",
+        "solve_s": 21,
+        "verification": "kernel"
+      },
+      {
+        "contributor": "Qwer2077",
+        "ended": "2026-12-07T03:47:35Z",
+        "goal": "putnam-1969-b5",
+        "model": "gemini",
+        "outcome": "proved",
+        "passed": true,
+        "run_id": "20261207t034735512016z-9ff82c5f",
+        "solve_s": 22,
+        "verification": "kernel"
+      },
+      {
+        "contributor": "Qwer2077",
+        "ended": "2026-12-07T03:49:23Z",
+        "goal": "putnam-1965-a3",
+        "model": "gemini",
+        "outcome": "proved",
+        "passed": true,
+        "run_id": "20261207t034923011116z-df02d9f8",
+        "solve_s": 21,
+        "verification": "kernel"
+      },
+      {
+        "contributor": "Qwer2077",
+        "ended": "2026-12-07T03:52:06Z",
+        "goal": "putnam-1968-a3",
+        "model": "gemini",
+        "outcome": "proved",
+        "passed": true,
+        "run_id": "20261207t035205776789z-cdd2af6c",
+        "solve_s": 22,
+        "verification": "kernel"
+      },
+      {
+        "contributor": "Qwer2077",
+        "ended": "2026-12-07T03:53:51Z",
+        "goal": "putnam-1969-b3",
+        "model": "gemini",
+        "outcome": "proved",
+        "passed": true,
+        "run_id": "20261207t035351358201z-fe362529",
+        "solve_s": 22,
+        "verification": "kernel"
+      },
+      {
+        "contributor": "Qwer2077",
+        "ended": "2026-12-07T03:55:42Z",
+        "goal": "putnam-1969-a2",
+        "model": "gemini",
+        "outcome": "proved",
+        "passed": true,
+        "run_id": "20261207t035542467708z-6511fe98",
+        "solve_s": 22,
+        "verification": "kernel"
       }
     ]
   }
