@@ -6,9 +6,9 @@ A visualiser for the swarm's proof graph (issue #371): every prove-goal, its sta
 
 > An **interactive** version — pan/zoom, click-to-detail panel, filterable table — is generated alongside this file at [`docs/proofs-contributors-visualisation.html`](proofs-contributors-visualisation.html) (open it locally or via GitHub Pages; the browser renders it, GitHub shows the source).
 
-**5026 goals — 81 open · 13 blocked · 2 flagged · 9 translated · 174 proved · 4747 archived.** 20 decomposition families shown below; standalone goals (no lineage) are folded into one summary cluster per status — the interactive page expands a cluster into its goals on click, and every goal is listed individually in the table.
+**5026 goals — 80 open · 13 blocked · 2 flagged · 9 translated · 175 proved · 4747 archived.** 20 decomposition families shown below; standalone goals (no lineage) are folded into one summary cluster per status — the interactive page expands a cluster into its goals on click, and every goal is listed individually in the table.
 
-Solving agent, PR and the GitHub user who merged it are resolved from the `prove(…)` merge commits (118 of 174 proved goals carry a per-goal prove-PR; the rest predate that convention and are left blank). The **solver** shows the recorded AISP login only — never guessed (ADR-023), so a goal with no recorded solver shows “—”; **merged by** is the GitHub user who landed the PR (who merged it, not who solved it), shown in its own column so the two are never conflated. The model comes from recorded provenance only.
+Solving agent, PR and the GitHub user who merged it are resolved from the `prove(…)` merge commits (119 of 175 proved goals carry a per-goal prove-PR; the rest predate that convention and are left blank). The **solver** shows the recorded AISP login only — never guessed (ADR-023), so a goal with no recorded solver shows “—”; **merged by** is the GitHub user who landed the PR (who merged it, not who solved it), shown in its own column so the two are never conflated. The model comes from recorded provenance only.
 
 ## Dependency lineage
 
@@ -326,13 +326,13 @@ flowchart LR
   g_sq_add_sq_eq_three_mul_sq_s4_s3 --> g_sq_add_sq_eq_three_mul_sq_s4_s3_s1
   g_sq_add_sq_eq_three_mul_sq_s4_s3 --> g_sq_add_sq_eq_three_mul_sq_s4_s3_s2
   g_sq_add_sq_eq_three_mul_sq_s4_s3 --> g_sq_add_sq_eq_three_mul_sq_s4_s3_s3
-  cluster_open(["open · 77"])
+  cluster_open(["open · 76"])
   class cluster_open open;
   cluster_flagged(["flagged · 2"])
   class cluster_flagged flagged;
   cluster_translated(["translated · 9"])
   class cluster_translated translated;
-  cluster_proved(["proved · 112"])
+  cluster_proved(["proved · 113"])
   class cluster_proved proved;
   cluster_archived(["archived · 4747"])
   class cluster_archived unknown;
@@ -386,7 +386,6 @@ Legend: proved #c6f6d5 · open #e2e8f0 · blocked #feebc8 · flagged #fed7d7 · 
 | [`putnam-1962-b6`](https://github.com/agenticsnz/unsorry/blob/main/goals/putnam-1962-b6.lean) | open | 4 | — | — | — | — | — |
 | [`putnam-1963-a3`](https://github.com/agenticsnz/unsorry/blob/main/goals/putnam-1963-a3.lean) | open | 4 | — | — | — | — | — |
 | [`putnam-1963-a6`](https://github.com/agenticsnz/unsorry/blob/main/goals/putnam-1963-a6.lean) | open | 4 | — | — | — | — | — |
-| [`putnam-1963-b2`](https://github.com/agenticsnz/unsorry/blob/main/goals/putnam-1963-b2.lean) | open | 4 | — | — | — | — | — |
 | [`putnam-1963-b3`](https://github.com/agenticsnz/unsorry/blob/main/goals/putnam-1963-b3.lean) | open | 4 | — | — | — | — | — |
 | [`putnam-1963-b5`](https://github.com/agenticsnz/unsorry/blob/main/goals/putnam-1963-b5.lean) | open | 4 | — | — | — | — | — |
 | [`putnam-1963-b6`](https://github.com/agenticsnz/unsorry/blob/main/goals/putnam-1963-b6.lean) | open | 4 | — | — | — | — | — |
@@ -552,6 +551,7 @@ Legend: proved #c6f6d5 · open #e2e8f0 · blocked #feebc8 · flagged #fed7d7 · 
 | [`putnam-1962-b5-s4`](https://github.com/agenticsnz/unsorry/blob/main/goals/putnam-1962-b5-s4.lean) | proved | 1 | agy-qwer2077-01 | Qwer2077 | Qwer2077 | [#7349](https://github.com/agenticsnz/unsorry/pull/7349) | 2026-12-07 |
 | [`putnam-1963-a2`](https://github.com/agenticsnz/unsorry/blob/main/goals/putnam-1963-a2.lean) | proved | 4 | agy-qwer2077-01 | Qwer2077 | Qwer2077 | [#7381](https://github.com/agenticsnz/unsorry/pull/7381) | 2026-12-08 |
 | [`putnam-1963-a4`](https://github.com/agenticsnz/unsorry/blob/main/goals/putnam-1963-a4.lean) | proved | 4 | agy-qwer2077-01 | Qwer2077 | Qwer2077 | [#7382](https://github.com/agenticsnz/unsorry/pull/7382) | 2026-12-08 |
+| [`putnam-1963-b2`](https://github.com/agenticsnz/unsorry/blob/main/goals/putnam-1963-b2.lean) | proved | 4 | agy-qwer2077-01 | Qwer2077 | Qwer2077 | [#7389](https://github.com/agenticsnz/unsorry/pull/7389) | 2026-12-08 |
 | [`putnam-1964-a2`](https://github.com/agenticsnz/unsorry/blob/main/goals/putnam-1964-a2.lean) | proved | 4 | agy-qwer2077-01 | Qwer2077 | Qwer2077 | [#7362](https://github.com/agenticsnz/unsorry/pull/7362) | 2026-12-07 |
 | [`putnam-1964-b1`](https://github.com/agenticsnz/unsorry/blob/main/goals/putnam-1964-b1.lean) | proved | 4 | agy-qwer2077-01 | Qwer2077 | Qwer2077 | [#7365](https://github.com/agenticsnz/unsorry/pull/7365) | 2026-12-07 |
 | [`putnam-1964-b2`](https://github.com/agenticsnz/unsorry/blob/main/goals/putnam-1964-b2.lean) | proved | 4 | — | xiejiamincyq | — | — | 2026-12-02 |
