@@ -253,6 +253,37 @@
       "verified_proofs": 9
     },
     {
+      "attempt_yield": 0.7727,
+      "avatar_url": "https://github.com/Qwer2077.png?size=96",
+      "badges": {
+        "difficulty": 7,
+        "proofs": 7,
+        "success_rate_percent": 100.0
+      },
+      "credit_source_summary": "explicit",
+      "credit_sources": [
+        "explicit-solver"
+      ],
+      "credited_proofs": 7,
+      "difficulty_points": 7,
+      "dispatch_points": 0.0,
+      "dispatch_proofs": 0,
+      "display_name": "@Qwer2077",
+      "explicit_solver_proofs": 7,
+      "failed_attempts": 15,
+      "github": "Qwer2077",
+      "inferred_git_proofs": 0,
+      "median_solve_s": 22,
+      "profile_url": "https://github.com/Qwer2077",
+      "rank": 9,
+      "run_success_rate": 1.0,
+      "runs": 51,
+      "score": 875,
+      "solver": "Qwer2077",
+      "successes": 51,
+      "verified_proofs": 7
+    },
+    {
       "attempt_yield": 0.3279,
       "avatar_url": "https://github.com/inov8ru.png?size=96",
       "badges": {
@@ -275,43 +306,12 @@
       "inferred_git_proofs": 0,
       "median_solve_s": 1189,
       "profile_url": "https://github.com/inov8ru",
-      "rank": 9,
+      "rank": 10,
       "run_success_rate": 1.0,
       "runs": 20,
       "score": 750,
       "solver": "inov8ru",
       "successes": 20,
-      "verified_proofs": 6
-    },
-    {
-      "attempt_yield": 0.7581,
-      "avatar_url": "https://github.com/Qwer2077.png?size=96",
-      "badges": {
-        "difficulty": 6,
-        "proofs": 6,
-        "success_rate_percent": 100.0
-      },
-      "credit_source_summary": "explicit",
-      "credit_sources": [
-        "explicit-solver"
-      ],
-      "credited_proofs": 6,
-      "difficulty_points": 6,
-      "dispatch_points": 0.0,
-      "dispatch_proofs": 0,
-      "display_name": "@Qwer2077",
-      "explicit_solver_proofs": 6,
-      "failed_attempts": 15,
-      "github": "Qwer2077",
-      "inferred_git_proofs": 0,
-      "median_solve_s": 22,
-      "profile_url": "https://github.com/Qwer2077",
-      "rank": 10,
-      "run_success_rate": 1.0,
-      "runs": 47,
-      "score": 750,
-      "solver": "Qwer2077",
-      "successes": 47,
       "verified_proofs": 6
     },
     {
@@ -377,7 +377,7 @@
       "verified_proofs": 1
     }
   ],
-  "generated_at": "2026-12-07T00:12:38Z",
+  "generated_at": "2026-12-07T07:55:23Z",
   "generated_from": "docs/metrics/community-stats.json",
   "historical_contributors": [
     {
@@ -563,8 +563,8 @@
     {
       "provider_model": "gemini / unknown",
       "run_success_rate": 1.0,
-      "runs": 49,
-      "verified_proofs": 5
+      "runs": 53,
+      "verified_proofs": 6
     },
     {
       "provider_model": "claude / fable",
@@ -654,19 +654,19 @@
   "schema_version": 1,
   "score_policy": "rank by score desc; score = difficulty_points * 100 + credited_proofs * 25 + dispatch_points * 100 (dispatch_points = 0.9 flat for each proof PR you opened/landed for another contributor; self-dispatch excluded — the system does not run without dispatchers)",
   "summary": {
-    "attributed_proofs": 4480,
+    "attributed_proofs": 4481,
     "attribution_gap_count": 309,
     "credited_contributors": 12,
-    "credited_proofs": 4788,
-    "explicit_solver_proofs": 4480,
+    "credited_proofs": 4789,
+    "explicit_solver_proofs": 4481,
     "git_attributed_index_files": 4750,
     "historical_contributors": 10,
     "historical_unknown_proofs": 309,
     "inferred_git_proofs": 308,
-    "proof_run_coverage": 0.0303,
-    "terminal_runs": 518,
+    "proof_run_coverage": 0.0311,
+    "terminal_runs": 522,
     "uncredited_proofs": 1,
-    "verified_proofs": 4789
+    "verified_proofs": 4790
   },
   "timelines": {
     "default": "merge",
@@ -2255,6 +2255,11 @@
         "cumulative_proofs": 4886,
         "proofs": 11,
         "t": "2026-12-07T00:00:00Z"
+      },
+      {
+        "cumulative_proofs": 4890,
+        "proofs": 4,
+        "t": "2026-12-07T07:00:00Z"
       }
     ],
     "solve": [
@@ -2384,8 +2389,8 @@
         "t": "2026-12-05"
       },
       {
-        "cumulative_proofs": 4891,
-        "proofs": 27,
+        "cumulative_proofs": 4895,
+        "proofs": 31,
         "t": "2026-12-06"
       }
     ]

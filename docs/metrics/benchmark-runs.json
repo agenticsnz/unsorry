@@ -290,6 +290,17 @@
       },
       {
         "contributor": "Qwer2077",
+        "ended": "2026-12-06T22:47:16Z",
+        "goal": "brualdi-ch2-6",
+        "model": "gemini",
+        "outcome": "proved",
+        "passed": true,
+        "run_id": "20261206t224715642493z-82489b08",
+        "solve_s": 22,
+        "verification": "kernel"
+      },
+      {
+        "contributor": "Qwer2077",
         "ended": "2026-12-06T22:58:12Z",
         "goal": "brualdi-ch9-11",
         "model": "gemini",
@@ -820,6 +831,17 @@
       },
       {
         "contributor": "Qwer2077",
+        "ended": "2026-12-06T12:27:42Z",
+        "goal": "algebra-sqineq-2unitcircatblt1",
+        "model": "gemini",
+        "outcome": "proved",
+        "passed": true,
+        "run_id": "20261206t122742105368z-96b9617f",
+        "solve_s": 21,
+        "verification": "kernel"
+      },
+      {
+        "contributor": "Qwer2077",
         "ended": "2026-12-06T12:29:06Z",
         "goal": "algebra-binomnegdiscrineq-10alt28asqp1",
         "model": "gemini",
@@ -860,6 +882,17 @@
         "passed": true,
         "run_id": "20261206t123449994030z-0ccc07eb",
         "solve_s": 21,
+        "verification": "kernel"
+      },
+      {
+        "contributor": "Qwer2077",
+        "ended": "2026-12-06T12:36:31Z",
+        "goal": "algebra-3rootspoly-amdtamctambeqnasqmbpctapcbtdpasqmbpctapcbta",
+        "model": "gemini",
+        "outcome": "proved",
+        "passed": true,
+        "run_id": "20261206t123631500950z-8705c9b6",
+        "solve_s": 22,
         "verification": "kernel"
       },
       {

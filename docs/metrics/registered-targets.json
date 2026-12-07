@@ -166,7 +166,7 @@
           "difficulty": 4,
           "id": "brualdi-ch2-6",
           "run_snippet": "./swarm/run.sh --goal brualdi-ch2-6",
-          "status": "open"
+          "status": "proved"
         },
         {
           "credit": "credited",
@@ -677,7 +677,7 @@
       "license": "MIT",
       "mathlib_pin": "f897ebcf72cd16f89ab4577d0c826cd14afaafc7",
       "pass_at": {},
-      "proved": 28,
+      "proved": 29,
       "run_snippet": "./swarm/run.sh --goal combibench-v1-suite",
       "stats": {
         "best_solve_s": 18,
@@ -685,8 +685,8 @@
         "failed_runs": 0,
         "median_solve_s": 22,
         "success_rate": 1.0,
-        "successful_runs": 28,
-        "total_runs": 28,
+        "successful_runs": 29,
+        "total_runs": 29,
         "worst_solve_s": 778
       },
       "supplier": "MoonshotAI",
@@ -981,7 +981,7 @@
           "difficulty": 4,
           "id": "algebra-3rootspoly-amdtamctambeqnasqmbpctapcbtdpasqmbpctapcbta",
           "run_snippet": "./swarm/run.sh --goal algebra-3rootspoly-amdtamctambeqnasqmbpctapcbtdpasqmbpctapcbta",
-          "status": "open"
+          "status": "proved"
         },
         {
           "credit": "credited",
@@ -1051,7 +1051,7 @@
           "difficulty": 4,
           "id": "algebra-sqineq-2unitcircatblt1",
           "run_snippet": "./swarm/run.sh --goal algebra-sqineq-2unitcircatblt1",
-          "status": "open"
+          "status": "proved"
         },
         {
           "credit": "credited",
@@ -2556,16 +2556,16 @@
       "license": "MIT",
       "mathlib_pin": "f897ebcf72cd16f89ab4577d0c826cd14afaafc7",
       "pass_at": {},
-      "proved": 44,
+      "proved": 46,
       "run_snippet": "./swarm/run.sh --goal minif2f-v1-suite",
       "stats": {
         "best_solve_s": 15,
         "contributors": 3,
         "failed_runs": 8,
         "median_solve_s": 22,
-        "success_rate": 0.8462,
-        "successful_runs": 44,
-        "total_runs": 52,
+        "success_rate": 0.8519,
+        "successful_runs": 46,
+        "total_runs": 54,
         "worst_solve_s": 3600
       },
       "supplier": "yangky11",
