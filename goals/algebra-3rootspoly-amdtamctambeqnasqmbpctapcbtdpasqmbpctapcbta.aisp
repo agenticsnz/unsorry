@@ -3,7 +3,7 @@
 ⟦Ω:Goal⟧{
   id≜algebra-3rootspoly-amdtamctambeqnasqmbpctapcbtdpasqmbpctapcbta
   phase≜prove
-  status≜open
+  status≜proved
   difficulty≜4
 }
 ⟦Σ:Source⟧{
@@ -14,7 +14,7 @@
 }
 ⟦Λ:Artifact⟧{
   lean≜goals/algebra-3rootspoly-amdtamctambeqnasqmbpctapcbtdpasqmbpctapcbta.lean
-  sha≜∅
-  aff≜-20
+  sha≜1383a06dd9dfe20ca98f24fa77e3f698037d5e199b5dbe38525fce7d8720899e
+  aff≜-19
 }
 ⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩
