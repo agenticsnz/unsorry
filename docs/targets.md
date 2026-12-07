@@ -4,7 +4,7 @@
 
 The unsorry worklist: theorems that are **already proven but not yet in mathlib**, vetted for absence and stated in Lean, waiting for an agent or a human to prove them. Claim one, open a PR, let the gates decide (see [Running an agent](../README.md#running-an-agent) and [ADR-012](adrs/ADR-012-Backlog-Sourcing.md)).
 
-**108 open · 4893 proved · 5016 total prove-goals.**
+**105 open · 4896 proved · 5016 total prove-goals.**
 
 | Goal | Status | Diff | Upstream | Source | Reference |
 |------|--------|:----:|----------|--------|-----------|
@@ -45,7 +45,6 @@ The unsorry worklist: theorems that are **already proven but not yet in mathlib*
 | `imo2025p4` — imo-v1 benchmark obligation IMO2025P4 | open | 4 | — | imo-v1 benchmark suite | github.com/jsm28/IMOLean |
 | `imo2025p5` — imo-v1 benchmark obligation IMO2025P5 | open | 4 | — | imo-v1 benchmark suite | github.com/jsm28/IMOLean |
 | `imo2025p6` — imo-v1 benchmark obligation IMO2025P6 | open | 4 | — | imo-v1 benchmark suite | github.com/jsm28/IMOLean |
-| `putnam-1962-a1-s2-s3` — putnam-1962-a1-s2-s3 | open | 1 | — | — | — |
 | `putnam-1962-a2` — putnam-v1 benchmark obligation putnam_1962_a2 | open | 4 | — | putnam-v1 benchmark suite | - **Absence:** imported benchmark statement (absent from the library) |
 | `putnam-1962-a3` — putnam-v1 benchmark obligation putnam_1962_a3 | open | 4 | — | putnam-v1 benchmark suite | - **Absence:** imported benchmark statement (absent from the library) |
 | `putnam-1962-a4` — putnam-v1 benchmark obligation putnam_1962_a4 | open | 4 | — | putnam-v1 benchmark suite | - **Absence:** imported benchmark statement (absent from the library) |
@@ -75,7 +74,6 @@ The unsorry worklist: theorems that are **already proven but not yet in mathlib*
 | `putnam-1965-b4` — putnam-v1 benchmark obligation putnam_1965_b4 | open | 4 | — | putnam-v1 benchmark suite | - **Absence:** imported benchmark statement (absent from the library) |
 | `putnam-1965-b6-s3` — putnam-1965-b6-s3 | open | 1 | — | — | — |
 | `putnam-1965-b6-s4-s1` — putnam-1965-b6-s4-s1 | open | 1 | — | — | — |
-| `putnam-1965-b6-s4-s3` — putnam-1965-b6-s4-s3 | open | 1 | — | — | — |
 | `putnam-1966-a2` — putnam-v1 benchmark obligation putnam_1966_a2 | open | 4 | — | putnam-v1 benchmark suite | - **Absence:** imported benchmark statement (absent from the library) |
 | `putnam-1966-a4` — putnam-v1 benchmark obligation putnam_1966_a4 | open | 4 | — | putnam-v1 benchmark suite | - **Absence:** imported benchmark statement (absent from the library) |
 | `putnam-1966-b1-s3-s2` — putnam-1966-b1-s3-s2 | open | 1 | — | — | — |
@@ -87,7 +85,6 @@ The unsorry worklist: theorems that are **already proven but not yet in mathlib*
 | `putnam-1967-a3` — putnam-v1 benchmark obligation putnam_1967_a3 | open | 4 | — | putnam-v1 benchmark suite | github.com/trishullab/PutnamBench |
 | `putnam-1967-a4` — putnam-v1 benchmark obligation putnam_1967_a4 | open | 4 | — | putnam-v1 benchmark suite | github.com/trishullab/PutnamBench |
 | `putnam-1967-a5-s2` — putnam-1967-a5-s2 | open | 1 | — | — | — |
-| `putnam-1967-a5-s4` — putnam-1967-a5-s4 | open | 1 | — | — | — |
 | `putnam-1967-a6` — putnam-v1 benchmark obligation putnam_1967_a6 | open | 4 | — | putnam-v1 benchmark suite | github.com/trishullab/PutnamBench |
 | `putnam-1967-b1` — putnam-v1 benchmark obligation putnam_1967_b1 | open | 4 | — | putnam-v1 benchmark suite | github.com/trishullab/PutnamBench |
 | `putnam-1967-b2` — putnam-v1 benchmark obligation putnam_1967_b2 | open | 4 | — | putnam-v1 benchmark suite | github.com/trishullab/PutnamBench |
@@ -4076,6 +4073,7 @@ The unsorry worklist: theorems that are **already proven but not yet in mathlib*
 | `putnam-1962-a1-s1` — putnam-1962-a1-s1 | proved | 1 | — | — | — |
 | `putnam-1962-a1-s2-s1` — putnam-1962-a1-s2-s1 | proved | 1 | — | — | — |
 | `putnam-1962-a1-s2-s2` — putnam-1962-a1-s2-s2 | proved | 1 | — | — | — |
+| `putnam-1962-a1-s2-s3` — putnam-1962-a1-s2-s3 | proved | 1 | — | — | — |
 | `putnam-1962-a1-s2-s4` — putnam-1962-a1-s2-s4 | proved | 1 | — | — | — |
 | `putnam-1962-a1-s3` — putnam-1962-a1-s3 | proved | 1 | — | — | — |
 | `putnam-1962-a1-s4` — putnam-1962-a1-s4 | proved | 1 | — | — | — |
@@ -4100,6 +4098,7 @@ The unsorry worklist: theorems that are **already proven but not yet in mathlib*
 | `putnam-1965-b6-s1` — putnam-1965-b6-s1 | proved | 1 | — | — | — |
 | `putnam-1965-b6-s2` — putnam-1965-b6-s2 | proved | 1 | — | — | — |
 | `putnam-1965-b6-s4-s2` — putnam-1965-b6-s4-s2 | proved | 1 | — | — | — |
+| `putnam-1965-b6-s4-s3` — putnam-1965-b6-s4-s3 | proved | 1 | — | — | — |
 | `putnam-1966-a1-s1` — putnam-1966-a1-s1 | proved | 1 | — | — | — |
 | `putnam-1966-a1-s2` — putnam-1966-a1-s2 | proved | 1 | — | — | — |
 | `putnam-1966-a1-s3` — putnam-1966-a1-s3 | proved | 1 | — | — | — |
@@ -4124,6 +4123,7 @@ The unsorry worklist: theorems that are **already proven but not yet in mathlib*
 | `putnam-1967-a1` — putnam-v1 benchmark obligation putnam_1967_a1 | proved | 4 | — | putnam-v1 benchmark suite | github.com/trishullab/PutnamBench |
 | `putnam-1967-a5-s1` — putnam-1967-a5-s1 | proved | 1 | — | — | — |
 | `putnam-1967-a5-s3` — putnam-1967-a5-s3 | proved | 1 | — | — | — |
+| `putnam-1967-a5-s4` — putnam-1967-a5-s4 | proved | 1 | — | — | — |
 | `putnam-1968-a1` — putnam-v1 benchmark obligation putnam_1968_a1 | proved | 4 | — | putnam-v1 benchmark suite | github.com/trishullab/PutnamBench |
 | `putnam-1968-a2` — putnam-v1 benchmark obligation putnam_1968_a2 | proved | 4 | — | putnam-v1 benchmark suite | github.com/trishullab/PutnamBench |
 | `putnam-1968-b2` — putnam-v1 benchmark obligation putnam_1968_b2 | proved | 4 | — | putnam-v1 benchmark suite | github.com/trishullab/PutnamBench |
