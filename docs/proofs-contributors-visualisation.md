@@ -6,9 +6,9 @@ A visualiser for the swarm's proof graph (issue #371): every prove-goal, its sta
 
 > An **interactive** version — pan/zoom, click-to-detail panel, filterable table — is generated alongside this file at [`docs/proofs-contributors-visualisation.html`](proofs-contributors-visualisation.html) (open it locally or via GitHub Pages; the browser renders it, GitHub shows the source).
 
-**5026 goals — 125 open · 13 blocked · 2 flagged · 9 translated · 130 proved · 4747 archived.** 20 decomposition families shown below; standalone goals (no lineage) are folded into one summary cluster per status — the interactive page expands a cluster into its goals on click, and every goal is listed individually in the table.
+**5026 goals — 113 open · 13 blocked · 2 flagged · 9 translated · 142 proved · 4747 archived.** 20 decomposition families shown below; standalone goals (no lineage) are folded into one summary cluster per status — the interactive page expands a cluster into its goals on click, and every goal is listed individually in the table.
 
-Solving agent, PR and the GitHub user who merged it are resolved from the `prove(…)` merge commits (74 of 130 proved goals carry a per-goal prove-PR; the rest predate that convention and are left blank). The **solver** shows the recorded AISP login only — never guessed (ADR-023), so a goal with no recorded solver shows “—”; **merged by** is the GitHub user who landed the PR (who merged it, not who solved it), shown in its own column so the two are never conflated. The model comes from recorded provenance only.
+Solving agent, PR and the GitHub user who merged it are resolved from the `prove(…)` merge commits (86 of 142 proved goals carry a per-goal prove-PR; the rest predate that convention and are left blank). The **solver** shows the recorded AISP login only — never guessed (ADR-023), so a goal with no recorded solver shows “—”; **merged by** is the GitHub user who landed the PR (who merged it, not who solved it), shown in its own column so the two are never conflated. The model comes from recorded provenance only.
 
 ## Dependency lineage
 
@@ -62,8 +62,8 @@ flowchart LR
   class g_putnam_1962_a1 blocked;
   click g_putnam_1962_a1 "https://github.com/agenticsnz/unsorry/blob/main/goals/putnam-1962-a1.lean" "putnam-1962-a1 — blocked"
   g_putnam_1962_a1_s1["putnam-1962-a1-s1"]
-  class g_putnam_1962_a1_s1 open;
-  click g_putnam_1962_a1_s1 "https://github.com/agenticsnz/unsorry/blob/main/goals/putnam-1962-a1-s1.lean" "putnam-1962-a1-s1 — open"
+  class g_putnam_1962_a1_s1 proved;
+  click g_putnam_1962_a1_s1 "https://github.com/agenticsnz/unsorry/blob/main/goals/putnam-1962-a1-s1.lean" "putnam-1962-a1-s1 — proved"
   g_putnam_1962_a1_s2["putnam-1962-a1-s2"]
   class g_putnam_1962_a1_s2 blocked;
   click g_putnam_1962_a1_s2 "https://github.com/agenticsnz/unsorry/blob/main/goals/putnam-1962-a1-s2.lean" "putnam-1962-a1-s2 — blocked"
@@ -80,8 +80,8 @@ flowchart LR
   class g_putnam_1962_a1_s2_s4 proved;
   click g_putnam_1962_a1_s2_s4 "https://github.com/agenticsnz/unsorry/blob/main/goals/putnam-1962-a1-s2-s4.lean" "putnam-1962-a1-s2-s4 — proved"
   g_putnam_1962_a1_s3["putnam-1962-a1-s3"]
-  class g_putnam_1962_a1_s3 open;
-  click g_putnam_1962_a1_s3 "https://github.com/agenticsnz/unsorry/blob/main/goals/putnam-1962-a1-s3.lean" "putnam-1962-a1-s3 — open"
+  class g_putnam_1962_a1_s3 proved;
+  click g_putnam_1962_a1_s3 "https://github.com/agenticsnz/unsorry/blob/main/goals/putnam-1962-a1-s3.lean" "putnam-1962-a1-s3 — proved"
   g_putnam_1962_a1_s4["putnam-1962-a1-s4"]
   class g_putnam_1962_a1_s4 proved;
   click g_putnam_1962_a1_s4 "https://github.com/agenticsnz/unsorry/blob/main/goals/putnam-1962-a1-s4.lean" "putnam-1962-a1-s4 — proved"
@@ -98,14 +98,14 @@ flowchart LR
   class g_putnam_1962_b5_s3 proved;
   click g_putnam_1962_b5_s3 "https://github.com/agenticsnz/unsorry/blob/main/goals/putnam-1962-b5-s3.lean" "putnam-1962-b5-s3 — proved"
   g_putnam_1962_b5_s4["putnam-1962-b5-s4"]
-  class g_putnam_1962_b5_s4 open;
-  click g_putnam_1962_b5_s4 "https://github.com/agenticsnz/unsorry/blob/main/goals/putnam-1962-b5-s4.lean" "putnam-1962-b5-s4 — open"
+  class g_putnam_1962_b5_s4 proved;
+  click g_putnam_1962_b5_s4 "https://github.com/agenticsnz/unsorry/blob/main/goals/putnam-1962-b5-s4.lean" "putnam-1962-b5-s4 — proved"
   g_putnam_1965_b6["putnam-1965-b6"]
   class g_putnam_1965_b6 blocked;
   click g_putnam_1965_b6 "https://github.com/agenticsnz/unsorry/blob/main/goals/putnam-1965-b6.lean" "putnam-1965-b6 — blocked"
   g_putnam_1965_b6_s1["putnam-1965-b6-s1"]
-  class g_putnam_1965_b6_s1 open;
-  click g_putnam_1965_b6_s1 "https://github.com/agenticsnz/unsorry/blob/main/goals/putnam-1965-b6-s1.lean" "putnam-1965-b6-s1 — open"
+  class g_putnam_1965_b6_s1 proved;
+  click g_putnam_1965_b6_s1 "https://github.com/agenticsnz/unsorry/blob/main/goals/putnam-1965-b6-s1.lean" "putnam-1965-b6-s1 — proved"
   g_putnam_1965_b6_s2["putnam-1965-b6-s2"]
   class g_putnam_1965_b6_s2 open;
   click g_putnam_1965_b6_s2 "https://github.com/agenticsnz/unsorry/blob/main/goals/putnam-1965-b6-s2.lean" "putnam-1965-b6-s2 — open"
@@ -326,13 +326,13 @@ flowchart LR
   g_sq_add_sq_eq_three_mul_sq_s4_s3 --> g_sq_add_sq_eq_three_mul_sq_s4_s3_s1
   g_sq_add_sq_eq_three_mul_sq_s4_s3 --> g_sq_add_sq_eq_three_mul_sq_s4_s3_s2
   g_sq_add_sq_eq_three_mul_sq_s4_s3 --> g_sq_add_sq_eq_three_mul_sq_s4_s3_s3
-  cluster_open(["open · 110"])
+  cluster_open(["open · 102"])
   class cluster_open open;
   cluster_flagged(["flagged · 2"])
   class cluster_flagged flagged;
   cluster_translated(["translated · 9"])
   class cluster_translated translated;
-  cluster_proved(["proved · 79"])
+  cluster_proved(["proved · 87"])
   class cluster_proved proved;
   cluster_archived(["archived · 4747"])
   class cluster_archived unknown;
@@ -344,16 +344,13 @@ Legend: proved #c6f6d5 · open #e2e8f0 · blocked #feebc8 · flagged #fed7d7 · 
 
 | Goal | Status | Difficulty | Agent | Solver / model | Merged by | PR | Proved |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| [`algebra-2varlineareq-xpeeq7-2xpeeq3-eeq11-xeqn4`](https://github.com/agenticsnz/unsorry/blob/main/goals/algebra-2varlineareq-xpeeq7-2xpeeq3-eeq11-xeqn4.lean) | open | 4 | — | — | — | — | — |
 | [`algebra-3rootspoly-amdtamctambeqnasqmbpctapcbtdpasqmbpctapcbta`](https://github.com/agenticsnz/unsorry/blob/main/goals/algebra-3rootspoly-amdtamctambeqnasqmbpctapcbtdpasqmbpctapcbta.lean) | open | 4 | — | — | — | — | — |
 | [`algebra-sqineq-2unitcircatblt1`](https://github.com/agenticsnz/unsorry/blob/main/goals/algebra-sqineq-2unitcircatblt1.lean) | open | 4 | — | — | — | — | — |
 | [`amc12a-2002-p21`](https://github.com/agenticsnz/unsorry/blob/main/goals/amc12a-2002-p21.lean) | open | 4 | — | — | — | — | — |
 | [`amc12a-2003-p25`](https://github.com/agenticsnz/unsorry/blob/main/goals/amc12a-2003-p25.lean) | open | 4 | — | — | — | — | — |
 | [`apmo-2023-p1`](https://github.com/agenticsnz/unsorry/blob/main/goals/apmo-2023-p1.lean) | open | 4 | — | — | — | — | — |
 | [`balticway-2015-p7`](https://github.com/agenticsnz/unsorry/blob/main/goals/balticway-2015-p7.lean) | open | 4 | — | — | — | — | — |
-| [`brualdi-ch1-5`](https://github.com/agenticsnz/unsorry/blob/main/goals/brualdi-ch1-5.lean) | open | 4 | — | — | — | — | — |
 | [`brualdi-ch10-34`](https://github.com/agenticsnz/unsorry/blob/main/goals/brualdi-ch10-34.lean) | open | 4 | — | — | — | — | — |
-| [`brualdi-ch10-60`](https://github.com/agenticsnz/unsorry/blob/main/goals/brualdi-ch10-60.lean) | open | 4 | — | — | — | — | — |
 | [`brualdi-ch11-59`](https://github.com/agenticsnz/unsorry/blob/main/goals/brualdi-ch11-59.lean) | open | 4 | — | — | — | — | — |
 | [`brualdi-ch12-34`](https://github.com/agenticsnz/unsorry/blob/main/goals/brualdi-ch12-34.lean) | open | 4 | — | — | — | — | — |
 | [`brualdi-ch12-62`](https://github.com/agenticsnz/unsorry/blob/main/goals/brualdi-ch12-62.lean) | open | 4 | — | — | — | — | — |
@@ -361,20 +358,15 @@ Legend: proved #c6f6d5 · open #e2e8f0 · blocked #feebc8 · flagged #fed7d7 · 
 | [`brualdi-ch13-6`](https://github.com/agenticsnz/unsorry/blob/main/goals/brualdi-ch13-6.lean) | open | 4 | — | — | — | — | — |
 | [`brualdi-ch13-9`](https://github.com/agenticsnz/unsorry/blob/main/goals/brualdi-ch13-9.lean) | open | 4 | — | — | — | — | — |
 | [`brualdi-ch14-26`](https://github.com/agenticsnz/unsorry/blob/main/goals/brualdi-ch14-26.lean) | open | 4 | — | — | — | — | — |
-| [`brualdi-ch14-33`](https://github.com/agenticsnz/unsorry/blob/main/goals/brualdi-ch14-33.lean) | open | 4 | — | — | — | — | — |
 | [`brualdi-ch14-45`](https://github.com/agenticsnz/unsorry/blob/main/goals/brualdi-ch14-45.lean) | open | 4 | — | — | — | — | — |
 | [`brualdi-ch2-6`](https://github.com/agenticsnz/unsorry/blob/main/goals/brualdi-ch2-6.lean) | open | 4 | — | — | — | — | — |
 | [`brualdi-ch5-26`](https://github.com/agenticsnz/unsorry/blob/main/goals/brualdi-ch5-26.lean) | open | 4 | — | — | — | — | — |
 | [`brualdi-ch5-51`](https://github.com/agenticsnz/unsorry/blob/main/goals/brualdi-ch5-51.lean) | open | 4 | — | — | — | — | — |
-| [`brualdi-ch6-11`](https://github.com/agenticsnz/unsorry/blob/main/goals/brualdi-ch6-11.lean) | open | 4 | — | — | — | — | — |
 | [`brualdi-ch7-27`](https://github.com/agenticsnz/unsorry/blob/main/goals/brualdi-ch7-27.lean) | open | 4 | — | — | — | — | — |
-| [`brualdi-ch9-11`](https://github.com/agenticsnz/unsorry/blob/main/goals/brualdi-ch9-11.lean) | open | 4 | — | — | — | — | — |
 | [`brualdi-ch9-13`](https://github.com/agenticsnz/unsorry/blob/main/goals/brualdi-ch9-13.lean) | open | 4 | — | — | — | — | — |
 | [`brualdi-ch9-8`](https://github.com/agenticsnz/unsorry/blob/main/goals/brualdi-ch9-8.lean) | open | 4 | — | — | — | — | — |
 | [`bxmo-2017-p2`](https://github.com/agenticsnz/unsorry/blob/main/goals/bxmo-2017-p2.lean) | open | 4 | — | — | — | — | — |
 | [`egmo-2022-p5`](https://github.com/agenticsnz/unsorry/blob/main/goals/egmo-2022-p5.lean) | open | 4 | — | — | — | — | — |
-| [`hackmath-10`](https://github.com/agenticsnz/unsorry/blob/main/goals/hackmath-10.lean) | open | 4 | — | — | — | — | — |
-| [`hackmath-2`](https://github.com/agenticsnz/unsorry/blob/main/goals/hackmath-2.lean) | open | 4 | — | — | — | — | — |
 | [`imo2020p2`](https://github.com/agenticsnz/unsorry/blob/main/goals/imo2020p2.lean) | open | 4 | — | — | — | — | — |
 | [`imo2020p3`](https://github.com/agenticsnz/unsorry/blob/main/goals/imo2020p3.lean) | open | 4 | — | — | — | — | — |
 | [`imo2020p5`](https://github.com/agenticsnz/unsorry/blob/main/goals/imo2020p5.lean) | open | 4 | — | — | — | — | — |
@@ -392,14 +384,11 @@ Legend: proved #c6f6d5 · open #e2e8f0 · blocked #feebc8 · flagged #fed7d7 · 
 | [`imo2025p4`](https://github.com/agenticsnz/unsorry/blob/main/goals/imo2025p4.lean) | open | 4 | — | — | — | — | — |
 | [`imo2025p5`](https://github.com/agenticsnz/unsorry/blob/main/goals/imo2025p5.lean) | open | 4 | — | — | — | — | — |
 | [`imo2025p6`](https://github.com/agenticsnz/unsorry/blob/main/goals/imo2025p6.lean) | open | 4 | — | — | — | — | — |
-| [`putnam-1962-a1-s1`](https://github.com/agenticsnz/unsorry/blob/main/goals/putnam-1962-a1-s1.lean) | open | 1 | rauxon-1 | — | Rauxon | [#6767](https://github.com/agenticsnz/unsorry/pull/6767) | 2026-06-26 |
 | [`putnam-1962-a1-s2-s2`](https://github.com/agenticsnz/unsorry/blob/main/goals/putnam-1962-a1-s2-s2.lean) | open | 1 | — | — | — | — | — |
 | [`putnam-1962-a1-s2-s3`](https://github.com/agenticsnz/unsorry/blob/main/goals/putnam-1962-a1-s2-s3.lean) | open | 1 | — | — | — | — | — |
-| [`putnam-1962-a1-s3`](https://github.com/agenticsnz/unsorry/blob/main/goals/putnam-1962-a1-s3.lean) | open | 1 | — | — | — | — | — |
 | [`putnam-1962-a2`](https://github.com/agenticsnz/unsorry/blob/main/goals/putnam-1962-a2.lean) | open | 4 | — | — | — | — | — |
 | [`putnam-1962-a3`](https://github.com/agenticsnz/unsorry/blob/main/goals/putnam-1962-a3.lean) | open | 4 | — | — | — | — | — |
 | [`putnam-1962-a4`](https://github.com/agenticsnz/unsorry/blob/main/goals/putnam-1962-a4.lean) | open | 4 | — | — | — | — | — |
-| [`putnam-1962-b5-s4`](https://github.com/agenticsnz/unsorry/blob/main/goals/putnam-1962-b5-s4.lean) | open | 1 | — | — | — | — | — |
 | [`putnam-1962-b6`](https://github.com/agenticsnz/unsorry/blob/main/goals/putnam-1962-b6.lean) | open | 4 | — | — | — | — | — |
 | [`putnam-1963-a2`](https://github.com/agenticsnz/unsorry/blob/main/goals/putnam-1963-a2.lean) | open | 4 | — | — | — | — | — |
 | [`putnam-1963-a3`](https://github.com/agenticsnz/unsorry/blob/main/goals/putnam-1963-a3.lean) | open | 4 | — | — | — | — | — |
@@ -424,7 +413,6 @@ Legend: proved #c6f6d5 · open #e2e8f0 · blocked #feebc8 · flagged #fed7d7 · 
 | [`putnam-1965-a5`](https://github.com/agenticsnz/unsorry/blob/main/goals/putnam-1965-a5.lean) | open | 4 | — | — | — | — | — |
 | [`putnam-1965-b1`](https://github.com/agenticsnz/unsorry/blob/main/goals/putnam-1965-b1.lean) | open | 4 | — | — | — | — | — |
 | [`putnam-1965-b4`](https://github.com/agenticsnz/unsorry/blob/main/goals/putnam-1965-b4.lean) | open | 4 | — | — | — | — | — |
-| [`putnam-1965-b6-s1`](https://github.com/agenticsnz/unsorry/blob/main/goals/putnam-1965-b6-s1.lean) | open | 1 | rauxon-1 | — | Rauxon | [#6630](https://github.com/agenticsnz/unsorry/pull/6630) | 2026-06-26 |
 | [`putnam-1965-b6-s2`](https://github.com/agenticsnz/unsorry/blob/main/goals/putnam-1965-b6-s2.lean) | open | 1 | rauxon-1 | — | Rauxon | [#6644](https://github.com/agenticsnz/unsorry/pull/6644) | 2026-06-26 |
 | [`putnam-1965-b6-s3`](https://github.com/agenticsnz/unsorry/blob/main/goals/putnam-1965-b6-s3.lean) | open | 1 | rauxon-1 | — | Rauxon | [#6651](https://github.com/agenticsnz/unsorry/pull/6651) | 2026-06-26 |
 | [`putnam-1965-b6-s4-s1`](https://github.com/agenticsnz/unsorry/blob/main/goals/putnam-1965-b6-s4-s1.lean) | open | 1 | — | — | — | — | — |
@@ -514,6 +502,7 @@ Legend: proved #c6f6d5 · open #e2e8f0 · blocked #feebc8 · flagged #fed7d7 · 
 | [`algebra-2complexrootspoly-xsqp49eqxp7itxpn7i`](https://github.com/agenticsnz/unsorry/blob/main/goals/algebra-2complexrootspoly-xsqp49eqxp7itxpn7i.lean) | proved | 4 | — | inov8ru · `unsloth/Qwen3.6-35B-A3B-UD-Q4_K_M` | — | — | 2026-12-02 |
 | [`algebra-2rootsintpoly-am10tap11eqasqpam110`](https://github.com/agenticsnz/unsorry/blob/main/goals/algebra-2rootsintpoly-am10tap11eqasqpam110.lean) | proved | 4 | agy-qwer2077-01 | Qwer2077 | Qwer2077 | [#7338](https://github.com/agenticsnz/unsorry/pull/7338) | 2026-12-07 |
 | [`algebra-2rootspoly-apatapbeq2asqp2ab`](https://github.com/agenticsnz/unsorry/blob/main/goals/algebra-2rootspoly-apatapbeq2asqp2ab.lean) | proved | 4 | — | inov8ru · `unsloth/Qwen3.6-35B-A3B-UD-Q4_K_M` | — | — | 2026-12-02 |
+| [`algebra-2varlineareq-xpeeq7-2xpeeq3-eeq11-xeqn4`](https://github.com/agenticsnz/unsorry/blob/main/goals/algebra-2varlineareq-xpeeq7-2xpeeq3-eeq11-xeqn4.lean) | proved | 4 | agy-qwer2077-01 | Qwer2077 | Qwer2077 | [#7336](https://github.com/agenticsnz/unsorry/pull/7336) | 2026-12-07 |
 | [`algebra-amgm-faxinrrp2msqrt2geq2mxm1div2x`](https://github.com/agenticsnz/unsorry/blob/main/goals/algebra-amgm-faxinrrp2msqrt2geq2mxm1div2x.lean) | proved | 4 | agy-qwer2077-01 | Qwer2077 | Qwer2077 | [#7332](https://github.com/agenticsnz/unsorry/pull/7332) | 2026-12-07 |
 | [`algebra-amgm-prod1toneq1-sum1tongeqn`](https://github.com/agenticsnz/unsorry/blob/main/goals/algebra-amgm-prod1toneq1-sum1tongeqn.lean) | proved | 4 | agy-qwer2077-01 | Qwer2077 | Qwer2077 | [#7309](https://github.com/agenticsnz/unsorry/pull/7309) | 2026-12-05 |
 | [`algebra-amgm-sqrtxymulxmyeqxpy-xpygeq4`](https://github.com/agenticsnz/unsorry/blob/main/goals/algebra-amgm-sqrtxymulxmyeqxpy-xpygeq4.lean) | proved | 4 | inov8ru | inov8ru · `goedel-prover-v2-8b` | inov8 | [#7249](https://github.com/agenticsnz/unsorry/pull/7249) | 2026-12-03 |
@@ -543,9 +532,12 @@ Legend: proved #c6f6d5 · open #e2e8f0 · blocked #feebc8 · flagged #fed7d7 · 
 | [`amc12a-2009-p2`](https://github.com/agenticsnz/unsorry/blob/main/goals/amc12a-2009-p2.lean) | proved | 4 | agy-qwer2077-01 | Qwer2077 | Qwer2077 | [#7341](https://github.com/agenticsnz/unsorry/pull/7341) | 2026-12-07 |
 | [`brualdi-ch1-10`](https://github.com/agenticsnz/unsorry/blob/main/goals/brualdi-ch1-10.lean) | proved | 4 | agy-brualdi-01 | mikeskim | mikeskim | [#7228](https://github.com/agenticsnz/unsorry/pull/7228) | 2026-11-29 |
 | [`brualdi-ch1-16`](https://github.com/agenticsnz/unsorry/blob/main/goals/brualdi-ch1-16.lean) | proved | 4 | agy-brualdi-01 | mikeskim | mikeskim | [#7227](https://github.com/agenticsnz/unsorry/pull/7227) | 2026-11-29 |
+| [`brualdi-ch1-5`](https://github.com/agenticsnz/unsorry/blob/main/goals/brualdi-ch1-5.lean) | proved | 4 | agy-qwer2077-01 | Qwer2077 | Qwer2077 | [#7348](https://github.com/agenticsnz/unsorry/pull/7348) | 2026-12-07 |
 | [`brualdi-ch10-31`](https://github.com/agenticsnz/unsorry/blob/main/goals/brualdi-ch10-31.lean) | proved | 4 | agy-brualdi-01 | mikeskim | mikeskim | [#7229](https://github.com/agenticsnz/unsorry/pull/7229) | 2026-11-29 |
+| [`brualdi-ch10-60`](https://github.com/agenticsnz/unsorry/blob/main/goals/brualdi-ch10-60.lean) | proved | 4 | agy-qwer2077-01 | Qwer2077 | Qwer2077 | [#7328](https://github.com/agenticsnz/unsorry/pull/7328) | 2026-12-07 |
 | [`brualdi-ch11-20`](https://github.com/agenticsnz/unsorry/blob/main/goals/brualdi-ch11-20.lean) | proved | 4 | agy-qwer2077-01 | Qwer2077 | Qwer2077 | [#7319](https://github.com/agenticsnz/unsorry/pull/7319) | 2026-12-05 |
 | [`brualdi-ch11-5`](https://github.com/agenticsnz/unsorry/blob/main/goals/brualdi-ch11-5.lean) | proved | 4 | claude-brualdi-01 | mikeskim · `fable` | mikeskim | [#7217](https://github.com/agenticsnz/unsorry/pull/7217) | 2026-11-30 |
+| [`brualdi-ch14-33`](https://github.com/agenticsnz/unsorry/blob/main/goals/brualdi-ch14-33.lean) | proved | 4 | agy-qwer2077-01 | Qwer2077 | Qwer2077 | [#7330](https://github.com/agenticsnz/unsorry/pull/7330) | 2026-12-07 |
 | [`brualdi-ch2-11`](https://github.com/agenticsnz/unsorry/blob/main/goals/brualdi-ch2-11.lean) | proved | 4 | agy-qwer2077-01 | Qwer2077 | Qwer2077 | [#7325](https://github.com/agenticsnz/unsorry/pull/7325) | 2026-12-07 |
 | [`brualdi-ch2-36`](https://github.com/agenticsnz/unsorry/blob/main/goals/brualdi-ch2-36.lean) | proved | 4 | claude-brualdi-01 | mikeskim · `fable` | mikeskim | [#7222](https://github.com/agenticsnz/unsorry/pull/7222) | 2026-11-29 |
 | [`brualdi-ch3-18`](https://github.com/agenticsnz/unsorry/blob/main/goals/brualdi-ch3-18.lean) | proved | 4 | agy-qwer2077-01 | Qwer2077 | Qwer2077 | [#7317](https://github.com/agenticsnz/unsorry/pull/7317) | 2026-12-05 |
@@ -554,6 +546,7 @@ Legend: proved #c6f6d5 · open #e2e8f0 · blocked #feebc8 · flagged #fed7d7 · 
 | [`brualdi-ch4-59`](https://github.com/agenticsnz/unsorry/blob/main/goals/brualdi-ch4-59.lean) | proved | 4 | agy-brualdi-01 | mikeskim | mikeskim | [#7223](https://github.com/agenticsnz/unsorry/pull/7223) | 2026-11-29 |
 | [`brualdi-ch4-9`](https://github.com/agenticsnz/unsorry/blob/main/goals/brualdi-ch4-9.lean) | proved | 4 | codex-brualdi-01 | mikeskim · `gpt-6-astra` | mikeskim | [#7226](https://github.com/agenticsnz/unsorry/pull/7226) | 2026-11-29 |
 | [`brualdi-ch5-9`](https://github.com/agenticsnz/unsorry/blob/main/goals/brualdi-ch5-9.lean) | proved | 4 | claude-brualdi-01 | mikeskim · `fable` | mikeskim | [#7224](https://github.com/agenticsnz/unsorry/pull/7224) | 2026-11-29 |
+| [`brualdi-ch6-11`](https://github.com/agenticsnz/unsorry/blob/main/goals/brualdi-ch6-11.lean) | proved | 4 | agy-qwer2077-01 | Qwer2077 | Qwer2077 | [#7326](https://github.com/agenticsnz/unsorry/pull/7326) | 2026-12-07 |
 | [`brualdi-ch6-21`](https://github.com/agenticsnz/unsorry/blob/main/goals/brualdi-ch6-21.lean) | proved | 4 | claude-brualdi-01 | mikeskim · `fable` | mikeskim | [#7218](https://github.com/agenticsnz/unsorry/pull/7218) | 2026-11-30 |
 | [`brualdi-ch6-9`](https://github.com/agenticsnz/unsorry/blob/main/goals/brualdi-ch6-9.lean) | proved | 4 | agy-qwer2077-01 | Qwer2077 | Qwer2077 | [#7321](https://github.com/agenticsnz/unsorry/pull/7321) | 2026-12-05 |
 | [`brualdi-ch7-15`](https://github.com/agenticsnz/unsorry/blob/main/goals/brualdi-ch7-15.lean) | proved | 4 | agy-qwer2077-01 | Qwer2077 | Qwer2077 | [#7320](https://github.com/agenticsnz/unsorry/pull/7320) | 2026-12-05 |
@@ -561,7 +554,10 @@ Legend: proved #c6f6d5 · open #e2e8f0 · blocked #feebc8 · flagged #fed7d7 · 
 | [`brualdi-ch8-30`](https://github.com/agenticsnz/unsorry/blob/main/goals/brualdi-ch8-30.lean) | proved | 4 | codex-brualdi-01 | mikeskim · `gpt-6-astra` | mikeskim | [#7219](https://github.com/agenticsnz/unsorry/pull/7219) | 2026-11-30 |
 | [`brualdi-ch8-6`](https://github.com/agenticsnz/unsorry/blob/main/goals/brualdi-ch8-6.lean) | proved | 4 | codex-brualdi-01 | mikeskim · `gpt-6-astra` | mikeskim | [#7225](https://github.com/agenticsnz/unsorry/pull/7225) | 2026-11-29 |
 | [`brualdi-ch8-9`](https://github.com/agenticsnz/unsorry/blob/main/goals/brualdi-ch8-9.lean) | proved | 4 | agy-qwer2077-01 | Qwer2077 | Qwer2077 | [#7327](https://github.com/agenticsnz/unsorry/pull/7327) | 2026-12-07 |
+| [`brualdi-ch9-11`](https://github.com/agenticsnz/unsorry/blob/main/goals/brualdi-ch9-11.lean) | proved | 4 | agy-qwer2077-01 | Qwer2077 | Qwer2077 | [#7347](https://github.com/agenticsnz/unsorry/pull/7347) | 2026-12-07 |
 | [`hackmath-1`](https://github.com/agenticsnz/unsorry/blob/main/goals/hackmath-1.lean) | proved | 4 | agy-qwer2077-01 | Qwer2077 | Qwer2077 | [#7342](https://github.com/agenticsnz/unsorry/pull/7342) | 2026-12-07 |
+| [`hackmath-10`](https://github.com/agenticsnz/unsorry/blob/main/goals/hackmath-10.lean) | proved | 4 | agy-qwer2077-01 | Qwer2077 | Qwer2077 | [#7344](https://github.com/agenticsnz/unsorry/pull/7344) | 2026-12-07 |
+| [`hackmath-2`](https://github.com/agenticsnz/unsorry/blob/main/goals/hackmath-2.lean) | proved | 4 | agy-qwer2077-01 | Qwer2077 | Qwer2077 | [#7343](https://github.com/agenticsnz/unsorry/pull/7343) | 2026-12-07 |
 | [`nat-sq-lt-two-pow`](https://github.com/agenticsnz/unsorry/blob/main/goals/nat-sq-lt-two-pow.lean) | proved | 3 | — | adam91holt · `gpt-5.5` | — | — | 2026-06-14 |
 | [`nat-sq-lt-two-pow-s1`](https://github.com/agenticsnz/unsorry/blob/main/goals/nat-sq-lt-two-pow-s1.lean) | proved | 1 | oma-2-c50d | perttu | Perttu Isotalo | [#442](https://github.com/agenticsnz/unsorry/pull/442) | 2026-06-14 |
 | [`nat-sq-lt-two-pow-s2`](https://github.com/agenticsnz/unsorry/blob/main/goals/nat-sq-lt-two-pow-s2.lean) | proved | 1 | ruvnet | ruvnet | Chris Barlow | [#3003](https://github.com/agenticsnz/unsorry/pull/3003) | 2026-06-20 |
@@ -569,19 +565,23 @@ Legend: proved #c6f6d5 · open #e2e8f0 · blocked #feebc8 · flagged #fed7d7 · 
 | [`nat-sq-lt-two-pow-s2-s2`](https://github.com/agenticsnz/unsorry/blob/main/goals/nat-sq-lt-two-pow-s2-s2.lean) | proved | 1 | — | adam91holt · `gpt-5.5` | — | — | 2026-06-14 |
 | [`nat-sq-lt-two-pow-s2-s3`](https://github.com/agenticsnz/unsorry/blob/main/goals/nat-sq-lt-two-pow-s2-s3.lean) | proved | 1 | — | adam91holt · `gpt-5.5` | — | — | 2026-06-14 |
 | [`nat-zero-lt-succ`](https://github.com/agenticsnz/unsorry/blob/main/goals/nat-zero-lt-succ.lean) | proved | — | — | — | — | — | 2026-06-10 |
+| [`putnam-1962-a1-s1`](https://github.com/agenticsnz/unsorry/blob/main/goals/putnam-1962-a1-s1.lean) | proved | 1 | codex | Qwer2077 | Qwer2077 | [#7345](https://github.com/agenticsnz/unsorry/pull/7345) | 2026-12-07 |
 | [`putnam-1962-a1-s2-s1`](https://github.com/agenticsnz/unsorry/blob/main/goals/putnam-1962-a1-s2-s1.lean) | proved | 1 | — | xiejiamincyq | — | — | 2026-11-30 |
 | [`putnam-1962-a1-s2-s4`](https://github.com/agenticsnz/unsorry/blob/main/goals/putnam-1962-a1-s2-s4.lean) | proved | 1 | — | xiejiamincyq | — | — | 2026-12-02 |
+| [`putnam-1962-a1-s3`](https://github.com/agenticsnz/unsorry/blob/main/goals/putnam-1962-a1-s3.lean) | proved | 1 | agy-qwer2077-01 | Qwer2077 | Qwer2077 | [#7353](https://github.com/agenticsnz/unsorry/pull/7353) | 2026-12-07 |
 | [`putnam-1962-a1-s4`](https://github.com/agenticsnz/unsorry/blob/main/goals/putnam-1962-a1-s4.lean) | proved | 1 | — | xiejiamincyq | — | — | 2026-12-02 |
 | [`putnam-1962-a6`](https://github.com/agenticsnz/unsorry/blob/main/goals/putnam-1962-a6.lean) | proved | 4 | — | xiejiamincyq | — | — | 2026-12-02 |
 | [`putnam-1962-b1`](https://github.com/agenticsnz/unsorry/blob/main/goals/putnam-1962-b1.lean) | proved | 4 | — | xiejiamincyq | — | — | 2026-12-02 |
 | [`putnam-1962-b5-s1`](https://github.com/agenticsnz/unsorry/blob/main/goals/putnam-1962-b5-s1.lean) | proved | 1 | inov8ru | inov8ru · `goedel-prover-v2-8b` | inov8 | [#7230](https://github.com/agenticsnz/unsorry/pull/7230) | 2026-11-29 |
 | [`putnam-1962-b5-s2`](https://github.com/agenticsnz/unsorry/blob/main/goals/putnam-1962-b5-s2.lean) | proved | 1 | — | xiejiamincyq | — | — | 2026-12-02 |
 | [`putnam-1962-b5-s3`](https://github.com/agenticsnz/unsorry/blob/main/goals/putnam-1962-b5-s3.lean) | proved | 1 | — | xiejiamincyq | — | — | 2026-12-02 |
+| [`putnam-1962-b5-s4`](https://github.com/agenticsnz/unsorry/blob/main/goals/putnam-1962-b5-s4.lean) | proved | 1 | agy-qwer2077-01 | Qwer2077 | Qwer2077 | [#7349](https://github.com/agenticsnz/unsorry/pull/7349) | 2026-12-07 |
 | [`putnam-1964-b2`](https://github.com/agenticsnz/unsorry/blob/main/goals/putnam-1964-b2.lean) | proved | 4 | — | xiejiamincyq | — | — | 2026-12-02 |
 | [`putnam-1965-a4`](https://github.com/agenticsnz/unsorry/blob/main/goals/putnam-1965-a4.lean) | proved | 4 | — | xiejiamincyq | — | — | 2026-12-02 |
 | [`putnam-1965-a6`](https://github.com/agenticsnz/unsorry/blob/main/goals/putnam-1965-a6.lean) | proved | 4 | — | xiejiamincyq | — | — | 2026-12-02 |
 | [`putnam-1965-b2`](https://github.com/agenticsnz/unsorry/blob/main/goals/putnam-1965-b2.lean) | proved | 4 | — | xiejiamincyq | — | — | 2026-12-02 |
 | [`putnam-1965-b3`](https://github.com/agenticsnz/unsorry/blob/main/goals/putnam-1965-b3.lean) | proved | 4 | — | xiejiamincyq | — | — | 2026-12-02 |
+| [`putnam-1965-b6-s1`](https://github.com/agenticsnz/unsorry/blob/main/goals/putnam-1965-b6-s1.lean) | proved | 1 | agy-qwer2077-01 | Qwer2077 | Qwer2077 | [#7351](https://github.com/agenticsnz/unsorry/pull/7351) | 2026-12-07 |
 | [`putnam-1965-b6-s4-s2`](https://github.com/agenticsnz/unsorry/blob/main/goals/putnam-1965-b6-s4-s2.lean) | proved | 1 | — | xiejiamincyq | — | — | 2026-12-02 |
 | [`putnam-1966-a1-s1`](https://github.com/agenticsnz/unsorry/blob/main/goals/putnam-1966-a1-s1.lean) | proved | 1 | inov8ru | inov8ru · `glm-5.3-flash` | inov8 | [#7252](https://github.com/agenticsnz/unsorry/pull/7252) | 2026-12-03 |
 | [`putnam-1966-a1-s2`](https://github.com/agenticsnz/unsorry/blob/main/goals/putnam-1966-a1-s2.lean) | proved | 1 | inov8ru | inov8ru · `glm-5.3-flash` | inov8 | [#7298](https://github.com/agenticsnz/unsorry/pull/7298) | 2026-12-04 |
