@@ -2673,7 +2673,7 @@
           "difficulty": 4,
           "id": "putnam-1963-a4",
           "run_snippet": "./swarm/run.sh --goal putnam-1963-a4",
-          "status": "open"
+          "status": "proved"
         },
         {
           "credit": "credited",
@@ -2694,7 +2694,7 @@
           "difficulty": 4,
           "id": "putnam-1963-b2",
           "run_snippet": "./swarm/run.sh --goal putnam-1963-b2",
-          "status": "open"
+          "status": "proved"
         },
         {
           "credit": "credited",
@@ -2778,7 +2778,7 @@
           "difficulty": 4,
           "id": "putnam-1964-b3",
           "run_snippet": "./swarm/run.sh --goal putnam-1964-b3",
-          "status": "open"
+          "status": "proved"
         },
         {
           "credit": "credited",
@@ -5529,16 +5529,16 @@
       "license": "Apache-2.0",
       "mathlib_pin": "a3a10db0e9d66acbebf76c5e6a135066525ac900",
       "pass_at": {},
-      "proved": 46,
+      "proved": 49,
       "run_snippet": "./swarm/run.sh --goal putnam-v1-suite",
       "stats": {
         "best_solve_s": 21,
         "contributors": 4,
         "failed_runs": 16,
         "median_solve_s": 22,
-        "success_rate": 0.7037,
-        "successful_runs": 38,
-        "total_runs": 54,
+        "success_rate": 0.7193,
+        "successful_runs": 41,
+        "total_runs": 57,
         "worst_solve_s": 222
       },
       "supplier": "trishullab",

@@ -113,19 +113,19 @@
       "verified_proofs": 19
     },
     {
-      "attempt_yield": 0.8333,
-      "attempts": 90,
+      "attempt_yield": 0.8387,
+      "attempts": 93,
       "difficulty_points": 11,
       "failed_attempts": 15,
       "failures": 0,
       "median_solve_s": 22,
       "p90_solve_s": 22,
       "run_success_rate": 1.0,
-      "runs": 75,
+      "runs": 78,
       "solver": "Qwer2077",
-      "successes": 75,
-      "successes_per_recorded_hour": 130.814,
-      "total_solve_s": 2064,
+      "successes": 78,
+      "successes_per_recorded_hour": 131.955,
+      "total_solve_s": 2128,
       "verified_proofs": 11
     },
     {
@@ -196,9 +196,9 @@
   "coverage": {
     "attributed_proofs": 4485,
     "historical_unknown_proofs": 309,
-    "proof_run_coverage": 0.0361,
-    "successful_proofs_with_run_telemetry": 173,
-    "terminal_runs": 546,
+    "proof_run_coverage": 0.0367,
+    "successful_proofs_with_run_telemetry": 176,
+    "terminal_runs": 549,
     "verified_proofs": 4794
   },
   "credit": {
@@ -424,8 +424,8 @@
       "verified_proofs": 19
     },
     {
-      "attempt_yield": 0.8333,
-      "attempts": 90,
+      "attempt_yield": 0.8387,
+      "attempts": 93,
       "avatar_url": "https://github.com/Qwer2077.png?size=96",
       "credit_source_summary": "explicit",
       "credit_sources": [
@@ -446,11 +446,11 @@
       "p90_solve_s": 22,
       "profile_url": "https://github.com/Qwer2077",
       "run_success_rate": 1.0,
-      "runs": 75,
+      "runs": 78,
       "solver": "Qwer2077",
-      "successes": 75,
-      "successes_per_recorded_hour": 130.814,
-      "total_solve_s": 2064,
+      "successes": 78,
+      "successes_per_recorded_hour": 131.955,
+      "total_solve_s": 2128,
       "verified_proofs": 11
     },
     {
@@ -927,17 +927,17 @@
     },
     {
       "attempt_yield": 1.0,
-      "attempts": 22,
+      "attempts": 25,
       "date": "2026-12-07",
       "failed_attempts": 0,
       "failures": 0,
       "median_solve_s": 21,
       "p90_solve_s": 22,
       "run_success_rate": 1.0,
-      "runs": 22,
-      "successes": 22,
-      "successes_per_recorded_hour": 167.797,
-      "total_solve_s": 472
+      "runs": 25,
+      "successes": 25,
+      "successes_per_recorded_hour": 167.91,
+      "total_solve_s": 536
     }
   ],
   "difficulty": [
@@ -984,18 +984,18 @@
       "total_solve_s": 63224
     },
     {
-      "attempt_yield": 0.4957,
-      "attempts": 234,
+      "attempt_yield": 0.5021,
+      "attempts": 237,
       "difficulty": 4,
       "failed_attempts": 118,
       "failures": 40,
-      "median_solve_s": 59,
+      "median_solve_s": 57,
       "p90_solve_s": 2179,
-      "run_success_rate": 0.7436,
-      "runs": 156,
-      "successes": 116,
-      "successes_per_recorded_hour": 3.869,
-      "total_solve_s": 107933
+      "run_success_rate": 0.7484,
+      "runs": 159,
+      "successes": 119,
+      "successes_per_recorded_hour": 3.967,
+      "total_solve_s": 107997
     },
     {
       "attempt_yield": 0.0,
@@ -1014,18 +1014,18 @@
   ],
   "effort": [
     {
-      "attempt_yield": 0.2649,
-      "attempts": 370,
+      "attempt_yield": 0.2708,
+      "attempts": 373,
       "effort": "high",
       "failed_attempts": 272,
       "failures": 258,
-      "median_solve_s": 311,
+      "median_solve_s": 303,
       "p90_solve_s": 1922,
-      "run_success_rate": 0.2753,
-      "runs": 356,
-      "successes": 98,
-      "successes_per_recorded_hour": 1.228,
-      "total_solve_s": 287351
+      "run_success_rate": 0.2813,
+      "runs": 359,
+      "successes": 101,
+      "successes_per_recorded_hour": 1.265,
+      "total_solve_s": 287415
     },
     {
       "attempt_yield": 0.0081,
@@ -7107,6 +7107,22 @@
       "difficulty": 4,
       "failed_attempts": 0,
       "failures": 0,
+      "goal": "putnam-1963-b2",
+      "median_solve_s": 22,
+      "p90_solve_s": 22,
+      "run_success_rate": 1.0,
+      "runs": 1,
+      "status": "proved",
+      "successes": 1,
+      "successes_per_recorded_hour": 163.636,
+      "total_solve_s": 22
+    },
+    {
+      "attempt_yield": 1.0,
+      "attempts": 1,
+      "difficulty": 4,
+      "failed_attempts": 0,
+      "failures": 0,
       "goal": "putnam-1965-a2",
       "median_solve_s": 22,
       "p90_solve_s": 22,
@@ -7491,6 +7507,22 @@
       "difficulty": 4,
       "failed_attempts": 0,
       "failures": 0,
+      "goal": "putnam-1963-a4",
+      "median_solve_s": 21,
+      "p90_solve_s": 21,
+      "run_success_rate": 1.0,
+      "runs": 1,
+      "status": "proved",
+      "successes": 1,
+      "successes_per_recorded_hour": 171.429,
+      "total_solve_s": 21
+    },
+    {
+      "attempt_yield": 1.0,
+      "attempts": 1,
+      "difficulty": 4,
+      "failed_attempts": 0,
+      "failures": 0,
       "goal": "putnam-1964-a2",
       "median_solve_s": 21,
       "p90_solve_s": 21,
@@ -7508,6 +7540,22 @@
       "failed_attempts": 0,
       "failures": 0,
       "goal": "putnam-1964-b1",
+      "median_solve_s": 21,
+      "p90_solve_s": 21,
+      "run_success_rate": 1.0,
+      "runs": 1,
+      "status": "proved",
+      "successes": 1,
+      "successes_per_recorded_hour": 171.429,
+      "total_solve_s": 21
+    },
+    {
+      "attempt_yield": 1.0,
+      "attempts": 1,
+      "difficulty": 4,
+      "failed_attempts": 0,
+      "failures": 0,
+      "goal": "putnam-1964-b3",
       "median_solve_s": 21,
       "p90_solve_s": 21,
       "run_success_rate": 1.0,
@@ -8027,19 +8075,19 @@
       "verified_proofs": 21
     },
     {
-      "attempt_yield": 0.8462,
-      "attempts": 91,
+      "attempt_yield": 0.8511,
+      "attempts": 94,
       "failed_attempts": 14,
       "failures": 0,
       "median_solve_s": 22,
       "p90_solve_s": 22,
       "provider_model": "gemini / unknown",
       "run_success_rate": 1.0,
-      "runs": 77,
+      "runs": 80,
       "solvers": 2,
-      "successes": 77,
-      "successes_per_recorded_hour": 86.194,
-      "total_solve_s": 3216,
+      "successes": 80,
+      "successes_per_recorded_hour": 87.805,
+      "total_solve_s": 3280,
       "verified_proofs": 10
     },
     {
@@ -8286,20 +8334,20 @@
   "outcome_counts": {
     "decomposed": 35,
     "failed": 338,
-    "proved": 173
+    "proved": 176
   },
   "outcomes": {
-    "attempt_yield": 0.2285,
-    "attempts": 757,
+    "attempt_yield": 0.2316,
+    "attempts": 760,
     "failed_attempts": 584,
     "failures": 373,
-    "median_solve_s": 378,
+    "median_solve_s": 371,
     "p90_solve_s": 1924,
-    "run_success_rate": 0.3168,
-    "runs": 546,
-    "successes": 173,
-    "successes_per_recorded_hour": 1.35,
-    "total_solve_s": 461351
+    "run_success_rate": 0.3206,
+    "runs": 549,
+    "successes": 176,
+    "successes_per_recorded_hour": 1.373,
+    "total_solve_s": 461415
   },
   "queue": {
     "difficulty_counts": {
@@ -8315,12 +8363,40 @@
       "archived": 4747,
       "blocked": 13,
       "flagged": 2,
-      "open": 83,
-      "proved": 172,
+      "open": 80,
+      "proved": 175,
       "translated": 9
     }
   },
   "recent_runs": [
+    {
+      "agent": "agy-qwer2077-01",
+      "attempts": 1,
+      "difficulty": 4,
+      "effort": "high",
+      "ended": "2026-12-07T17:30:45Z",
+      "goal": "putnam-1964-b3",
+      "id": "20261207t173045127167z-ed93d98c",
+      "model": null,
+      "outcome": "proved",
+      "provider": "gemini",
+      "solve_s": 21,
+      "solver": "Qwer2077"
+    },
+    {
+      "agent": "agy-qwer2077-01",
+      "attempts": 1,
+      "difficulty": 4,
+      "effort": "high",
+      "ended": "2026-12-07T17:28:35Z",
+      "goal": "putnam-1963-b2",
+      "id": "20261207t172834615616z-657f1a72",
+      "model": null,
+      "outcome": "proved",
+      "provider": "gemini",
+      "solve_s": 22,
+      "solver": "Qwer2077"
+    },
     {
       "agent": "agy-qwer2077-01",
       "attempts": 1,
@@ -8343,6 +8419,20 @@
       "ended": "2026-12-07T17:13:52Z",
       "goal": "putnam-1966-b3",
       "id": "20261207t171352221890z-5b79a877",
+      "model": null,
+      "outcome": "proved",
+      "provider": "gemini",
+      "solve_s": 21,
+      "solver": "Qwer2077"
+    },
+    {
+      "agent": "agy-qwer2077-01",
+      "attempts": 1,
+      "difficulty": 4,
+      "effort": "high",
+      "ended": "2026-12-07T17:09:17Z",
+      "goal": "putnam-1963-a4",
+      "id": "20261207t170917337430z-30c88653",
       "model": null,
       "outcome": "proved",
       "provider": "gemini",
@@ -8553,48 +8643,6 @@
       "ended": "2026-12-07T03:38:37Z",
       "goal": "putnam-1964-a2",
       "id": "20261207t033836976987z-89ecb85a",
-      "model": null,
-      "outcome": "proved",
-      "provider": "gemini",
-      "solve_s": 21,
-      "solver": "Qwer2077"
-    },
-    {
-      "agent": "agy-qwer2077-01",
-      "attempts": 1,
-      "difficulty": 4,
-      "effort": "high",
-      "ended": "2026-12-07T03:36:03Z",
-      "goal": "putnam-1969-b6",
-      "id": "20261207t033602869015z-cc37c331",
-      "model": null,
-      "outcome": "proved",
-      "provider": "gemini",
-      "solve_s": 21,
-      "solver": "Qwer2077"
-    },
-    {
-      "agent": "agy-qwer2077-01",
-      "attempts": 1,
-      "difficulty": 4,
-      "effort": "high",
-      "ended": "2026-12-07T03:34:14Z",
-      "goal": "putnam-1968-b1",
-      "id": "20261207t033413752422z-7eba69c8",
-      "model": null,
-      "outcome": "proved",
-      "provider": "gemini",
-      "solve_s": 21,
-      "solver": "Qwer2077"
-    },
-    {
-      "agent": "agy-qwer2077-01",
-      "attempts": 1,
-      "difficulty": 4,
-      "effort": "high",
-      "ended": "2026-12-07T03:32:03Z",
-      "goal": "putnam-1967-b2",
-      "id": "20261207t033203048081z-ab39bc30",
       "model": null,
       "outcome": "proved",
       "provider": "gemini",

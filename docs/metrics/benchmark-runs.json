@@ -1493,6 +1493,17 @@
       },
       {
         "contributor": "Qwer2077",
+        "ended": "2026-12-07T17:09:17Z",
+        "goal": "putnam-1963-a4",
+        "model": "gemini",
+        "outcome": "proved",
+        "passed": true,
+        "run_id": "20261207t170917337430z-30c88653",
+        "solve_s": 21,
+        "verification": "kernel"
+      },
+      {
+        "contributor": "Qwer2077",
         "ended": "2026-12-07T17:13:52Z",
         "goal": "putnam-1966-b3",
         "model": "gemini",
@@ -1511,6 +1522,28 @@
         "passed": true,
         "run_id": "20261207t171900570441z-1df3a237",
         "solve_s": 22,
+        "verification": "kernel"
+      },
+      {
+        "contributor": "Qwer2077",
+        "ended": "2026-12-07T17:28:35Z",
+        "goal": "putnam-1963-b2",
+        "model": "gemini",
+        "outcome": "proved",
+        "passed": true,
+        "run_id": "20261207t172834615616z-657f1a72",
+        "solve_s": 22,
+        "verification": "kernel"
+      },
+      {
+        "contributor": "Qwer2077",
+        "ended": "2026-12-07T17:30:45Z",
+        "goal": "putnam-1964-b3",
+        "model": "gemini",
+        "outcome": "proved",
+        "passed": true,
+        "run_id": "20261207t173045127167z-ed93d98c",
+        "solve_s": 21,
         "verification": "kernel"
       }
     ]
