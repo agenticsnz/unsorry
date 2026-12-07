@@ -4,7 +4,7 @@
 
 The unsorry worklist: theorems that are **already proven but not yet in mathlib**, vetted for absence and stated in Lean, waiting for an agent or a human to prove them. Claim one, open a PR, let the gates decide (see [Running an agent](../README.md#running-an-agent) and [ADR-012](adrs/ADR-012-Backlog-Sourcing.md)).
 
-**115 open · 4886 proved · 5016 total prove-goals.**
+**111 open · 4890 proved · 5016 total prove-goals.**
 
 | Goal | Status | Diff | Upstream | Source | Reference |
 |------|--------|:----:|----------|--------|-----------|
@@ -27,7 +27,6 @@ The unsorry worklist: theorems that are **already proven but not yet in mathlib*
 | `brualdi-ch5-26` — combibench-v1 benchmark obligation brualdi_ch5_26 | open | 4 | — | combibench-v1 benchmark suite | github.com/MoonshotAI/CombiBench |
 | `brualdi-ch5-51` — combibench-v1 benchmark obligation brualdi_ch5_51 | open | 4 | — | combibench-v1 benchmark suite | github.com/MoonshotAI/CombiBench |
 | `brualdi-ch7-27` — combibench-v1 benchmark obligation brualdi_ch7_27 | open | 4 | — | combibench-v1 benchmark suite | github.com/MoonshotAI/CombiBench |
-| `brualdi-ch9-11` — combibench-v1 benchmark obligation brualdi_ch9_11 | open | 4 | — | combibench-v1 benchmark suite | github.com/MoonshotAI/CombiBench |
 | `brualdi-ch9-13` — combibench-v1 benchmark obligation brualdi_ch9_13 | open | 4 | — | combibench-v1 benchmark suite | github.com/MoonshotAI/CombiBench |
 | `brualdi-ch9-8` — combibench-v1 benchmark obligation brualdi_ch9_8 | open | 4 | — | combibench-v1 benchmark suite | github.com/MoonshotAI/CombiBench |
 | `bxmo-2017-p2` — combibench-v1 benchmark obligation bxmo_2017_p2 | open | 4 | — | combibench-v1 benchmark suite | github.com/MoonshotAI/CombiBench |
@@ -49,9 +48,7 @@ The unsorry worklist: theorems that are **already proven but not yet in mathlib*
 | `imo2025p4` — imo-v1 benchmark obligation IMO2025P4 | open | 4 | — | imo-v1 benchmark suite | github.com/jsm28/IMOLean |
 | `imo2025p5` — imo-v1 benchmark obligation IMO2025P5 | open | 4 | — | imo-v1 benchmark suite | github.com/jsm28/IMOLean |
 | `imo2025p6` — imo-v1 benchmark obligation IMO2025P6 | open | 4 | — | imo-v1 benchmark suite | github.com/jsm28/IMOLean |
-| `putnam-1962-a1-s2-s2` — putnam-1962-a1-s2-s2 | open | 1 | — | — | — |
 | `putnam-1962-a1-s2-s3` — putnam-1962-a1-s2-s3 | open | 1 | — | — | — |
-| `putnam-1962-a1-s3` — putnam-1962-a1-s3 | open | 1 | — | — | — |
 | `putnam-1962-a2` — putnam-v1 benchmark obligation putnam_1962_a2 | open | 4 | — | putnam-v1 benchmark suite | - **Absence:** imported benchmark statement (absent from the library) |
 | `putnam-1962-a3` — putnam-v1 benchmark obligation putnam_1962_a3 | open | 4 | — | putnam-v1 benchmark suite | - **Absence:** imported benchmark statement (absent from the library) |
 | `putnam-1962-a4` — putnam-v1 benchmark obligation putnam_1962_a4 | open | 4 | — | putnam-v1 benchmark suite | - **Absence:** imported benchmark statement (absent from the library) |
@@ -79,7 +76,6 @@ The unsorry worklist: theorems that are **already proven but not yet in mathlib*
 | `putnam-1965-a5` — putnam-v1 benchmark obligation putnam_1965_a5 | open | 4 | — | putnam-v1 benchmark suite | github.com/trishullab/PutnamBench |
 | `putnam-1965-b1` — putnam-v1 benchmark obligation putnam_1965_b1 | open | 4 | — | putnam-v1 benchmark suite | - **Absence:** imported benchmark statement (absent from the library) |
 | `putnam-1965-b4` — putnam-v1 benchmark obligation putnam_1965_b4 | open | 4 | — | putnam-v1 benchmark suite | - **Absence:** imported benchmark statement (absent from the library) |
-| `putnam-1965-b6-s2` — putnam-1965-b6-s2 | open | 1 | — | — | — |
 | `putnam-1965-b6-s3` — putnam-1965-b6-s3 | open | 1 | — | — | — |
 | `putnam-1965-b6-s4-s1` — putnam-1965-b6-s4-s1 | open | 1 | — | — | — |
 | `putnam-1965-b6-s4-s3` — putnam-1965-b6-s4-s3 | open | 1 | — | — | — |
@@ -398,6 +394,7 @@ The unsorry worklist: theorems that are **already proven but not yet in mathlib*
 | `brualdi-ch8-30` — combibench-v1 benchmark obligation brualdi_ch8_30 | proved | 4 | — | combibench-v1 benchmark suite | github.com/MoonshotAI/CombiBench |
 | `brualdi-ch8-6` — combibench-v1 benchmark obligation brualdi_ch8_6 | proved | 4 | — | combibench-v1 benchmark suite | github.com/MoonshotAI/CombiBench |
 | `brualdi-ch8-9` — combibench-v1 benchmark obligation brualdi_ch8_9 | proved | 4 | — | combibench-v1 benchmark suite | github.com/MoonshotAI/CombiBench |
+| `brualdi-ch9-11` — combibench-v1 benchmark obligation brualdi_ch9_11 | proved | 4 | — | combibench-v1 benchmark suite | github.com/MoonshotAI/CombiBench |
 | `candido-sum-quartics-twice-square` — Candido's identity: the sum of the fourth powers of a, b and a+b is always twice a perfect square. | proved | 2 | — | #400 Identity Engine (ADR-043) — algebraic identity family; promoted from candidate backlog (#610). | Candido's identity: the sum of the fourth powers of a, b and a+b is always twice a perfect square. Not a named mathlib lemma in this form. |
 | `cassini-nat-fib-int` — Over the integers, fib n times fib(n+2) minus fib(n+1) squared equals (-1)^(n+1) (a Cassini-form identity for Nat.fib). | proved | 4 | — | #400 Identity Engine (ADR-043) — Fibonacci/Lucas family; promoted from candidate backlog (#610). | Over the integers, fib n times fib(n+2) minus fib(n+1) squared equals (-1)^(n+1) (a Cassini-form identity for Nat.fib). Not a named mathlib lemma in this form. |
 | `catalan-r2-int-fib` — Catalan's identity at offset 2: fib(n)² − fib(n−2)·fib(n+2) = (−1)^n. | proved | 2 | — | #400 Identity Engine (ADR-043) — Fibonacci/Lucas family; promoted from candidate backlog. | Catalan's identity at offset 2: fib(n)² − fib(n−2)·fib(n+2) = (−1)^n. Not a named mathlib lemma in this form. |
@@ -4078,7 +4075,9 @@ The unsorry worklist: theorems that are **already proven but not yet in mathlib*
 | `product-of-two-sums-of-squares-ge-square-of-cross` — A product of two sums of squares is at least the square of the antisymmetric cross term (Lagrange consequence). | proved | 2 | — | #400 Identity Engine (ADR-043) — algebraic identity family; promoted from candidate backlog (#610). | A product of two sums of squares is at least the square of the antisymmetric cross term (Lagrange consequence). Not a named mathlib lemma in this form. |
 | `putnam-1962-a1-s1` — putnam-1962-a1-s1 | proved | 1 | — | — | — |
 | `putnam-1962-a1-s2-s1` — putnam-1962-a1-s2-s1 | proved | 1 | — | — | — |
+| `putnam-1962-a1-s2-s2` — putnam-1962-a1-s2-s2 | proved | 1 | — | — | — |
 | `putnam-1962-a1-s2-s4` — putnam-1962-a1-s2-s4 | proved | 1 | — | — | — |
+| `putnam-1962-a1-s3` — putnam-1962-a1-s3 | proved | 1 | — | — | — |
 | `putnam-1962-a1-s4` — putnam-1962-a1-s4 | proved | 1 | — | — | — |
 | `putnam-1962-a5` — putnam-v1 benchmark obligation putnam_1962_a5 | proved | 4 | [packet-ready](upstream/putnam-1962-a5.md) | putnam-v1 benchmark suite | github.com/trishullab/PutnamBench |
 | `putnam-1962-a6` — putnam-v1 benchmark obligation putnam_1962_a6 | proved | 4 | — | putnam-v1 benchmark suite | - **Absence:** imported benchmark statement (absent from the library) |
@@ -4099,6 +4098,7 @@ The unsorry worklist: theorems that are **already proven but not yet in mathlib*
 | `putnam-1965-b3` — putnam-v1 benchmark obligation putnam_1965_b3 | proved | 4 | — | putnam-v1 benchmark suite | - **Absence:** imported benchmark statement (absent from the library) |
 | `putnam-1965-b5` — putnam-v1 benchmark obligation putnam_1965_b5 | proved | 4 | — | putnam-v1 benchmark suite | - **Absence:** imported benchmark statement (absent from the library) |
 | `putnam-1965-b6-s1` — putnam-1965-b6-s1 | proved | 1 | — | — | — |
+| `putnam-1965-b6-s2` — putnam-1965-b6-s2 | proved | 1 | — | — | — |
 | `putnam-1965-b6-s4-s2` — putnam-1965-b6-s4-s2 | proved | 1 | — | — | — |
 | `putnam-1966-a1-s1` — putnam-1966-a1-s1 | proved | 1 | — | — | — |
 | `putnam-1966-a1-s2` — putnam-1966-a1-s2 | proved | 1 | — | — | — |
