@@ -290,6 +290,17 @@
       },
       {
         "contributor": "Qwer2077",
+        "ended": "2026-12-06T22:58:12Z",
+        "goal": "brualdi-ch9-11",
+        "model": "gemini",
+        "outcome": "proved",
+        "passed": true,
+        "run_id": "20261206t225811949604z-36f25375",
+        "solve_s": 22,
+        "verification": "kernel"
+      },
+      {
+        "contributor": "Qwer2077",
         "ended": "2026-12-06T23:03:04Z",
         "goal": "brualdi-ch1-5",
         "model": "gemini",
