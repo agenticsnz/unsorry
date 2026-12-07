@@ -4,34 +4,34 @@
 
 Verified output comes from active `library/index` records plus archived index records only after their active copy has been retired; append-only terminal-run telemetry comes from `proof-runs/`. Rates cover only logged runs and never guess historical failures from Git history. Timing is contributor-reported local proof plus verification time.
 
-**4790 verified proofs · 4481 attributed · 309 historical/unknown · 522 logged terminal runs.**
+**4793 verified proofs · 4484 attributed · 309 historical/unknown · 525 logged terminal runs.**
 
 ## Efficiency Baseline
 
 | Metric | Value |
 |--------|------:|
-| Successful terminal runs | 149 |
+| Successful terminal runs | 152 |
 | Failed terminal runs | 373 |
 | Decomposed after failure | 35 |
 | Failed without decomposition | 338 |
-| Run success rate | 28.5% |
-| Provider attempts | 733 |
+| Run success rate | 28.9% |
+| Provider attempts | 736 |
 | Failed attempts | 584 |
-| Attempt yield | 20.3% |
-| Recorded run time | 128h 0m |
-| Median / p90 run time | 6m 42s / 32m 5s |
-| Verified successes per recorded hour | 1.16 |
-| Proofs with run telemetry | 149 (3.1%) |
+| Attempt yield | 20.6% |
+| Recorded run time | 128h 1m |
+| Median / p90 run time | 6m 40s / 32m 5s |
+| Verified successes per recorded hour | 1.19 |
+| Proofs with run telemetry | 152 (3.2%) |
 
 ## Work Queue
 
-**5026 goals · 4747 archived · 13 blocked · 2 flagged · 107 open · 148 proved · 9 translated.**
+**5026 goals · 4747 archived · 13 blocked · 2 flagged · 104 open · 151 proved · 9 translated.**
 
 ## Efficiency by Difficulty
 
 | Difficulty | Runs | Successes | Run success | Failed attempts | Median time |
 |-----------:|-----:|----------:|------------:|----------------:|------------:|
-| 1 | 208 | 49 | 23.6% | 266 | 8m 13s |
+| 1 | 211 | 52 | 24.6% | 266 | 8m 3s |
 | 2 | 109 | 1 | 0.9% | 125 | 6m 54s |
 | 3 | 67 | 3 | 4.5% | 73 | 9m 24s |
 | 4 | 136 | 96 | 70.6% | 118 | 1m 51s |
@@ -66,16 +66,16 @@ Rank uses Score (difficulty points + dispatch credit). Explicit `solver≜...` p
 | 6 | [@adam91holt](https://github.com/adam91holt) | 19 | 19 | 0 | 56 | 0.0% | 46 | 0.0 | 5075 |
 | 7 | [@xiejiamincyq](https://github.com/xiejiamincyq) | 22 | 22 | 0 | 40 | 100.0% | 22 | 0.0 | 2750 |
 | 8 | [@binto](https://github.com/binto) | 9 | 0 | 9 | 0 | — | 19 | 0.0 | 2125 |
-| 9 | [@Qwer2077](https://github.com/Qwer2077) | 7 | 7 | 0 | 51 | 100.0% | 7 | 0.0 | 875 |
+| 9 | [@Qwer2077](https://github.com/Qwer2077) | 10 | 10 | 0 | 54 | 100.0% | 10 | 0.0 | 1250 |
 | 10 | [@inov8ru](https://github.com/inov8ru) | 6 | 6 | 0 | 20 | 100.0% | 6 | 0.0 | 750 |
 | 11 | [@Rauxon](https://github.com/Rauxon) | 2 | 2 | 0 | 16 | 12.5% | 2 | 0.0 | 250 |
 | 12 | [@yarcles](https://github.com/yarcles) | 1 | 1 | 0 | 0 | — | 1 | 0.0 | 125 |
 
 ## Attribution Notes
 
-**4481 explicit solver credits · 308 inferred git credits · 1 uncredited proof records.**
+**4484 explicit solver credits · 308 inferred git credits · 1 uncredited proof records.**
 
-Git add-author attribution covers 4750 of 4790 proof index files. It is used only where explicit `solver≜` provenance is missing.
+Git add-author attribution covers 4750 of 4793 proof index files. It is used only where explicit `solver≜` provenance is missing.
 
 ## Providers and Models
 
@@ -88,8 +88,8 @@ Git add-author attribution covers 4750 of 4790 proof index files. It is used onl
 | `claude / opus` | 63 | 61 | 21.3% | 124 | 6 | 14m 12s | 0.43 |
 | `codex / unknown` | 60 | 113 | 37.2% | 134 | 4 | 4m 52s | 3.34 |
 | `openai / leanstral-2603` | 21 | 201 | 0.0% | 205 | 1 | 6m 30s | 0.00 |
+| `gemini / unknown` | 9 | 56 | 100.0% | 14 | 2 | 22s | 72.89 |
 | `gemini / gemini-3.1-pro-preview` | 7 | 2 | 0.0% | 6 | 1 | 10m 59s | 0.00 |
-| `gemini / unknown` | 6 | 53 | 100.0% | 14 | 2 | 22s | 70.64 |
 | `claude / fable` | 5 | 15 | 86.7% | 7 | 2 | 3m 28s | 6.81 |
 | `hermes / glm-5.3-flash` | 4 | 6 | 100.0% | 17 | 1 | 25m 0s | 2.14 |
 | `manual / gpt-5.5` | 4 | 0 | — | 0 | 1 | — | — |
@@ -109,7 +109,10 @@ Git add-author attribution covers 4750 of 4790 proof index files. It is used onl
 
 | Ended (UTC) | Goal | Solver | Provider / model | Outcome | Attempts | Failed attempts | Time |
 |-------------|------|--------|------------------|---------|---------:|----------------:|-----:|
+| `2026-12-07T03:07:33Z` | `putnam-1965-b6-s4-s1` | [@Qwer2077](https://github.com/Qwer2077) | `gemini / unknown` | `proved` | 1 | 0 | 22s |
+| `2026-12-06T23:54:11Z` | `putnam-1967-a5-s4` | [@Qwer2077](https://github.com/Qwer2077) | `gemini / unknown` | `proved` | 1 | 0 | 21s |
 | `2026-12-06T23:51:52Z` | `putnam-1962-a1-s2-s2` | [@Qwer2077](https://github.com/Qwer2077) | `gemini / unknown` | `proved` | 1 | 0 | 21s |
+| `2026-12-06T23:49:28Z` | `putnam-1962-a1-s2-s3` | [@Qwer2077](https://github.com/Qwer2077) | `gemini / unknown` | `proved` | 1 | 0 | 22s |
 | `2026-12-06T23:46:39Z` | `putnam-1962-a1-s3` | [@Qwer2077](https://github.com/Qwer2077) | `gemini / unknown` | `proved` | 1 | 0 | 21s |
 | `2026-12-06T23:44:19Z` | `putnam-1965-b6-s2` | [@Qwer2077](https://github.com/Qwer2077) | `gemini / unknown` | `proved` | 1 | 0 | 22s |
 | `2026-12-06T23:41:32Z` | `putnam-1965-b6-s1` | [@Qwer2077](https://github.com/Qwer2077) | `gemini / unknown` | `proved` | 1 | 0 | 21s |
@@ -126,9 +129,6 @@ Git add-author attribution covers 4750 of 4790 proof index files. It is used onl
 | `2026-12-06T12:36:31Z` | `algebra-3rootspoly-amdtamctambeqnasqmbpctapcbtdpasqmbpctapcbta` | [@Qwer2077](https://github.com/Qwer2077) | `gemini / unknown` | `proved` | 1 | 0 | 22s |
 | `2026-12-06T12:34:50Z` | `algebra-2rootsintpoly-am10tap11eqasqpam110` | [@Qwer2077](https://github.com/Qwer2077) | `gemini / unknown` | `proved` | 1 | 0 | 21s |
 | `2026-12-06T12:33:09Z` | `algebra-manipexpr-apbeq2cceqiacpbceqm2` | [@Qwer2077](https://github.com/Qwer2077) | `gemini / unknown` | `proved` | 1 | 0 | 21s |
-| `2026-12-06T12:30:48Z` | `algebra-2varlineareq-xpeeq7-2xpeeq3-eeq11-xeqn4` | [@Qwer2077](https://github.com/Qwer2077) | `gemini / unknown` | `proved` | 1 | 0 | 21s |
-| `2026-12-06T12:29:06Z` | `algebra-binomnegdiscrineq-10alt28asqp1` | [@Qwer2077](https://github.com/Qwer2077) | `gemini / unknown` | `proved` | 1 | 0 | 22s |
-| `2026-12-06T12:27:42Z` | `algebra-sqineq-2unitcircatblt1` | [@Qwer2077](https://github.com/Qwer2077) | `gemini / unknown` | `proved` | 1 | 0 | 21s |
 
 ## Interpretation
 
