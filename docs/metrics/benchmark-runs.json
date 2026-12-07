@@ -202,12 +202,34 @@
       },
       {
         "contributor": "Qwer2077",
+        "ended": "2026-12-06T12:04:05Z",
+        "goal": "brualdi-ch6-11",
+        "model": "gemini",
+        "outcome": "proved",
+        "passed": true,
+        "run_id": "20261206t120404922009z-5de101a5",
+        "solve_s": 22,
+        "verification": "kernel"
+      },
+      {
+        "contributor": "Qwer2077",
         "ended": "2026-12-06T12:06:02Z",
         "goal": "brualdi-ch8-9",
         "model": "gemini",
         "outcome": "proved",
         "passed": true,
         "run_id": "20261206t120602292006z-ad753b30",
+        "solve_s": 21,
+        "verification": "kernel"
+      },
+      {
+        "contributor": "Qwer2077",
+        "ended": "2026-12-06T12:08:00Z",
+        "goal": "brualdi-ch10-60",
+        "model": "gemini",
+        "outcome": "proved",
+        "passed": true,
+        "run_id": "20261206t120800038342z-9067a19b",
         "solve_s": 21,
         "verification": "kernel"
       },
@@ -224,6 +246,17 @@
       },
       {
         "contributor": "Qwer2077",
+        "ended": "2026-12-06T12:14:59Z",
+        "goal": "brualdi-ch14-33",
+        "model": "gemini",
+        "outcome": "proved",
+        "passed": true,
+        "run_id": "20261206t121458621573z-1bf2637c",
+        "solve_s": 22,
+        "verification": "kernel"
+      },
+      {
+        "contributor": "Qwer2077",
         "ended": "2026-12-06T12:49:11Z",
         "goal": "hackmath-1",
         "model": "gemini",
@@ -231,6 +264,39 @@
         "passed": true,
         "run_id": "20261206t124910886399z-ed92cf5e",
         "solve_s": 22,
+        "verification": "kernel"
+      },
+      {
+        "contributor": "Qwer2077",
+        "ended": "2026-12-06T12:51:07Z",
+        "goal": "hackmath-2",
+        "model": "gemini",
+        "outcome": "proved",
+        "passed": true,
+        "run_id": "20261206t125107576055z-efcb1277",
+        "solve_s": 22,
+        "verification": "kernel"
+      },
+      {
+        "contributor": "Qwer2077",
+        "ended": "2026-12-06T12:53:07Z",
+        "goal": "hackmath-10",
+        "model": "gemini",
+        "outcome": "proved",
+        "passed": true,
+        "run_id": "20261206t125307286368z-9fcdf678",
+        "solve_s": 21,
+        "verification": "kernel"
+      },
+      {
+        "contributor": "Qwer2077",
+        "ended": "2026-12-06T23:03:04Z",
+        "goal": "brualdi-ch1-5",
+        "model": "gemini",
+        "outcome": "proved",
+        "passed": true,
+        "run_id": "20261206t230304249584z-72cfb972",
+        "solve_s": 21,
         "verification": "kernel"
       }
     ],
@@ -750,6 +816,17 @@
         "passed": true,
         "run_id": "20261206t122905760173z-1a8af243",
         "solve_s": 22,
+        "verification": "kernel"
+      },
+      {
+        "contributor": "Qwer2077",
+        "ended": "2026-12-06T12:30:48Z",
+        "goal": "algebra-2varlineareq-xpeeq7-2xpeeq3-eeq11-xeqn4",
+        "model": "gemini",
+        "outcome": "proved",
+        "passed": true,
+        "run_id": "20261206t123047946897z-551d52c4",
+        "solve_s": 21,
         "verification": "kernel"
       },
       {

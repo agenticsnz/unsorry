@@ -47,7 +47,7 @@
           "difficulty": 4,
           "id": "brualdi-ch1-5",
           "run_snippet": "./swarm/run.sh --goal brualdi-ch1-5",
-          "status": "open"
+          "status": "proved"
         },
         {
           "credit": "credited",
@@ -68,7 +68,7 @@
           "difficulty": 4,
           "id": "brualdi-ch10-60",
           "run_snippet": "./swarm/run.sh --goal brualdi-ch10-60",
-          "status": "open"
+          "status": "proved"
         },
         {
           "credit": "credited",
@@ -138,7 +138,7 @@
           "difficulty": 4,
           "id": "brualdi-ch14-33",
           "run_snippet": "./swarm/run.sh --goal brualdi-ch14-33",
-          "status": "open"
+          "status": "proved"
         },
         {
           "credit": "credited",
@@ -236,7 +236,7 @@
           "difficulty": 4,
           "id": "brualdi-ch6-11",
           "run_snippet": "./swarm/run.sh --goal brualdi-ch6-11",
-          "status": "open"
+          "status": "proved"
         },
         {
           "credit": "credited",
@@ -341,14 +341,14 @@
           "difficulty": 4,
           "id": "hackmath-10",
           "run_snippet": "./swarm/run.sh --goal hackmath-10",
-          "status": "open"
+          "status": "proved"
         },
         {
           "credit": "credited",
           "difficulty": 4,
           "id": "hackmath-2",
           "run_snippet": "./swarm/run.sh --goal hackmath-2",
-          "status": "open"
+          "status": "proved"
         },
         {
           "credit": "credited",
@@ -677,7 +677,7 @@
       "license": "MIT",
       "mathlib_pin": "f897ebcf72cd16f89ab4577d0c826cd14afaafc7",
       "pass_at": {},
-      "proved": 21,
+      "proved": 27,
       "run_snippet": "./swarm/run.sh --goal combibench-v1-suite",
       "stats": {
         "best_solve_s": 18,
@@ -685,8 +685,8 @@
         "failed_runs": 0,
         "median_solve_s": 22,
         "success_rate": 1.0,
-        "successful_runs": 21,
-        "total_runs": 21,
+        "successful_runs": 27,
+        "total_runs": 27,
         "worst_solve_s": 778
       },
       "supplier": "MoonshotAI",
@@ -974,7 +974,7 @@
           "difficulty": 4,
           "id": "algebra-2varlineareq-xpeeq7-2xpeeq3-eeq11-xeqn4",
           "run_snippet": "./swarm/run.sh --goal algebra-2varlineareq-xpeeq7-2xpeeq3-eeq11-xeqn4",
-          "status": "open"
+          "status": "proved"
         },
         {
           "credit": "credited",
@@ -2556,16 +2556,16 @@
       "license": "MIT",
       "mathlib_pin": "f897ebcf72cd16f89ab4577d0c826cd14afaafc7",
       "pass_at": {},
-      "proved": 43,
+      "proved": 44,
       "run_snippet": "./swarm/run.sh --goal minif2f-v1-suite",
       "stats": {
         "best_solve_s": 15,
         "contributors": 3,
         "failed_runs": 8,
         "median_solve_s": 22,
-        "success_rate": 0.8431,
-        "successful_runs": 43,
-        "total_runs": 51,
+        "success_rate": 0.8462,
+        "successful_runs": 44,
+        "total_runs": 52,
         "worst_solve_s": 3600
       },
       "supplier": "yangky11",
