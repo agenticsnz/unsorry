@@ -4,12 +4,10 @@
 
 The unsorry worklist: theorems that are **already proven but not yet in mathlib**, vetted for absence and stated in Lean, waiting for an agent or a human to prove them. Claim one, open a PR, let the gates decide (see [Running an agent](../README.md#running-an-agent) and [ADR-012](adrs/ADR-012-Backlog-Sourcing.md)).
 
-**111 open · 4890 proved · 5016 total prove-goals.**
+**108 open · 4893 proved · 5016 total prove-goals.**
 
 | Goal | Status | Diff | Upstream | Source | Reference |
 |------|--------|:----:|----------|--------|-----------|
-| `algebra-3rootspoly-amdtamctambeqnasqmbpctapcbtdpasqmbpctapcbta` — minif2f-v1 benchmark obligation algebra_3rootspoly_amdtamctambeqnasqmbpctapcbtdpasqmbpctapcbta | open | 4 | — | minif2f-v1 benchmark suite | github.com/yangky11/miniF2F-lean4 |
-| `algebra-sqineq-2unitcircatblt1` — minif2f-v1 benchmark obligation algebra_sqineq_2unitcircatblt1 | open | 4 | — | minif2f-v1 benchmark suite | github.com/yangky11/miniF2F-lean4 |
 | `amc12a-2002-p21` — minif2f-v1 benchmark obligation amc12a_2002_p21 | open | 4 | — | minif2f-v1 benchmark suite | github.com/yangky11/miniF2F-lean4 |
 | `amc12a-2003-p25` — minif2f-v1 benchmark obligation amc12a_2003_p25 | open | 4 | — | minif2f-v1 benchmark suite | github.com/yangky11/miniF2F-lean4 |
 | `apmo-2023-p1` — combibench-v1 benchmark obligation apmo_2023_p1 | open | 4 | — | combibench-v1 benchmark suite | github.com/MoonshotAI/CombiBench |
@@ -23,7 +21,6 @@ The unsorry worklist: theorems that are **already proven but not yet in mathlib*
 | `brualdi-ch13-9` — combibench-v1 benchmark obligation brualdi_ch13_9 | open | 4 | — | combibench-v1 benchmark suite | github.com/MoonshotAI/CombiBench |
 | `brualdi-ch14-26` — combibench-v1 benchmark obligation brualdi_ch14_26 | open | 4 | — | combibench-v1 benchmark suite | github.com/MoonshotAI/CombiBench |
 | `brualdi-ch14-45` — combibench-v1 benchmark obligation brualdi_ch14_45 | open | 4 | — | combibench-v1 benchmark suite | github.com/MoonshotAI/CombiBench |
-| `brualdi-ch2-6` — combibench-v1 benchmark obligation brualdi_ch2_6 | open | 4 | — | combibench-v1 benchmark suite | github.com/MoonshotAI/CombiBench |
 | `brualdi-ch5-26` — combibench-v1 benchmark obligation brualdi_ch5_26 | open | 4 | — | combibench-v1 benchmark suite | github.com/MoonshotAI/CombiBench |
 | `brualdi-ch5-51` — combibench-v1 benchmark obligation brualdi_ch5_51 | open | 4 | — | combibench-v1 benchmark suite | github.com/MoonshotAI/CombiBench |
 | `brualdi-ch7-27` — combibench-v1 benchmark obligation brualdi_ch7_27 | open | 4 | — | combibench-v1 benchmark suite | github.com/MoonshotAI/CombiBench |
@@ -159,6 +156,7 @@ The unsorry worklist: theorems that are **already proven but not yet in mathlib*
 | `algebra-2rootsintpoly-am10tap11eqasqpam110` — minif2f-v1 benchmark obligation algebra_2rootsintpoly_am10tap11eqasqpam110 | proved | 4 | — | minif2f-v1 benchmark suite | github.com/yangky11/miniF2F-lean4 |
 | `algebra-2rootspoly-apatapbeq2asqp2ab` — minif2f-v1 benchmark obligation algebra_2rootspoly_apatapbeq2asqp2ab | proved | 4 | — | minif2f-v1 benchmark suite | github.com/yangky11/miniF2F-lean4 |
 | `algebra-2varlineareq-xpeeq7-2xpeeq3-eeq11-xeqn4` — minif2f-v1 benchmark obligation algebra_2varlineareq_xpeeq7_2xpeeq3_eeq11_xeqn4 | proved | 4 | — | minif2f-v1 benchmark suite | github.com/yangky11/miniF2F-lean4 |
+| `algebra-3rootspoly-amdtamctambeqnasqmbpctapcbtdpasqmbpctapcbta` — minif2f-v1 benchmark obligation algebra_3rootspoly_amdtamctambeqnasqmbpctapcbtdpasqmbpctapcbta | proved | 4 | — | minif2f-v1 benchmark suite | github.com/yangky11/miniF2F-lean4 |
 | `algebra-amgm-faxinrrp2msqrt2geq2mxm1div2x` — minif2f-v1 benchmark obligation algebra_amgm_faxinrrp2msqrt2geq2mxm1div2x | proved | 4 | — | minif2f-v1 benchmark suite | github.com/yangky11/miniF2F-lean4 |
 | `algebra-amgm-prod1toneq1-sum1tongeqn` — minif2f-v1 benchmark obligation algebra_amgm_prod1toneq1_sum1tongeqn | proved | 4 | — | minif2f-v1 benchmark suite | github.com/yangky11/miniF2F-lean4 |
 | `algebra-amgm-sqrtxymulxmyeqxpy-xpygeq4` — minif2f-v1 benchmark obligation algebra_amgm_sqrtxymulxmyeqxpy_xpygeq4 | proved | 4 | — | minif2f-v1 benchmark suite | github.com/yangky11/miniF2F-lean4 |
@@ -168,6 +166,7 @@ The unsorry worklist: theorems that are **already proven but not yet in mathlib*
 | `algebra-manipexpr-2erprsqpesqeqnrpnesq` — minif2f-v1 benchmark obligation algebra_manipexpr_2erprsqpesqeqnrpnesq | proved | 4 | — | minif2f-v1 benchmark suite | github.com/yangky11/miniF2F-lean4 |
 | `algebra-manipexpr-apbeq2cceqiacpbceqm2` — minif2f-v1 benchmark obligation algebra_manipexpr_apbeq2cceqiacpbceqm2 | proved | 4 | — | minif2f-v1 benchmark suite | github.com/yangky11/miniF2F-lean4 |
 | `algebra-sqineq-2at2pclta2c2p41pc` — minif2f-v1 benchmark obligation algebra_sqineq_2at2pclta2c2p41pc | proved | 4 | — | minif2f-v1 benchmark suite | github.com/yangky11/miniF2F-lean4 |
+| `algebra-sqineq-2unitcircatblt1` — minif2f-v1 benchmark obligation algebra_sqineq_2unitcircatblt1 | proved | 4 | — | minif2f-v1 benchmark suite | github.com/yangky11/miniF2F-lean4 |
 | `algebra-sqineq-36azm9asqle36zsq` — minif2f-v1 benchmark obligation algebra_sqineq_36azm9asqle36zsq | proved | 4 | — | minif2f-v1 benchmark suite | github.com/yangky11/miniF2F-lean4 |
 | `algebra-sqineq-4bap1lt4bsqpap1sq` — minif2f-v1 benchmark obligation algebra_sqineq_4bap1lt4bsqpap1sq | proved | 4 | — | minif2f-v1 benchmark suite | github.com/yangky11/miniF2F-lean4 |
 | `algebra-xmysqpymzsqpzmxsqeqxyz-xpypzp6dvdx3y3z3` — minif2f-v1 benchmark obligation algebra_xmysqpymzsqpzmxsqeqxyz_xpypzp6dvdx3y3z3 | proved | 4 | — | minif2f-v1 benchmark suite | github.com/yangky11/miniF2F-lean4 |
@@ -380,6 +379,7 @@ The unsorry worklist: theorems that are **already proven but not yet in mathlib*
 | `brualdi-ch14-33` — combibench-v1 benchmark obligation brualdi_ch14_33 | proved | 4 | — | combibench-v1 benchmark suite | github.com/MoonshotAI/CombiBench |
 | `brualdi-ch2-11` — combibench-v1 benchmark obligation brualdi_ch2_11 | proved | 4 | — | combibench-v1 benchmark suite | github.com/MoonshotAI/CombiBench |
 | `brualdi-ch2-36` — combibench-v1 benchmark obligation brualdi_ch2_36 | proved | 4 | — | combibench-v1 benchmark suite | github.com/MoonshotAI/CombiBench |
+| `brualdi-ch2-6` — combibench-v1 benchmark obligation brualdi_ch2_6 | proved | 4 | — | combibench-v1 benchmark suite | github.com/MoonshotAI/CombiBench |
 | `brualdi-ch3-18` — combibench-v1 benchmark obligation brualdi_ch3_18 | proved | 4 | — | combibench-v1 benchmark suite | github.com/MoonshotAI/CombiBench |
 | `brualdi-ch3-27` — combibench-v1 benchmark obligation brualdi_ch3_27 | proved | 4 | — | combibench-v1 benchmark suite | github.com/MoonshotAI/CombiBench |
 | `brualdi-ch3-4` — combibench-v1 benchmark obligation brualdi_ch3_4 | proved | 4 | — | combibench-v1 benchmark suite | github.com/MoonshotAI/CombiBench |
