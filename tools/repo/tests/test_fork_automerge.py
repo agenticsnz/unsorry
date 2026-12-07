@@ -1,8 +1,8 @@
 """Tests for the fork auto-merge enabler selector (ADR-068 / SPEC-068-A §6)."""
 from __future__ import annotations
 
-import io
 import json
+import subprocess
 
 from tools.repo import fork_automerge as fa
 
@@ -131,28 +131,201 @@ def test_select_orders_and_limits():
     assert fa.select(prs, limit=0) == []
 
 
-def test_cli_reads_stdin(monkeypatch):
-    prs = [_pr(number=7), _pr(number=8, title="chore: x")]
-    monkeypatch.setattr("sys.stdin", io.StringIO(json.dumps(prs)))
-    out = io.StringIO()
-    monkeypatch.setattr("sys.stdout", out)
-    assert fa.main(["select"]) == 0
-    assert out.getvalue().split() == ["7"]
-
-
-def test_cli_bad_json_is_empty(monkeypatch):
-    monkeypatch.setattr("sys.stdin", io.StringIO("not json"))
-    out = io.StringIO()
-    monkeypatch.setattr("sys.stdout", out)
-    assert fa.main(["select"]) == 0
-    assert out.getvalue().strip() == ""
-
-
-def test_cli_usage_without_subcommand():
-    assert fa.main([]) == 2
-
-
 def test_path_traversal_excluded_even_under_allow_prefix():
     # A `..` segment must never let a diff escape the proof paths via a prefix.
     for bad in ("library/../swarm/agent.sh", "goals/../.github/workflows/gate-a.yml"):
         assert not fa.is_admissible(_pr(files=[{"path": bad}])), bad
+
+
+def test_draft_excluded():
+    # `gh pr merge` rejects a draft, and a draft must not use up a --limit slot.
+    assert not fa.is_admissible(dict(_pr(), isDraft=True))
+
+
+def test_renamed_file_excluded():
+    # gh reports only a rename's destination, so a trust-bearing file moved into
+    # a proof path would otherwise look like a plain proof.
+    files = [{"path": "backlog/g.md", "changeType": "RENAMED"}]
+    assert not fa.is_admissible(_pr(files=files))
+
+
+# --- ADR-120: merge green PRs one at a time, arm the rest ---------------------
+
+SHA_HEAD = "c" * 40
+
+
+def _check(name, conclusion="SUCCESS", status="COMPLETED"):
+    return {"name": name, "status": status, "conclusion": conclusion}
+
+
+GREEN = (_check("gate-a"), _check("gate-b"))
+
+
+def _view(number=1, checks=GREEN, **over):
+    """A PR as `gh pr view` returns it, immediately before the enabler acts."""
+    pr = _pr(number=number)
+    pr.update(state="OPEN", isDraft=False, mergeable="MERGEABLE",
+              headRefOid=SHA_HEAD, changedFiles=len(pr["files"]),
+              statusCheckRollup=list(checks))
+    pr.update(over)
+    return pr
+
+
+def test_gates_green():
+    assert fa.gates_green(_view())
+    # An advisory check does not matter (agent-lint is not required).
+    assert fa.gates_green(_view(checks=GREEN + (_check("agent-lint", "FAILURE"),)))
+
+
+def test_gates_not_green_fails_closed():
+    for checks in (
+        (),
+        (_check("gate-a"),),                                    # gate-b absent
+        (_check("gate-a", "FAILURE"), _check("gate-b")),
+        (_check("gate-a", "SKIPPED"), _check("gate-b")),
+        (_check("gate-a", "", "IN_PROGRESS"), _check("gate-b")),
+        GREEN + (_check("gate-a", "FAILURE"),),                 # any bad run
+    ):
+        assert not fa.gates_green(_view(checks=checks)), checks
+
+
+def test_plan_merges_green_and_arms_pending():
+    assert fa.plan_action(_view()) == "merge"
+    pending = (_check("gate-a", "", "QUEUED"), _check("gate-b"))
+    assert fa.plan_action(_view(checks=pending)) == "arm"
+
+
+def test_plan_leaves_unactionable_prs_alone():
+    for over in (
+        {"state": "MERGED"},
+        {"mergeable": "CONFLICTING"},
+        {"headRefOid": ""},
+        {"isDraft": True},
+        {"autoMergeRequest": {"enabledAt": "x"}},
+        {"title": "chore: x"},
+        {"changedFiles": 101},   # gh truncated the file list: unseen diff
+        {"changedFiles": None},
+    ):
+        assert fa.plan_action(_view(**over)) is None, over
+
+
+class FakeGh:
+    """Test double for the `gh` CLI: records calls, replays queued results."""
+
+    def __init__(self, views=(), merge_errors=None, listed=None, list_error=None):
+        self.views = {v["number"]: v for v in views}
+        self.listed = listed if listed is not None else list(self.views.values())
+        self.merge_errors = {k: list(v) for k, v in (merge_errors or {}).items()}
+        self.list_error = list_error
+        self.merges = []
+
+    def __call__(self, args):
+        def done(code=0, out="", err=""):
+            return subprocess.CompletedProcess(args, code, out, err)
+
+        if args[:2] == ["pr", "list"]:
+            if self.list_error:
+                return done(1, err=self.list_error)
+            return done(out=json.dumps(self.listed))
+        number = int(args[2])
+        if args[:2] == ["pr", "view"]:
+            return done(out=json.dumps(self.views[number]))
+        self.merges.append(args)
+        errors = self.merge_errors.get(number)
+        if errors:
+            return done(1, err=errors.pop(0))
+        return done()
+
+
+MOVED = "GraphQL: Base branch was modified. Review and try the merge again."
+
+
+def _run(gh, limit=20, apply=True):
+    slept = []
+    rc = fa.run_enabler("o/r", limit=limit, apply=apply, run=gh, sleep=slept.append)
+    return rc, slept
+
+
+def test_green_pr_is_merged_pinned_to_the_checked_head():
+    gh = FakeGh([_view(number=5)])
+    assert _run(gh)[0] == 0
+    assert gh.merges == [["pr", "merge", "5", "--repo", "o/r", "--squash",
+                          "--match-head-commit", SHA_HEAD]]
+
+
+def test_pending_pr_is_armed():
+    gh = FakeGh([_view(number=5, checks=())])
+    assert _run(gh)[0] == 0
+    assert gh.merges == [["pr", "merge", "5", "--repo", "o/r", "--squash",
+                          "--match-head-commit", SHA_HEAD, "--auto"]]
+
+
+def test_never_uses_admin_bypass():
+    gh = FakeGh([_view(number=5), _view(number=6, checks=())])
+    _run(gh)
+    assert gh.merges and not any("--admin" in call for call in gh.merges)
+
+
+def test_base_moved_is_retried():
+    gh = FakeGh([_view(number=5)], merge_errors={5: [MOVED, MOVED]})
+    rc, slept = _run(gh)
+    assert rc == 0
+    assert len(gh.merges) == 3
+    assert slept == [fa.RETRY_DELAY_S, fa.RETRY_DELAY_S]
+
+
+def test_base_moved_retry_is_bounded(capsys):
+    gh = FakeGh([_view(number=5)], merge_errors={5: [MOVED] * 50})
+    assert _run(gh)[0] == 0
+    assert len(gh.merges) == fa.MERGE_ATTEMPTS
+    assert "::warning::could not merge #5" in capsys.readouterr().out
+
+
+def test_other_failure_is_not_retried_and_the_batch_continues():
+    gh = FakeGh([_view(number=5), _view(number=6)],
+                merge_errors={5: ["Head branch was modified"]})
+    rc, slept = _run(gh)
+    assert rc == 0 and slept == []
+    assert [call[2] for call in gh.merges] == ["5", "6"]
+
+
+def test_head_changed_since_listing_is_rechecked():
+    # The list said "admissible"; the fresh view shows a new, untrusted diff.
+    moved = _view(number=5, files=[{"path": "swarm/agent.sh"}])
+    gh = FakeGh([moved], listed=[_pr(number=5)])
+    assert _run(gh)[0] == 0
+    assert gh.merges == []
+
+
+def test_limit_counts_actions_not_skips():
+    views = [_view(number=1, mergeable="CONFLICTING"), _view(number=2), _view(number=3)]
+    gh = FakeGh(views)
+    _run(gh, limit=1)
+    assert [call[2] for call in gh.merges] == ["2"]
+
+
+def test_dry_run_merges_nothing(capsys):
+    gh = FakeGh([_view(number=5)])
+    assert _run(gh, apply=False)[0] == 0
+    assert gh.merges == []
+    assert "would merge #5" in capsys.readouterr().out
+
+
+def test_list_failure_fails_the_run():
+    gh = FakeGh(list_error="HTTP 502")
+    assert _run(gh)[0] == 1
+    assert gh.merges == []
+
+
+def test_cli_defaults_to_dry_run(monkeypatch):
+    seen = {}
+
+    def fake(repo, limit, apply):
+        seen.update(repo=repo, limit=limit, apply=apply)
+        return 0
+
+    monkeypatch.setattr(fa, "run_enabler", fake)
+    assert fa.main(["--repo", "o/r"]) == 0
+    assert seen == {"repo": "o/r", "limit": 20, "apply": False}
+    assert fa.main(["--repo", "o/r", "--apply", "--limit", "3"]) == 0
+    assert seen == {"repo": "o/r", "limit": 3, "apply": True}
