@@ -4,28 +4,28 @@
 
 Verified output comes from active `library/index` records plus archived index records only after their active copy has been retired; append-only terminal-run telemetry comes from `proof-runs/`. Rates cover only logged runs and never guess historical failures from Git history. Timing is contributor-reported local proof plus verification time.
 
-**4794 verified proofs · 4485 attributed · 309 historical/unknown · 549 logged terminal runs.**
+**4794 verified proofs · 4485 attributed · 309 historical/unknown · 557 logged terminal runs.**
 
 ## Efficiency Baseline
 
 | Metric | Value |
 |--------|------:|
-| Successful terminal runs | 176 |
+| Successful terminal runs | 184 |
 | Failed terminal runs | 373 |
 | Decomposed after failure | 35 |
 | Failed without decomposition | 338 |
-| Run success rate | 32.1% |
-| Provider attempts | 760 |
+| Run success rate | 33.0% |
+| Provider attempts | 768 |
 | Failed attempts | 584 |
-| Attempt yield | 23.2% |
-| Recorded run time | 128h 10m |
-| Median / p90 run time | 6m 11s / 32m 4s |
-| Verified successes per recorded hour | 1.37 |
-| Proofs with run telemetry | 176 (3.7%) |
+| Attempt yield | 24.0% |
+| Recorded run time | 128h 13m |
+| Median / p90 run time | 6m 4s / 32m 4s |
+| Verified successes per recorded hour | 1.44 |
+| Proofs with run telemetry | 184 (3.8%) |
 
 ## Work Queue
 
-**5026 goals · 4747 archived · 13 blocked · 2 flagged · 80 open · 175 proved · 9 translated.**
+**5026 goals · 4747 archived · 13 blocked · 2 flagged · 72 open · 183 proved · 9 translated.**
 
 ## Efficiency by Difficulty
 
@@ -34,7 +34,7 @@ Verified output comes from active `library/index` records plus archived index re
 | 1 | 212 | 53 | 25.0% | 266 | 8m 0s |
 | 2 | 109 | 1 | 0.9% | 125 | 6m 54s |
 | 3 | 67 | 3 | 4.5% | 73 | 9m 24s |
-| 4 | 159 | 119 | 74.8% | 118 | 57s |
+| 4 | 167 | 127 | 76.0% | 118 | 38s |
 | 5 | 2 | 0 | 0.0% | 2 | 31m 25s |
 
 ## Unresolved Effort
@@ -66,7 +66,7 @@ Rank uses Score (difficulty points + dispatch credit). Explicit `solver≜...` p
 | 6 | [@adam91holt](https://github.com/adam91holt) | 19 | 19 | 0 | 56 | 0.0% | 46 | 0.0 | 5075 |
 | 7 | [@xiejiamincyq](https://github.com/xiejiamincyq) | 22 | 22 | 0 | 40 | 100.0% | 22 | 0.0 | 2750 |
 | 8 | [@binto](https://github.com/binto) | 9 | 0 | 9 | 0 | — | 19 | 0.0 | 2125 |
-| 9 | [@Qwer2077](https://github.com/Qwer2077) | 11 | 11 | 0 | 78 | 100.0% | 11 | 0.0 | 1375 |
+| 9 | [@Qwer2077](https://github.com/Qwer2077) | 11 | 11 | 0 | 86 | 100.0% | 11 | 0.0 | 1375 |
 | 10 | [@inov8ru](https://github.com/inov8ru) | 6 | 6 | 0 | 20 | 100.0% | 6 | 0.0 | 750 |
 | 11 | [@Rauxon](https://github.com/Rauxon) | 2 | 2 | 0 | 16 | 12.5% | 2 | 0.0 | 250 |
 | 12 | [@yarcles](https://github.com/yarcles) | 1 | 1 | 0 | 0 | — | 1 | 0.0 | 125 |
@@ -88,7 +88,7 @@ Git add-author attribution covers 4750 of 4794 proof index files. It is used onl
 | `claude / opus` | 63 | 61 | 21.3% | 124 | 6 | 14m 12s | 0.43 |
 | `codex / unknown` | 60 | 113 | 37.2% | 134 | 4 | 4m 52s | 3.34 |
 | `openai / leanstral-2603` | 21 | 201 | 0.0% | 205 | 1 | 6m 30s | 0.00 |
-| `gemini / unknown` | 10 | 80 | 100.0% | 14 | 2 | 22s | 87.81 |
+| `gemini / unknown` | 10 | 88 | 100.0% | 14 | 2 | 22s | 91.72 |
 | `gemini / gemini-3.1-pro-preview` | 7 | 2 | 0.0% | 6 | 1 | 10m 59s | 0.00 |
 | `claude / fable` | 5 | 15 | 86.7% | 7 | 2 | 3m 28s | 6.81 |
 | `hermes / glm-5.3-flash` | 4 | 6 | 100.0% | 17 | 1 | 25m 0s | 2.14 |
@@ -109,26 +109,26 @@ Git add-author attribution covers 4750 of 4794 proof index files. It is used onl
 
 | Ended (UTC) | Goal | Solver | Provider / model | Outcome | Attempts | Failed attempts | Time |
 |-------------|------|--------|------------------|---------|---------:|----------------:|-----:|
+| `2026-12-07T17:35:50Z` | `putnam-1966-a4` | [@Qwer2077](https://github.com/Qwer2077) | `gemini / unknown` | `proved` | 1 | 0 | 21s |
+| `2026-12-07T17:33:41Z` | `putnam-1967-b4` | [@Qwer2077](https://github.com/Qwer2077) | `gemini / unknown` | `proved` | 1 | 0 | 21s |
 | `2026-12-07T17:30:45Z` | `putnam-1964-b3` | [@Qwer2077](https://github.com/Qwer2077) | `gemini / unknown` | `proved` | 1 | 0 | 21s |
 | `2026-12-07T17:28:35Z` | `putnam-1963-b2` | [@Qwer2077](https://github.com/Qwer2077) | `gemini / unknown` | `proved` | 1 | 0 | 22s |
+| `2026-12-07T17:22:22Z` | `putnam-1970-a3` | [@Qwer2077](https://github.com/Qwer2077) | `gemini / unknown` | `proved` | 1 | 0 | 22s |
 | `2026-12-07T17:19:00Z` | `putnam-1962-a4` | [@Qwer2077](https://github.com/Qwer2077) | `gemini / unknown` | `proved` | 1 | 0 | 22s |
+| `2026-12-07T17:16:38Z` | `putnam-1964-a5` | [@Qwer2077](https://github.com/Qwer2077) | `gemini / unknown` | `proved` | 1 | 0 | 22s |
 | `2026-12-07T17:13:52Z` | `putnam-1966-b3` | [@Qwer2077](https://github.com/Qwer2077) | `gemini / unknown` | `proved` | 1 | 0 | 21s |
+| `2026-12-07T17:11:36Z` | `putnam-1963-b5` | [@Qwer2077](https://github.com/Qwer2077) | `gemini / unknown` | `proved` | 1 | 0 | 22s |
 | `2026-12-07T17:09:17Z` | `putnam-1963-a4` | [@Qwer2077](https://github.com/Qwer2077) | `gemini / unknown` | `proved` | 1 | 0 | 21s |
 | `2026-12-07T17:06:32Z` | `putnam-1963-a2` | [@Qwer2077](https://github.com/Qwer2077) | `gemini / unknown` | `proved` | 1 | 0 | 22s |
+| `2026-12-07T17:04:20Z` | `putnam-1968-b5` | [@Qwer2077](https://github.com/Qwer2077) | `gemini / unknown` | `proved` | 1 | 0 | 22s |
 | `2026-12-07T17:02:03Z` | `putnam-1968-a5` | [@Qwer2077](https://github.com/Qwer2077) | `gemini / unknown` | `proved` | 1 | 0 | 21s |
+| `2026-12-07T16:59:11Z` | `putnam-1967-a3` | [@Qwer2077](https://github.com/Qwer2077) | `gemini / unknown` | `proved` | 1 | 0 | 23s |
 | `2026-12-07T16:56:54Z` | `putnam-1967-b5` | [@Qwer2077](https://github.com/Qwer2077) | `gemini / unknown` | `proved` | 1 | 0 | 21s |
 | `2026-12-07T16:54:33Z` | `putnam-1968-a4` | [@Qwer2077](https://github.com/Qwer2077) | `gemini / unknown` | `proved` | 1 | 0 | 22s |
 | `2026-12-07T16:51:55Z` | `putnam-1966-b6` | [@Qwer2077](https://github.com/Qwer2077) | `gemini / unknown` | `proved` | 1 | 0 | 21s |
+| `2026-12-07T16:49:46Z` | `putnam-1969-a6` | [@Qwer2077](https://github.com/Qwer2077) | `gemini / unknown` | `proved` | 1 | 0 | 21s |
 | `2026-12-07T16:47:34Z` | `putnam-1965-a2` | [@Qwer2077](https://github.com/Qwer2077) | `gemini / unknown` | `proved` | 1 | 0 | 22s |
 | `2026-12-07T03:55:42Z` | `putnam-1969-a2` | [@Qwer2077](https://github.com/Qwer2077) | `gemini / unknown` | `proved` | 1 | 0 | 22s |
-| `2026-12-07T03:53:51Z` | `putnam-1969-b3` | [@Qwer2077](https://github.com/Qwer2077) | `gemini / unknown` | `proved` | 1 | 0 | 22s |
-| `2026-12-07T03:52:06Z` | `putnam-1968-a3` | [@Qwer2077](https://github.com/Qwer2077) | `gemini / unknown` | `proved` | 1 | 0 | 22s |
-| `2026-12-07T03:49:23Z` | `putnam-1965-a3` | [@Qwer2077](https://github.com/Qwer2077) | `gemini / unknown` | `proved` | 1 | 0 | 21s |
-| `2026-12-07T03:47:35Z` | `putnam-1969-b5` | [@Qwer2077](https://github.com/Qwer2077) | `gemini / unknown` | `proved` | 1 | 0 | 22s |
-| `2026-12-07T03:45:35Z` | `putnam-1964-b1` | [@Qwer2077](https://github.com/Qwer2077) | `gemini / unknown` | `proved` | 1 | 0 | 21s |
-| `2026-12-07T03:42:49Z` | `putnam-1966-b2` | [@Qwer2077](https://github.com/Qwer2077) | `gemini / unknown` | `proved` | 1 | 0 | 21s |
-| `2026-12-07T03:40:32Z` | `putnam-1970-a2` | [@Qwer2077](https://github.com/Qwer2077) | `gemini / unknown` | `proved` | 1 | 0 | 22s |
-| `2026-12-07T03:38:37Z` | `putnam-1964-a2` | [@Qwer2077](https://github.com/Qwer2077) | `gemini / unknown` | `proved` | 1 | 0 | 21s |
 
 ## Interpretation
 
