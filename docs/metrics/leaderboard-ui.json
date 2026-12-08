@@ -222,7 +222,7 @@
       "verified_proofs": 19
     },
     {
-      "attempt_yield": 0.8515,
+      "attempt_yield": 0.8529,
       "avatar_url": "https://github.com/Qwer2077.png?size=96",
       "badges": {
         "difficulty": 11,
@@ -246,10 +246,10 @@
       "profile_url": "https://github.com/Qwer2077",
       "rank": 8,
       "run_success_rate": 1.0,
-      "runs": 86,
+      "runs": 87,
       "score": 1375,
       "solver": "Qwer2077",
-      "successes": 86,
+      "successes": 87,
       "verified_proofs": 11
     },
     {
@@ -377,7 +377,7 @@
       "verified_proofs": 1
     }
   ],
-  "generated_at": "2026-12-08T07:24:19Z",
+  "generated_at": "2026-12-08T19:40:11Z",
   "generated_from": "docs/metrics/community-stats.json",
   "historical_contributors": [
     {
@@ -557,7 +557,7 @@
     {
       "provider_model": "gemini / unknown",
       "run_success_rate": 1.0,
-      "runs": 88,
+      "runs": 89,
       "verified_proofs": 10
     },
     {
@@ -663,8 +663,8 @@
     "historical_contributors": 10,
     "historical_unknown_proofs": 309,
     "inferred_git_proofs": 308,
-    "proof_run_coverage": 0.0384,
-    "terminal_runs": 557,
+    "proof_run_coverage": 0.0386,
+    "terminal_runs": 558,
     "uncredited_proofs": 1,
     "verified_proofs": 4794
   },
@@ -2270,6 +2270,11 @@
         "cumulative_proofs": 4925,
         "proofs": 8,
         "t": "2026-12-08T07:00:00Z"
+      },
+      {
+        "cumulative_proofs": 4926,
+        "proofs": 1,
+        "t": "2026-12-08T19:00:00Z"
       }
     ],
     "solve": [
@@ -2404,8 +2409,8 @@
         "t": "2026-12-06"
       },
       {
-        "cumulative_proofs": 4930,
-        "proofs": 33,
+        "cumulative_proofs": 4931,
+        "proofs": 34,
         "t": "2026-12-07"
       }
     ]

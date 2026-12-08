@@ -1592,6 +1592,17 @@
       },
       {
         "contributor": "Qwer2077",
+        "ended": "2026-12-07T17:26:21Z",
+        "goal": "putnam-1964-b5",
+        "model": "gemini",
+        "outcome": "proved",
+        "passed": true,
+        "run_id": "20261207t172620431130z-ebec3f33",
+        "solve_s": 21,
+        "verification": "kernel"
+      },
+      {
+        "contributor": "Qwer2077",
         "ended": "2026-12-07T17:28:35Z",
         "goal": "putnam-1963-b2",
         "model": "gemini",

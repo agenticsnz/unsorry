@@ -4,28 +4,28 @@
 
 Verified output comes from active `library/index` records plus archived index records only after their active copy has been retired; append-only terminal-run telemetry comes from `proof-runs/`. Rates cover only logged runs and never guess historical failures from Git history. Timing is contributor-reported local proof plus verification time.
 
-**4794 verified proofs · 4485 attributed · 309 historical/unknown · 557 logged terminal runs.**
+**4794 verified proofs · 4485 attributed · 309 historical/unknown · 558 logged terminal runs.**
 
 ## Efficiency Baseline
 
 | Metric | Value |
 |--------|------:|
-| Successful terminal runs | 184 |
+| Successful terminal runs | 185 |
 | Failed terminal runs | 373 |
 | Decomposed after failure | 35 |
 | Failed without decomposition | 338 |
-| Run success rate | 33.0% |
-| Provider attempts | 768 |
+| Run success rate | 33.1% |
+| Provider attempts | 769 |
 | Failed attempts | 584 |
-| Attempt yield | 24.0% |
+| Attempt yield | 24.1% |
 | Recorded run time | 128h 13m |
-| Median / p90 run time | 6m 4s / 32m 4s |
+| Median / p90 run time | 5m 57s / 32m 4s |
 | Verified successes per recorded hour | 1.44 |
-| Proofs with run telemetry | 184 (3.8%) |
+| Proofs with run telemetry | 185 (3.9%) |
 
 ## Work Queue
 
-**5026 goals · 4747 archived · 13 blocked · 2 flagged · 72 open · 183 proved · 9 translated.**
+**5026 goals · 4747 archived · 13 blocked · 2 flagged · 71 open · 184 proved · 9 translated.**
 
 ## Efficiency by Difficulty
 
@@ -34,7 +34,7 @@ Verified output comes from active `library/index` records plus archived index re
 | 1 | 212 | 53 | 25.0% | 266 | 8m 0s |
 | 2 | 109 | 1 | 0.9% | 125 | 6m 54s |
 | 3 | 67 | 3 | 4.5% | 73 | 9m 24s |
-| 4 | 167 | 127 | 76.0% | 118 | 38s |
+| 4 | 168 | 128 | 76.2% | 118 | 36s |
 | 5 | 2 | 0 | 0.0% | 2 | 31m 25s |
 
 ## Unresolved Effort
@@ -66,7 +66,7 @@ Rank uses Score (difficulty points + dispatch credit). Explicit `solver≜...` p
 | 6 | [@adam91holt](https://github.com/adam91holt) | 19 | 19 | 0 | 56 | 0.0% | 46 | 0.0 | 5075 |
 | 7 | [@xiejiamincyq](https://github.com/xiejiamincyq) | 22 | 22 | 0 | 40 | 100.0% | 22 | 0.0 | 2750 |
 | 8 | [@binto](https://github.com/binto) | 9 | 0 | 9 | 0 | — | 19 | 0.0 | 2125 |
-| 9 | [@Qwer2077](https://github.com/Qwer2077) | 11 | 11 | 0 | 86 | 100.0% | 11 | 0.0 | 1375 |
+| 9 | [@Qwer2077](https://github.com/Qwer2077) | 11 | 11 | 0 | 87 | 100.0% | 11 | 0.0 | 1375 |
 | 10 | [@inov8ru](https://github.com/inov8ru) | 6 | 6 | 0 | 20 | 100.0% | 6 | 0.0 | 750 |
 | 11 | [@Rauxon](https://github.com/Rauxon) | 2 | 2 | 0 | 16 | 12.5% | 2 | 0.0 | 250 |
 | 12 | [@yarcles](https://github.com/yarcles) | 1 | 1 | 0 | 0 | — | 1 | 0.0 | 125 |
@@ -88,7 +88,7 @@ Git add-author attribution covers 4750 of 4794 proof index files. It is used onl
 | `claude / opus` | 63 | 61 | 21.3% | 124 | 6 | 14m 12s | 0.43 |
 | `codex / unknown` | 60 | 113 | 37.2% | 134 | 4 | 4m 52s | 3.34 |
 | `openai / leanstral-2603` | 21 | 201 | 0.0% | 205 | 1 | 6m 30s | 0.00 |
-| `gemini / unknown` | 10 | 88 | 100.0% | 14 | 2 | 22s | 91.72 |
+| `gemini / unknown` | 10 | 89 | 100.0% | 14 | 2 | 22s | 92.20 |
 | `gemini / gemini-3.1-pro-preview` | 7 | 2 | 0.0% | 6 | 1 | 10m 59s | 0.00 |
 | `claude / fable` | 5 | 15 | 86.7% | 7 | 2 | 3m 28s | 6.81 |
 | `hermes / glm-5.3-flash` | 4 | 6 | 100.0% | 17 | 1 | 25m 0s | 2.14 |
@@ -113,6 +113,7 @@ Git add-author attribution covers 4750 of 4794 proof index files. It is used onl
 | `2026-12-07T17:33:41Z` | `putnam-1967-b4` | [@Qwer2077](https://github.com/Qwer2077) | `gemini / unknown` | `proved` | 1 | 0 | 21s |
 | `2026-12-07T17:30:45Z` | `putnam-1964-b3` | [@Qwer2077](https://github.com/Qwer2077) | `gemini / unknown` | `proved` | 1 | 0 | 21s |
 | `2026-12-07T17:28:35Z` | `putnam-1963-b2` | [@Qwer2077](https://github.com/Qwer2077) | `gemini / unknown` | `proved` | 1 | 0 | 22s |
+| `2026-12-07T17:26:21Z` | `putnam-1964-b5` | [@Qwer2077](https://github.com/Qwer2077) | `gemini / unknown` | `proved` | 1 | 0 | 21s |
 | `2026-12-07T17:22:22Z` | `putnam-1970-a3` | [@Qwer2077](https://github.com/Qwer2077) | `gemini / unknown` | `proved` | 1 | 0 | 22s |
 | `2026-12-07T17:19:00Z` | `putnam-1962-a4` | [@Qwer2077](https://github.com/Qwer2077) | `gemini / unknown` | `proved` | 1 | 0 | 22s |
 | `2026-12-07T17:16:38Z` | `putnam-1964-a5` | [@Qwer2077](https://github.com/Qwer2077) | `gemini / unknown` | `proved` | 1 | 0 | 22s |
@@ -128,7 +129,6 @@ Git add-author attribution covers 4750 of 4794 proof index files. It is used onl
 | `2026-12-07T16:51:55Z` | `putnam-1966-b6` | [@Qwer2077](https://github.com/Qwer2077) | `gemini / unknown` | `proved` | 1 | 0 | 21s |
 | `2026-12-07T16:49:46Z` | `putnam-1969-a6` | [@Qwer2077](https://github.com/Qwer2077) | `gemini / unknown` | `proved` | 1 | 0 | 21s |
 | `2026-12-07T16:47:34Z` | `putnam-1965-a2` | [@Qwer2077](https://github.com/Qwer2077) | `gemini / unknown` | `proved` | 1 | 0 | 22s |
-| `2026-12-07T03:55:42Z` | `putnam-1969-a2` | [@Qwer2077](https://github.com/Qwer2077) | `gemini / unknown` | `proved` | 1 | 0 | 22s |
 
 ## Interpretation
 
