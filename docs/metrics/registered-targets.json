@@ -1149,7 +1149,7 @@
           "difficulty": 4,
           "id": "amc12a-2003-p25",
           "run_snippet": "./swarm/run.sh --goal amc12a-2003-p25",
-          "status": "open"
+          "status": "proved"
         },
         {
           "credit": "credited",
@@ -2556,16 +2556,16 @@
       "license": "MIT",
       "mathlib_pin": "f897ebcf72cd16f89ab4577d0c826cd14afaafc7",
       "pass_at": {},
-      "proved": 46,
+      "proved": 47,
       "run_snippet": "./swarm/run.sh --goal minif2f-v1-suite",
       "stats": {
         "best_solve_s": 15,
         "contributors": 3,
         "failed_runs": 8,
         "median_solve_s": 22,
-        "success_rate": 0.8519,
-        "successful_runs": 46,
-        "total_runs": 54,
+        "success_rate": 0.8545,
+        "successful_runs": 47,
+        "total_runs": 55,
         "worst_solve_s": 3600
       },
       "supplier": "yangky11",

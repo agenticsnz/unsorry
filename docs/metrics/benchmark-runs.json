@@ -916,6 +916,17 @@
         "run_id": "20261206t124036706257z-0148b66b",
         "solve_s": 22,
         "verification": "kernel"
+      },
+      {
+        "contributor": "inov8ru",
+        "ended": "2026-12-09T11:41:23Z",
+        "goal": "amc12a-2003-p25",
+        "model": "hermes/glm-5.3-flash",
+        "outcome": "proved",
+        "passed": true,
+        "run_id": "20261209t114123181648z-cafe1234",
+        "solve_s": 1200,
+        "verification": "kernel"
       }
     ],
     "putnam-v1": [
