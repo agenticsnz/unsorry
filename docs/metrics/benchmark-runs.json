@@ -1655,6 +1655,39 @@
         "run_id": "20261207t173549998552z-3c892f20",
         "solve_s": 21,
         "verification": "kernel"
+      },
+      {
+        "contributor": "xiejiamincyq",
+        "ended": "2026-12-10T05:25:33Z",
+        "goal": "putnam-1968-b6",
+        "model": "codex",
+        "outcome": "proved",
+        "passed": true,
+        "run_id": "20261210t052533152336z-1540e3a2",
+        "solve_s": 264,
+        "verification": "kernel"
+      },
+      {
+        "contributor": "xiejiamincyq",
+        "ended": "2026-12-10T05:26:19Z",
+        "goal": "putnam-1967-b6",
+        "model": "codex",
+        "outcome": "proved",
+        "passed": true,
+        "run_id": "20261210t052619537977z-6d130684",
+        "solve_s": 338,
+        "verification": "kernel"
+      },
+      {
+        "contributor": "xiejiamincyq",
+        "ended": "2026-12-10T05:26:47Z",
+        "goal": "putnam-1965-b1",
+        "model": "codex",
+        "outcome": "proved",
+        "passed": true,
+        "run_id": "20261210t052647719145z-f4e9ddf5",
+        "solve_s": 369,
+        "verification": "kernel"
       }
     ]
   }

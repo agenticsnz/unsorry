@@ -160,7 +160,7 @@
       "verified_proofs": 41
     },
     {
-      "attempt_yield": 0.625,
+      "attempt_yield": 0.6056,
       "avatar_url": "https://github.com/xiejiamincyq.png?size=96",
       "badges": {
         "difficulty": 22,
@@ -177,17 +177,17 @@
       "dispatch_proofs": 0,
       "display_name": "@xiejiamincyq",
       "explicit_solver_proofs": 22,
-      "failed_attempts": 24,
+      "failed_attempts": 28,
       "github": "xiejiamincyq",
       "inferred_git_proofs": 0,
-      "median_solve_s": 111,
+      "median_solve_s": 112,
       "profile_url": "https://github.com/xiejiamincyq",
       "rank": 6,
       "run_success_rate": 1.0,
-      "runs": 40,
+      "runs": 43,
       "score": 2750,
       "solver": "xiejiamincyq",
-      "successes": 40,
+      "successes": 43,
       "verified_proofs": 22
     },
     {
@@ -377,7 +377,7 @@
       "verified_proofs": 1
     }
   ],
-  "generated_at": "2026-12-09T18:12:29Z",
+  "generated_at": "2026-12-10T07:38:16Z",
   "generated_from": "docs/metrics/community-stats.json",
   "historical_contributors": [
     {
@@ -544,8 +544,8 @@
     },
     {
       "provider_model": "codex / unknown",
-      "run_success_rate": 0.3717,
-      "runs": 113,
+      "run_success_rate": 0.3879,
+      "runs": 116,
       "verified_proofs": 60
     },
     {
@@ -663,8 +663,8 @@
     "historical_contributors": 10,
     "historical_unknown_proofs": 309,
     "inferred_git_proofs": 308,
-    "proof_run_coverage": 0.0388,
-    "terminal_runs": 559,
+    "proof_run_coverage": 0.0394,
+    "terminal_runs": 562,
     "uncredited_proofs": 1,
     "verified_proofs": 4794
   },
@@ -2280,6 +2280,11 @@
         "cumulative_proofs": 4927,
         "proofs": 1,
         "t": "2026-12-09T18:00:00Z"
+      },
+      {
+        "cumulative_proofs": 4930,
+        "proofs": 3,
+        "t": "2026-12-10T07:00:00Z"
       }
     ],
     "solve": [
@@ -2422,6 +2427,11 @@
         "cumulative_proofs": 4932,
         "proofs": 1,
         "t": "2026-12-09"
+      },
+      {
+        "cumulative_proofs": 4935,
+        "proofs": 3,
+        "t": "2026-12-10"
       }
     ]
   }
