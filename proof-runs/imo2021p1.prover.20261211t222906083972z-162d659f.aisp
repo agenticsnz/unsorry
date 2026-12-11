@@ -1,0 +1,8 @@
+𝔸5.1.run.imo2021p1.prover.20261211t222906083972z-162d659f@2026-12-11
+γ≜unsorry.proof.run
+⟦Ω:Run⟧{id≜20261211t222906083972z-162d659f; goal≜imo2021p1; agent≜prover; outcome≜proved}
+⟦Π:Provenance⟧{solver≜inov8ru; provider≜hermes; model≜glm-5.3-flash}
+⟦Γ:Goal⟧{goal≜imo2021p1}
+⟦Λ:Metrics⟧{attempts≜8; solve_s≜2400; ended≜2026-12-11T22:29:06Z}
+⟦Σ:Artifact⟧{sha≜09201d10829a043558e469c8f6099b54947fc04d9f11ee616027164e421cb680}
+⟦Ε⟨δ≜0.60;τ≜◊⁺⟩
