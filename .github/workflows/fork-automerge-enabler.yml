@@ -1,33 +1,40 @@
-# Arm auto-merge on admissible fork prove PRs (ADR-068 / SPEC-068-A §6).
+# Land admissible fork prove PRs (ADR-068 / SPEC-068-A §6, ADR-120).
 #
 # A fork contributor running the swarm (ADR-068 fork-native mode) opens a
-# cross-repo `prove(<goal>):` PR but CANNOT arm auto-merge on it — they have no
-# write access to this repo. This scheduled job does it for them: it selects the
-# open cross-repo prove PRs whose diff touches only the proof allow-paths
-# (library/, goals/, proof-runs/ — never the gates, harness, or workflows) and
-# that are not already armed, then runs `gh pr merge --auto --squash`. GitHub
-# still blocks the merge until Gate A (soundness) + Gate B (hygiene) are green
-# (ADR-005), and Gate A re-verifies every fork PR on the kernel, so nothing is
-# trusted from the fork — this only arms the merge that the gates then gate.
+# cross-repo `prove(<goal>):` PR but CANNOT merge it or arm auto-merge — they have
+# no write access to this repo. This job does it for them: it selects the open
+# cross-repo prove PRs whose diff touches only the proof allow-paths (never the
+# gates, harness, or workflows) and takes them one at a time. A PR whose Gate A
+# (soundness) and Gate B (hygiene) are already green is squash-merged; any other
+# is armed with auto-merge so GitHub merges it once they pass (ADR-005). Gate A
+# re-verifies every fork PR on the kernel, so nothing is trusted from the fork.
+# See tools/repo/fork_automerge.py.
 #
-# Token: a fork PR is opened by the fork user and so already triggers the required
-# workflows; this job needs only `pull-requests: write` to arm auto-merge. It uses
-# the admin `REFRESH_TOKEN` (the same secret the queue-dispatcher / refreshers
-# use) because the default GITHUB_TOKEN cannot enable auto-merge across the repo.
-# When the secret is unset the job degrades to a report-only notice.
+# Triggers: workflow_run on gate-a (primary) + schedule (backstop; GitHub runs it
+# hours apart under load) + manual. workflow_run carries secrets, so this job
+# checks out `main` only and never runs PR-head code.
+#
+# Token: uses the admin `REFRESH_TOKEN` (the same secret the queue-dispatcher /
+# refreshers use) because the default GITHUB_TOKEN cannot enable auto-merge, and
+# its merges would not fire the post-merge workflows. When the secret is unset the
+# job degrades to a report-only dry-run.
 name: fork-automerge-enabler
 
 on:
+  workflow_run:
+    workflows: ["gate-a"]
+    types: [completed]
   schedule:
     - cron: "*/15 * * * *"
   workflow_dispatch:
     inputs:
       limit:
-        description: "Max fork PRs to arm this run"
+        description: "Max fork PRs to merge or arm this run"
         required: false
         default: "20"
 
-# Never overlap runs — two passes would race to arm the same PRs.
+# Never overlap runs — two passes would race each other on `main`. Pending runs
+# coalesce, so frequent gate-a completions cost one queued run at most.
 concurrency:
   group: fork-automerge-enabler
   cancel-in-progress: false
@@ -39,38 +46,23 @@ permissions:
 jobs:
   enable:
     runs-on: ubuntu-latest
+    timeout-minutes: 30
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
+      - uses: actions/checkout@df4cb1c069e1874edd31b4311f1884172cec0e10 # v6.0.3
+        with:
+          ref: main # trusted code only
+      - uses: actions/setup-python@a309ff8b426b58ec0e2a45f0f869d46889d02405 # v6.2.0
         with:
           python-version: "3.12"
-      - name: Arm auto-merge on admissible fork prove PRs
+      - name: Merge or arm admissible fork prove PRs
         env:
-          GH_TOKEN: ${{ secrets.REFRESH_TOKEN }}
+          GH_TOKEN: ${{ secrets.REFRESH_TOKEN || github.token }}
+          APPLY: ${{ secrets.REFRESH_TOKEN != '' && '--apply' || '' }}
           LIMIT: ${{ github.event.inputs.limit || '20' }}
+          REPO: ${{ github.repository }}
         run: |
           set -euo pipefail
-          if [ -z "${GH_TOKEN:-}" ]; then
-            echo "::notice::REFRESH_TOKEN unset — report-only; not arming any PRs."
+          if [ -z "${APPLY}" ]; then
+            echo "::notice::REFRESH_TOKEN unset — report-only; not merging or arming any PRs."
           fi
-          prs="$(gh pr list --state open --limit 200 \
-            --json number,title,isCrossRepository,files,autoMergeRequest 2>/dev/null || echo '[]')"
-          nums="$(printf '%s' "$prs" \
-            | python3 -m tools.repo.fork_automerge select --limit "${LIMIT}")"
-          if [ -z "${nums}" ]; then
-            echo "No admissible fork prove PRs to arm."
-            exit 0
-          fi
-          armed=0
-          for n in ${nums}; do
-            echo "admissible fork prove PR #${n}"
-            if [ -n "${GH_TOKEN:-}" ]; then
-              if gh pr merge --auto --squash "${n}"; then
-                echo "armed auto-merge on #${n}"
-                armed=$((armed + 1))
-              else
-                echo "::warning::could not arm auto-merge on #${n}"
-              fi
-            fi
-          done
-          echo "armed ${armed} fork prove PR(s)."
+          python3 -m tools.repo.fork_automerge --repo "$REPO" --limit "$LIMIT" ${APPLY}
