@@ -1,0 +1,8 @@
+𝔸5.1.run.balticway-2015-p7.codex-light-suzuki.20261212t120241615261z-35164b66@2026-12-12
+γ≔unsorry.proof.run
+⟦Ω:Run⟧{id≜20261212t120241615261z-35164b66; goal≜balticway-2015-p7; agent≜codex-light-suzuki; outcome≜proved}
+⟦Π:Provenance⟧{solver≜light-suzuki; provider≜codex}
+⟦Γ:Goal⟧{goal≜balticway-2015-p7}
+⟦Λ:Metrics⟧{attempts≜2; solve_s≜123; ended≜2026-12-12T12:02:41Z}
+⟦Σ:Artifact⟧{sha≜3060e514cacf6929ef53e357e0411d1d05cf3f8259f7dcd5062b492b9ada60f1}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩

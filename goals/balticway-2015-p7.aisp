@@ -3,7 +3,7 @@
 ⟦Ω:Goal⟧{
   id≜balticway-2015-p7
   phase≜prove
-  status≜open
+  status≜proved
   difficulty≜4
 }
 ⟦Σ:Source⟧{
@@ -14,7 +14,7 @@
 }
 ⟦Λ:Artifact⟧{
   lean≜goals/balticway-2015-p7.lean
-  sha≜∅
-  aff≜-20
+  sha≜3060e514cacf6929ef53e357e0411d1d05cf3f8259f7dcd5062b492b9ada60f1
+  aff≜-19
 }
 ⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩
