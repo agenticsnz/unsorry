@@ -724,7 +724,7 @@
           "difficulty": 4,
           "id": "imo2021p1",
           "run_snippet": "./swarm/run.sh --goal imo2021p1",
-          "status": "open"
+          "status": "proved"
         },
         {
           "credit": "credited",
@@ -822,17 +822,17 @@
       "license": "Apache-2.0",
       "mathlib_pin": "c5ea00351c28e24afc9f0f84379aa41082b1188f",
       "pass_at": {},
-      "proved": 0,
+      "proved": 1,
       "run_snippet": "./swarm/run.sh --goal imo-v1-suite",
       "stats": {
-        "best_solve_s": null,
-        "contributors": 0,
+        "best_solve_s": 2400,
+        "contributors": 1,
         "failed_runs": 0,
-        "median_solve_s": null,
-        "success_rate": 0.0,
-        "successful_runs": 0,
-        "total_runs": 0,
-        "worst_solve_s": null
+        "median_solve_s": 2400,
+        "success_rate": 1.0,
+        "successful_runs": 1,
+        "total_runs": 1,
+        "worst_solve_s": 2400
       },
       "supplier": "jsm28",
       "top": "imo-v1-suite"

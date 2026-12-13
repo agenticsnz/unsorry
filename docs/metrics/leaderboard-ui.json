@@ -284,7 +284,7 @@
       "verified_proofs": 9
     },
     {
-      "attempt_yield": 0.3387,
+      "attempt_yield": 0.3143,
       "avatar_url": "https://github.com/inov8ru.png?size=96",
       "badges": {
         "difficulty": 6,
@@ -301,17 +301,17 @@
       "dispatch_proofs": 0,
       "display_name": "@inov8ru",
       "explicit_solver_proofs": 6,
-      "failed_attempts": 41,
+      "failed_attempts": 48,
       "github": "inov8ru",
       "inferred_git_proofs": 0,
       "median_solve_s": 1200,
       "profile_url": "https://github.com/inov8ru",
       "rank": 10,
       "run_success_rate": 1.0,
-      "runs": 21,
+      "runs": 22,
       "score": 750,
       "solver": "inov8ru",
-      "successes": 21,
+      "successes": 22,
       "verified_proofs": 6
     },
     {
@@ -377,7 +377,7 @@
       "verified_proofs": 1
     }
   ],
-  "generated_at": "2026-12-10T07:38:16Z",
+  "generated_at": "2026-12-13T12:06:16Z",
   "generated_from": "docs/metrics/community-stats.json",
   "historical_contributors": [
     {
@@ -575,7 +575,7 @@
     {
       "provider_model": "hermes / glm-5.3-flash",
       "run_success_rate": 1.0,
-      "runs": 7,
+      "runs": 8,
       "verified_proofs": 4
     },
     {
@@ -663,8 +663,8 @@
     "historical_contributors": 10,
     "historical_unknown_proofs": 309,
     "inferred_git_proofs": 308,
-    "proof_run_coverage": 0.0394,
-    "terminal_runs": 562,
+    "proof_run_coverage": 0.0396,
+    "terminal_runs": 563,
     "uncredited_proofs": 1,
     "verified_proofs": 4794
   },
@@ -2285,6 +2285,11 @@
         "cumulative_proofs": 4930,
         "proofs": 3,
         "t": "2026-12-10T07:00:00Z"
+      },
+      {
+        "cumulative_proofs": 4931,
+        "proofs": 1,
+        "t": "2026-12-13T12:00:00Z"
       }
     ],
     "solve": [
@@ -2432,6 +2437,11 @@
         "cumulative_proofs": 4935,
         "proofs": 3,
         "t": "2026-12-10"
+      },
+      {
+        "cumulative_proofs": 4936,
+        "proofs": 1,
+        "t": "2026-12-11"
       }
     ]
   }

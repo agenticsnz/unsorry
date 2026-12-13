@@ -322,6 +322,19 @@
         "verification": "kernel"
       }
     ],
+    "imo-v1": [
+      {
+        "contributor": "inov8ru",
+        "ended": "2026-12-11T22:29:06Z",
+        "goal": "imo2021p1",
+        "model": "hermes/glm-5.3-flash",
+        "outcome": "proved",
+        "passed": true,
+        "run_id": "20261211t222906083972z-162d659f",
+        "solve_s": 2400,
+        "verification": "kernel"
+      }
+    ],
     "minif2f-v1": [
       {
         "contributor": "cgbarlow",
