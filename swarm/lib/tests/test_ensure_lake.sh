@@ -6,7 +6,7 @@
 # Each case runs in a `( … )` subshell so its HOME/PATH overrides stay local —
 # that isolation is the point, and the install stubs are invoked indirectly by
 # ensure_lake, so the corresponding shellcheck notes are expected, not bugs.
-# shellcheck disable=SC1090,SC2030,SC2031,SC2317,SC2015
+# shellcheck disable=SC1090,SC2030,SC2031,SC2317,SC2329,SC2015
 set -uo pipefail
 
 HERE="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"

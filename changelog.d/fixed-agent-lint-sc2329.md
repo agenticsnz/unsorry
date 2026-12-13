@@ -1,0 +1,1 @@
+The advisory `agent-lint` check is green again. A newer shellcheck reports indirectly called test stubs under a new code (SC2329), which failed the first step on every PR and so skipped the swarm self-tests after it.
