@@ -1,32 +1,57 @@
-"""Arm auto-merge on admissible fork prove PRs (ADR-068 / SPEC-068-A §6).
+"""Land admissible fork prove PRs (ADR-068 / SPEC-068-A §6, ADR-120).
 
-A fork contributor cannot arm auto-merge on their cross-repo PR — they have no
-write access to the upstream. This selector, run by the `fork-automerge-enabler`
-workflow with the admin `REFRESH_TOKEN`, picks the open PRs the upstream may
-safely arm: a **cross-repository** PR whose title is a `prove(<goal>):` title
-(ADR-026), whose diff touches **only** the proof allow-paths (`library/`,
-`goals/`, `proof-runs/`, `backlog/`, and a benchmark suite's
-`targets/<suite>/_verify/library/{Unsorry/<X>.lean,index/<sha>.aisp}` per ADR-119
-— never the gates, harness, workflows, or a suite's pin), and that does
-not already have auto-merge armed. GitHub still blocks the merge until Gate A and
-Gate B are green; this only *arms* it (ADR-005). Soundness is never trusted from
-the fork — Gate A re-verifies every PR on the kernel.
+A fork contributor cannot merge or arm auto-merge on their cross-repo PR — they
+have no write access to the upstream. This tool, run by the
+`fork-automerge-enabler` workflow with the admin `REFRESH_TOKEN`, picks the open
+PRs the upstream may safely land: a **cross-repository**, non-draft PR whose title
+is a `prove(<goal>):` title (ADR-026), whose diff touches **only** the proof
+allow-paths (`library/`, `goals/`, `proof-runs/`, `backlog/`, and a benchmark
+suite's `targets/<suite>/_verify/library/{Unsorry/<X>.lean,index/<sha>.aisp}` per
+ADR-119 — never the gates, harness, workflows, or a suite's pin), and that does
+not already have auto-merge armed.
 
-Selection is pure and stdin-driven (mirrors `tools.repo.pr_protocol`) so it is
-unit-tested without `gh`:
+It then acts on one PR at a time (ADR-120):
 
-  gh pr list --state open --limit 200 \\
-    --json number,title,isCrossRepository,files,autoMergeRequest \\
-    | python3 -m tools.repo.fork_automerge select [--limit N]
+  * required gates already green → squash-merge it now, pinned to the head commit
+    whose checks and diff were just read, retrying while `main` is moving;
+  * otherwise → arm auto-merge, so GitHub merges it once the gates pass (ADR-005).
 
-It prints the PR numbers to arm, one per line. A PR whose `files` are absent or
-empty is treated as NOT admissible (fail-closed: never arm a diff we cannot see).
+Arming a batch of already-green PRs does not work: each merge moves `main`, and
+GitHub disables auto-merge on the rest with "Base branch was modified".
+
+Soundness is never trusted from the fork — Gate A re-verifies every PR on the
+kernel. The merge never uses `--admin`; because branch protection does not bind
+admins, the green-gate check here is fail-closed in its own right.
+
+Usage (dry-run unless `--apply`):
+
+  python3 -m tools.repo.fork_automerge --repo owner/name [--apply] [--limit N]
+
+A PR whose files are absent, empty or only partly listed is NOT admissible
+(fail-closed: never land a diff we cannot see).
 """
 from __future__ import annotations
 
+import argparse
 import json
 import re
+import subprocess
 import sys
+import time
+
+from tools.repo.dropped_gate_prs import (
+    DEFAULT_REQUIRED as REQUIRED_GATES,
+    normalize_run_state,
+)
+
+#: Merge retries while `main` is moving under us (ADR-120).
+BASE_MOVED = "Base branch was modified"
+MERGE_ATTEMPTS = 5
+RETRY_DELAY_S = 10.0
+DEFAULT_LIMIT = 20
+
+_LIST_FIELDS = "number,title,isCrossRepository,isDraft,files,autoMergeRequest"
+_VIEW_FIELDS = _LIST_FIELDS + ",state,mergeable,headRefOid,changedFiles,statusCheckRollup"
 
 #: ADR-026 prove title: the type+scope must be the first token.
 PROVE_TITLE_RE = re.compile(r"^prove\([^)]+\):")
@@ -81,6 +106,11 @@ def is_admissible(pr: dict, allow_prefixes=ALLOW_PREFIXES) -> bool:
     """Whether the upstream may arm auto-merge on this fork PR (SPEC-068-A §6)."""
     if not pr.get("isCrossRepository"):
         return False  # only fork PRs need the upstream to arm them
+    if pr.get("isDraft"):
+        return False  # the author is still working
+    if any(isinstance(f, dict) and f.get("changeType") == "RENAMED"
+           for f in pr.get("files") or []):
+        return False  # gh hides a rename's source path
     if not PROVE_TITLE_RE.match(pr.get("title", "")):
         return False  # only prove PRs (ADR-026); never docs/chore/sourcing
     if pr.get("autoMergeRequest"):
@@ -96,31 +126,104 @@ def select(prs: list[dict], allow_prefixes=ALLOW_PREFIXES, limit: int | None = N
     return nums[:limit] if limit is not None else nums
 
 
-def main(argv: list[str] | None = None) -> int:
-    argv = sys.argv[1:] if argv is None else argv
-    if not argv or argv[0] != "select":
-        print("usage: fork_automerge.py select [--limit N]   # PR JSON array on stdin", file=sys.stderr)
-        return 2
-    limit: int | None = None
-    rest = argv[1:]
-    if "--limit" in rest:
-        i = rest.index("--limit")
-        try:
-            limit = int(rest[i + 1])
-        except (IndexError, ValueError):
-            print("--limit needs an integer", file=sys.stderr)
-            return 2
-        if limit < 0:
-            limit = 0
-    try:
-        prs = json.load(sys.stdin)
-    except json.JSONDecodeError:
-        prs = []
-    if not isinstance(prs, list):
-        prs = []
-    for number in select(prs, limit=limit):
-        print(number)
+def gates_green(pr: dict, required=REQUIRED_GATES) -> bool:
+    """True iff every required gate has run on the head and every run succeeded.
+
+    Stricter than GitHub, which also accepts a skipped required check: anything
+    short of success is left to auto-merge.
+    """
+    checks = pr.get("statusCheckRollup") or []
+    for gate in required:
+        states = [
+            normalize_run_state((c.get("status") or "").lower(),
+                                (c.get("conclusion") or "").lower())
+            for c in checks if c.get("name") == gate
+        ]
+        if not states or any(state != "success" for state in states):
+            return False
+    return True
+
+
+def plan_action(pr: dict) -> str | None:
+    """What to do with a freshly viewed PR: "merge", "arm", or None (leave it).
+
+    Admissibility is re-checked here because the view carries the head commit the
+    action is pinned to; the diff may have changed since the PR was listed.
+    """
+    if pr.get("state") != "OPEN" or pr.get("mergeable") == "CONFLICTING":
+        return None
+    if not pr.get("headRefOid") or not is_admissible(pr):
+        return None
+    if len(_paths(pr)) != pr.get("changedFiles"):
+        return None  # gh lists at most 100 files: part of the diff is unseen
+    return "merge" if gates_green(pr) else "arm"
+
+
+def _gh(args: list[str]) -> subprocess.CompletedProcess:
+    return subprocess.run(["gh", *args], capture_output=True, text=True, check=False)
+
+
+def land(repo: str, number: int, sha: str, action: str,
+         run=_gh, sleep=time.sleep) -> bool:
+    """Squash-merge (or arm) one PR at exactly `sha`. Never bypasses protection."""
+    command = ["pr", "merge", str(number), "--repo", repo, "--squash",
+               "--match-head-commit", sha]
+    if action == "arm":
+        command.append("--auto")
+    for attempt in range(1, MERGE_ATTEMPTS + 1):
+        proc = run(command)
+        if proc.returncode == 0:
+            return True
+        if BASE_MOVED not in proc.stderr or attempt == MERGE_ATTEMPTS:
+            break
+        sleep(RETRY_DELAY_S)
+    print(f"::warning::could not {action} #{number}: {proc.stderr.strip()}")
+    return False
+
+
+def run_enabler(repo: str, limit: int, apply: bool,
+                run=_gh, sleep=time.sleep) -> int:
+    """Act on up to `limit` admissible fork PRs, one at a time, oldest first."""
+    listed = run(["pr", "list", "--repo", repo, "--state", "open",
+                  "--limit", "200", "--json", _LIST_FIELDS])
+    if listed.returncode != 0:
+        print(f"::error::could not list pull requests: {listed.stderr.strip()}")
+        return 1
+
+    acted = landed = 0
+    for number in select(json.loads(listed.stdout)):
+        if acted >= limit:
+            break
+        viewed = run(["pr", "view", str(number), "--repo", repo,
+                      "--json", _VIEW_FIELDS])
+        if viewed.returncode != 0:
+            print(f"::warning::could not view #{number}: {viewed.stderr.strip()}")
+            continue
+        pr = json.loads(viewed.stdout)
+        action = plan_action(pr)
+        if action is None:
+            continue
+        acted += 1
+        if not apply:
+            print(f"would {action} #{number}")
+        elif land(repo, number, pr["headRefOid"], action, run=run, sleep=sleep):
+            landed += 1
+            print(f"{'merged' if action == 'merge' else 'armed'} #{number}")
+    print(f"fork enabler: {acted} actionable, {landed} merged or armed"
+          f"{'' if apply else ' (dry-run)'}")
     return 0
+
+
+def main(argv: list[str] | None = None) -> int:
+    parser = argparse.ArgumentParser(
+        prog="python3 -m tools.repo.fork_automerge",
+        description="Merge or arm admissible fork prove PRs, one at a time.")
+    parser.add_argument("--repo", required=True, help="owner/name")
+    parser.add_argument("--apply", action="store_true", help="act (default: dry-run)")
+    parser.add_argument("--limit", type=int, default=DEFAULT_LIMIT,
+                        help="max PRs to act on per run")
+    args = parser.parse_args(argv)
+    return run_enabler(args.repo, limit=max(0, args.limit), apply=args.apply)
 
 
 if __name__ == "__main__":

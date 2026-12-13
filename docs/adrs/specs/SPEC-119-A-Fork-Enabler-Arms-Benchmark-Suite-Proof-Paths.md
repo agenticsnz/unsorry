@@ -17,8 +17,10 @@ Implements: [ADR-119](../ADR-119-Fork-Enabler-Arms-Benchmark-Suite-Proof-Paths.m
    where `<suite>` is `[A-Za-z0-9][A-Za-z0-9._-]*` and `<Name>` is `[A-Za-z0-9_]+`.
 
 A fork PR is admissible exactly as before (cross-repo, `prove(<goal>):` title, not already
-armed, ≥1 changed path), with every path a proof path under the rule above. The workflow is
-unchanged: it still only *arms* auto-merge, and GitHub still waits for Gate A and Gate B.
+armed, ≥1 changed path), with every path a proof path under the rule above. What the enabler
+does with an admissible PR is set by
+[SPEC-120-A](SPEC-120-A-Fork-Enabler-Merges-Green-PRs-One-At-A-Time.md); either way nothing
+merges before Gate A and Gate B are green.
 
 ## Components
 
