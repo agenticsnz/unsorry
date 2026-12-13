@@ -4,7 +4,7 @@
 
 The unsorry worklist: theorems that are **already proven but not yet in mathlib**, vetted for absence and stated in Lean, waiting for an agent or a human to prove them. Claim one, open a PR, let the gates decide (see [Running an agent](../README.md#running-an-agent) and [ADR-012](adrs/ADR-012-Backlog-Sourcing.md)).
 
-**67 open · 4934 proved · 5016 total prove-goals.**
+**66 open · 4935 proved · 5016 total prove-goals.**
 
 | Goal | Status | Diff | Upstream | Source | Reference |
 |------|--------|:----:|----------|--------|-----------|
@@ -30,7 +30,6 @@ The unsorry worklist: theorems that are **already proven but not yet in mathlib*
 | `imo2020p2` — imo-v1 benchmark obligation IMO2020P2 | open | 4 | — | imo-v1 benchmark suite | github.com/jsm28/IMOLean |
 | `imo2020p3` — imo-v1 benchmark obligation IMO2020P3 | open | 4 | — | imo-v1 benchmark suite | github.com/jsm28/IMOLean |
 | `imo2020p5` — imo-v1 benchmark obligation IMO2020P5 | open | 4 | — | imo-v1 benchmark suite | github.com/jsm28/IMOLean |
-| `imo2021p1` — imo-v1 benchmark obligation IMO2021P1 | open | 4 | — | imo-v1 benchmark suite | github.com/jsm28/IMOLean |
 | `imo2021p2` — imo-v1 benchmark obligation IMO2021P2 | open | 4 | — | imo-v1 benchmark suite | github.com/jsm28/IMOLean |
 | `imo2021p5` — imo-v1 benchmark obligation IMO2021P5 | open | 4 | — | imo-v1 benchmark suite | github.com/jsm28/IMOLean |
 | `imo2021p6` — imo-v1 benchmark obligation IMO2021P6 | open | 4 | — | imo-v1 benchmark suite | github.com/jsm28/IMOLean |
@@ -3810,6 +3809,7 @@ The unsorry worklist: theorems that are **already proven but not yet in mathlib*
 | `hackmath-10` — combibench-v1 benchmark obligation hackmath_10 | proved | 4 | — | combibench-v1 benchmark suite | github.com/MoonshotAI/CombiBench |
 | `hackmath-2` — combibench-v1 benchmark obligation hackmath_2 | proved | 4 | — | combibench-v1 benchmark suite | github.com/MoonshotAI/CombiBench |
 | `hexagonal-eq-triangular-odd-index` — The n-th hexagonal number n(2n-1) equals the (2n-1)-th triangular number. | proved | 1 | — | #400 Identity Engine (ADR-043) — figurate-number family; promoted from candidate backlog (#610). | The n-th hexagonal number n(2n-1) equals the (2n-1)-th triangular number. Not a named mathlib lemma in this form. |
+| `imo2021p1` — imo-v1 benchmark obligation IMO2021P1 | proved | 4 | — | imo-v1 benchmark suite | github.com/jsm28/IMOLean |
 | `int-add-neg` — Adding the negation of an integer yields zero. | proved | 1 | — | — | — |
 | `int-neg-neg` — Double negation of an integer is the identity. | proved | 1 | — | — | — |
 | `int-sub-eq-add-neg` — Integer subtraction equals adding the negation. | proved | 1 | — | — | — |
