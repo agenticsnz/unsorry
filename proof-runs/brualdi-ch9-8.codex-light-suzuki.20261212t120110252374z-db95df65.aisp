@@ -1,0 +1,8 @@
+𝔸5.1.run.brualdi-ch9-8.codex-light-suzuki.20261212t120110252374z-db95df65@2026-12-12
+γ≔unsorry.proof.run
+⟦Ω:Run⟧{id≜20261212t120110252374z-db95df65; goal≜brualdi-ch9-8; agent≜codex-light-suzuki; outcome≜proved}
+⟦Π:Provenance⟧{solver≜light-suzuki; provider≜codex}
+⟦Γ:Goal⟧{goal≜brualdi-ch9-8}
+⟦Λ:Metrics⟧{attempts≜1; solve_s≜135; ended≜2026-12-12T12:01:10Z}
+⟦Σ:Artifact⟧{sha≜12b76048eafa5b4a8d36641aa7b2a4b4f609e229c4ebec2f55bee2d0579eedb8}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩
