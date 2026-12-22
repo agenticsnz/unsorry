@@ -4,28 +4,28 @@
 
 Verified output comes from active `library/index` records plus archived index records only after their active copy has been retired; append-only terminal-run telemetry comes from `proof-runs/`. Rates cover only logged runs and never guess historical failures from Git history. Timing is contributor-reported local proof plus verification time.
 
-**4794 verified proofs · 4485 attributed · 309 historical/unknown · 565 logged terminal runs.**
+**4794 verified proofs · 4485 attributed · 309 historical/unknown · 566 logged terminal runs.**
 
 ## Efficiency Baseline
 
 | Metric | Value |
 |--------|------:|
-| Successful terminal runs | 192 |
+| Successful terminal runs | 193 |
 | Failed terminal runs | 373 |
 | Decomposed after failure | 35 |
 | Failed without decomposition | 338 |
-| Run success rate | 34.0% |
-| Provider attempts | 788 |
-| Failed attempts | 596 |
+| Run success rate | 34.1% |
+| Provider attempts | 790 |
+| Failed attempts | 597 |
 | Attempt yield | 24.4% |
-| Recorded run time | 129h 33m |
-| Median / p90 run time | 5m 51s / 32m 4s |
-| Verified successes per recorded hour | 1.48 |
-| Proofs with run telemetry | 192 (4.0%) |
+| Recorded run time | 129h 35m |
+| Median / p90 run time | 5m 48s / 32m 4s |
+| Verified successes per recorded hour | 1.49 |
+| Proofs with run telemetry | 193 (4.0%) |
 
 ## Work Queue
 
-**5026 goals · 4747 archived · 13 blocked · 2 flagged · 64 open · 191 proved · 9 translated.**
+**5026 goals · 4747 archived · 13 blocked · 2 flagged · 63 open · 192 proved · 9 translated.**
 
 ## Efficiency by Difficulty
 
@@ -34,7 +34,7 @@ Verified output comes from active `library/index` records plus archived index re
 | 1 | 212 | 53 | 25.0% | 266 | 8m 0s |
 | 2 | 109 | 1 | 0.9% | 125 | 6m 54s |
 | 3 | 67 | 3 | 4.5% | 73 | 9m 24s |
-| 4 | 175 | 135 | 77.1% | 130 | 55s |
+| 4 | 176 | 136 | 77.3% | 131 | 56s |
 | 5 | 2 | 0 | 0.0% | 2 | 31m 25s |
 
 ## Unresolved Effort
@@ -86,7 +86,7 @@ Git add-author attribution covers 4750 of 4794 proof index files. It is used onl
 | `lean / decide` | 653 | 0 | — | 0 | 1 | — | — |
 | `openrouter / unknown` | 160 | 0 | — | 0 | 1 | — | — |
 | `claude / opus` | 63 | 61 | 21.3% | 124 | 6 | 14m 12s | 0.43 |
-| `codex / unknown` | 60 | 118 | 39.8% | 139 | 5 | 4m 51s | 3.64 |
+| `codex / unknown` | 60 | 119 | 40.3% | 140 | 5 | 4m 50s | 3.71 |
 | `openai / leanstral-2603` | 21 | 201 | 0.0% | 205 | 1 | 6m 30s | 0.00 |
 | `gemini / unknown` | 10 | 89 | 100.0% | 14 | 2 | 22s | 92.20 |
 | `gemini / gemini-3.1-pro-preview` | 7 | 2 | 0.0% | 6 | 1 | 10m 59s | 0.00 |
@@ -110,6 +110,7 @@ Git add-author attribution covers 4750 of 4794 proof index files. It is used onl
 | Ended (UTC) | Goal | Solver | Provider / model | Outcome | Attempts | Failed attempts | Time |
 |-------------|------|--------|------------------|---------|---------:|----------------:|-----:|
 | `2026-12-12T12:06:49Z` | `brualdi-ch10-34` | [@light-suzuki](https://github.com/light-suzuki) | `codex / unknown` | `proved` | 2 | 1 | 1m 11s |
+| `2026-12-12T12:02:41Z` | `balticway-2015-p7` | [@light-suzuki](https://github.com/light-suzuki) | `codex / unknown` | `proved` | 2 | 1 | 2m 3s |
 | `2026-12-12T12:01:10Z` | `brualdi-ch9-8` | [@light-suzuki](https://github.com/light-suzuki) | `codex / unknown` | `proved` | 1 | 0 | 2m 15s |
 | `2026-12-11T22:29:06Z` | `imo2021p1` | [@inov8ru](https://github.com/inov8ru) | `hermes / glm-5.3-flash` | `proved` | 8 | 7 | 40m 0s |
 | `2026-12-10T05:26:47Z` | `putnam-1965-b1` | [@xiejiamincyq](https://github.com/xiejiamincyq) | `codex / unknown` | `proved` | 4 | 3 | 6m 9s |
@@ -128,7 +129,6 @@ Git add-author attribution covers 4750 of 4794 proof index files. It is used onl
 | `2026-12-07T17:11:36Z` | `putnam-1963-b5` | [@Qwer2077](https://github.com/Qwer2077) | `gemini / unknown` | `proved` | 1 | 0 | 22s |
 | `2026-12-07T17:09:17Z` | `putnam-1963-a4` | [@Qwer2077](https://github.com/Qwer2077) | `gemini / unknown` | `proved` | 1 | 0 | 21s |
 | `2026-12-07T17:06:32Z` | `putnam-1963-a2` | [@Qwer2077](https://github.com/Qwer2077) | `gemini / unknown` | `proved` | 1 | 0 | 22s |
-| `2026-12-07T17:04:20Z` | `putnam-1968-b5` | [@Qwer2077](https://github.com/Qwer2077) | `gemini / unknown` | `proved` | 1 | 0 | 22s |
 
 ## Interpretation
 

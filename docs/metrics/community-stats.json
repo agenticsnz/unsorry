@@ -177,19 +177,19 @@
       "verified_proofs": 1
     },
     {
-      "attempt_yield": 0.6667,
-      "attempts": 3,
+      "attempt_yield": 0.6,
+      "attempts": 5,
       "difficulty_points": 0,
-      "failed_attempts": 1,
+      "failed_attempts": 2,
       "failures": 0,
-      "median_solve_s": 103,
+      "median_solve_s": 123,
       "p90_solve_s": 135,
       "run_success_rate": 1.0,
-      "runs": 2,
+      "runs": 3,
       "solver": "light-suzuki",
-      "successes": 2,
-      "successes_per_recorded_hour": 34.951,
-      "total_solve_s": 206,
+      "successes": 3,
+      "successes_per_recorded_hour": 32.827,
+      "total_solve_s": 329,
       "verified_proofs": 0
     },
     {
@@ -212,9 +212,9 @@
   "coverage": {
     "attributed_proofs": 4485,
     "historical_unknown_proofs": 309,
-    "proof_run_coverage": 0.0401,
-    "successful_proofs_with_run_telemetry": 192,
-    "terminal_runs": 565,
+    "proof_run_coverage": 0.0403,
+    "successful_proofs_with_run_telemetry": 193,
+    "terminal_runs": 566,
     "verified_proofs": 4794
   },
   "credit": {
@@ -998,18 +998,18 @@
       "total_solve_s": 2400
     },
     {
-      "attempt_yield": 0.6667,
-      "attempts": 3,
+      "attempt_yield": 0.6,
+      "attempts": 5,
       "date": "2026-12-12",
-      "failed_attempts": 1,
+      "failed_attempts": 2,
       "failures": 0,
-      "median_solve_s": 103,
+      "median_solve_s": 123,
       "p90_solve_s": 135,
       "run_success_rate": 1.0,
-      "runs": 2,
-      "successes": 2,
-      "successes_per_recorded_hour": 34.951,
-      "total_solve_s": 206
+      "runs": 3,
+      "successes": 3,
+      "successes_per_recorded_hour": 32.827,
+      "total_solve_s": 329
     }
   ],
   "difficulty": [
@@ -1057,17 +1057,17 @@
     },
     {
       "attempt_yield": 0.5094,
-      "attempts": 265,
+      "attempts": 267,
       "difficulty": 4,
-      "failed_attempts": 130,
+      "failed_attempts": 131,
       "failures": 40,
-      "median_solve_s": 55,
+      "median_solve_s": 56,
       "p90_solve_s": 2115,
-      "run_success_rate": 0.7714,
-      "runs": 175,
-      "successes": 135,
-      "successes_per_recorded_hour": 4.302,
-      "total_solve_s": 112969
+      "run_success_rate": 0.7727,
+      "runs": 176,
+      "successes": 136,
+      "successes_per_recorded_hour": 4.329,
+      "total_solve_s": 113092
     },
     {
       "attempt_yield": 0.0,
@@ -1128,18 +1128,18 @@
       "total_solve_s": 2347
     },
     {
-      "attempt_yield": 0.4615,
-      "attempts": 143,
+      "attempt_yield": 0.4621,
+      "attempts": 145,
       "effort": "unknown",
-      "failed_attempts": 77,
+      "failed_attempts": 78,
       "failures": 0,
-      "median_solve_s": 119,
+      "median_solve_s": 120,
       "p90_solve_s": 1500,
       "run_success_rate": 1.0,
-      "runs": 66,
-      "successes": 66,
-      "successes_per_recorded_hour": 7.949,
-      "total_solve_s": 29891
+      "runs": 67,
+      "successes": 67,
+      "successes_per_recorded_hour": 8.036,
+      "total_solve_s": 30014
     },
     {
       "attempt_yield": 0.0787,
@@ -5670,6 +5670,22 @@
       "total_solve_s": 130
     },
     {
+      "attempt_yield": 0.5,
+      "attempts": 2,
+      "difficulty": 4,
+      "failed_attempts": 1,
+      "failures": 0,
+      "goal": "balticway-2015-p7",
+      "median_solve_s": 123,
+      "p90_solve_s": 123,
+      "run_success_rate": 1.0,
+      "runs": 1,
+      "status": "proved",
+      "successes": 1,
+      "successes_per_recorded_hour": 29.268,
+      "total_solve_s": 123
+    },
+    {
       "attempt_yield": 0.0,
       "attempts": 1,
       "difficulty": 2,
@@ -8371,19 +8387,19 @@
       "verified_proofs": 63
     },
     {
-      "attempt_yield": 0.2527,
-      "attempts": 186,
-      "failed_attempts": 139,
+      "attempt_yield": 0.2553,
+      "attempts": 188,
+      "failed_attempts": 140,
       "failures": 71,
-      "median_solve_s": 291,
+      "median_solve_s": 290,
       "p90_solve_s": 662,
       "provider_model": "codex / unknown",
-      "run_success_rate": 0.3983,
-      "runs": 118,
+      "run_success_rate": 0.4034,
+      "runs": 119,
       "solvers": 5,
-      "successes": 47,
-      "successes_per_recorded_hour": 3.642,
-      "total_solve_s": 46461,
+      "successes": 48,
+      "successes_per_recorded_hour": 3.709,
+      "total_solve_s": 46584,
       "verified_proofs": 60
     },
     {
@@ -8662,20 +8678,20 @@
   "outcome_counts": {
     "decomposed": 35,
     "failed": 338,
-    "proved": 192
+    "proved": 193
   },
   "outcomes": {
-    "attempt_yield": 0.2437,
-    "attempts": 788,
-    "failed_attempts": 596,
+    "attempt_yield": 0.2443,
+    "attempts": 790,
+    "failed_attempts": 597,
     "failures": 373,
-    "median_solve_s": 351,
+    "median_solve_s": 348,
     "p90_solve_s": 1924,
-    "run_success_rate": 0.3398,
-    "runs": 565,
-    "successes": 192,
-    "successes_per_recorded_hour": 1.482,
-    "total_solve_s": 466387
+    "run_success_rate": 0.341,
+    "runs": 566,
+    "successes": 193,
+    "successes_per_recorded_hour": 1.489,
+    "total_solve_s": 466510
   },
   "queue": {
     "difficulty_counts": {
@@ -8691,8 +8707,8 @@
       "archived": 4747,
       "blocked": 13,
       "flagged": 2,
-      "open": 64,
-      "proved": 191,
+      "open": 63,
+      "proved": 192,
       "translated": 9
     }
   },
@@ -8709,6 +8725,20 @@
       "outcome": "proved",
       "provider": "codex",
       "solve_s": 71,
+      "solver": "light-suzuki"
+    },
+    {
+      "agent": "codex-light-suzuki",
+      "attempts": 2,
+      "difficulty": 4,
+      "effort": null,
+      "ended": "2026-12-12T12:02:41Z",
+      "goal": "balticway-2015-p7",
+      "id": "20261212t120241615261z-35164b66",
+      "model": null,
+      "outcome": "proved",
+      "provider": "codex",
+      "solve_s": 123,
       "solver": "light-suzuki"
     },
     {
@@ -8957,20 +8987,6 @@
       "ended": "2026-12-07T17:06:32Z",
       "goal": "putnam-1963-a2",
       "id": "20261207t170631971087z-cea94288",
-      "model": null,
-      "outcome": "proved",
-      "provider": "gemini",
-      "solve_s": 22,
-      "solver": "Qwer2077"
-    },
-    {
-      "agent": "agy-qwer2077-01",
-      "attempts": 1,
-      "difficulty": 4,
-      "effort": "high",
-      "ended": "2026-12-07T17:04:20Z",
-      "goal": "putnam-1968-b5",
-      "id": "20261207t170419630719z-a02a5236",
       "model": null,
       "outcome": "proved",
       "provider": "gemini",
