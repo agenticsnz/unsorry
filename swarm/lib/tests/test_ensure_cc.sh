@@ -7,7 +7,7 @@
 # isolation is the point (the host's real `cc` must never leak into the
 # "cc absent" cases), and the install stubs are invoked indirectly by ensure_cc,
 # so the corresponding shellcheck notes are expected, not bugs.
-# shellcheck disable=SC1090,SC2030,SC2031,SC2317,SC2015
+# shellcheck disable=SC1090,SC2030,SC2031,SC2317,SC2329,SC2015
 set -uo pipefail
 
 HERE="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"

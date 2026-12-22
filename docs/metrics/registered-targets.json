@@ -26,7 +26,7 @@
           "difficulty": 4,
           "id": "balticway-2015-p7",
           "run_snippet": "./swarm/run.sh --goal balticway-2015-p7",
-          "status": "open"
+          "status": "proved"
         },
         {
           "credit": "credited",
@@ -61,7 +61,7 @@
           "difficulty": 4,
           "id": "brualdi-ch10-34",
           "run_snippet": "./swarm/run.sh --goal brualdi-ch10-34",
-          "status": "open"
+          "status": "proved"
         },
         {
           "credit": "credited",
@@ -313,7 +313,7 @@
           "difficulty": 4,
           "id": "brualdi-ch9-8",
           "run_snippet": "./swarm/run.sh --goal brualdi-ch9-8",
-          "status": "open"
+          "status": "proved"
         },
         {
           "credit": "credited",
@@ -677,16 +677,16 @@
       "license": "MIT",
       "mathlib_pin": "f897ebcf72cd16f89ab4577d0c826cd14afaafc7",
       "pass_at": {},
-      "proved": 29,
+      "proved": 32,
       "run_snippet": "./swarm/run.sh --goal combibench-v1-suite",
       "stats": {
         "best_solve_s": 18,
-        "contributors": 2,
+        "contributors": 3,
         "failed_runs": 0,
         "median_solve_s": 22,
         "success_rate": 1.0,
-        "successful_runs": 29,
-        "total_runs": 29,
+        "successful_runs": 32,
+        "total_runs": 32,
         "worst_solve_s": 778
       },
       "supplier": "MoonshotAI",
@@ -703,7 +703,7 @@
           "difficulty": 4,
           "id": "imo2020p2",
           "run_snippet": "./swarm/run.sh --goal imo2020p2",
-          "status": "open"
+          "status": "proved"
         },
         {
           "credit": "credited",
@@ -724,7 +724,7 @@
           "difficulty": 4,
           "id": "imo2021p1",
           "run_snippet": "./swarm/run.sh --goal imo2021p1",
-          "status": "open"
+          "status": "proved"
         },
         {
           "credit": "credited",
@@ -822,17 +822,17 @@
       "license": "Apache-2.0",
       "mathlib_pin": "c5ea00351c28e24afc9f0f84379aa41082b1188f",
       "pass_at": {},
-      "proved": 0,
+      "proved": 2,
       "run_snippet": "./swarm/run.sh --goal imo-v1-suite",
       "stats": {
-        "best_solve_s": null,
-        "contributors": 0,
+        "best_solve_s": 2400,
+        "contributors": 1,
         "failed_runs": 0,
-        "median_solve_s": null,
-        "success_rate": 0.0,
-        "successful_runs": 0,
-        "total_runs": 0,
-        "worst_solve_s": null
+        "median_solve_s": 2400,
+        "success_rate": 1.0,
+        "successful_runs": 1,
+        "total_runs": 1,
+        "worst_solve_s": 2400
       },
       "supplier": "jsm28",
       "top": "imo-v1-suite"
@@ -1149,7 +1149,7 @@
           "difficulty": 4,
           "id": "amc12a-2003-p25",
           "run_snippet": "./swarm/run.sh --goal amc12a-2003-p25",
-          "status": "open"
+          "status": "proved"
         },
         {
           "credit": "credited",
@@ -2556,16 +2556,16 @@
       "license": "MIT",
       "mathlib_pin": "f897ebcf72cd16f89ab4577d0c826cd14afaafc7",
       "pass_at": {},
-      "proved": 46,
+      "proved": 47,
       "run_snippet": "./swarm/run.sh --goal minif2f-v1-suite",
       "stats": {
         "best_solve_s": 15,
         "contributors": 3,
         "failed_runs": 8,
         "median_solve_s": 22,
-        "success_rate": 0.8519,
-        "successful_runs": 46,
-        "total_runs": 54,
+        "success_rate": 0.8545,
+        "successful_runs": 47,
+        "total_runs": 55,
         "worst_solve_s": 3600
       },
       "supplier": "yangky11",
@@ -2603,7 +2603,7 @@
           "difficulty": 4,
           "id": "putnam-1962-a4",
           "run_snippet": "./swarm/run.sh --goal putnam-1962-a4",
-          "status": "open"
+          "status": "proved"
         },
         {
           "credit": "credited",
@@ -2659,7 +2659,7 @@
           "difficulty": 4,
           "id": "putnam-1963-a2",
           "run_snippet": "./swarm/run.sh --goal putnam-1963-a2",
-          "status": "open"
+          "status": "proved"
         },
         {
           "credit": "credited",
@@ -2673,7 +2673,7 @@
           "difficulty": 4,
           "id": "putnam-1963-a4",
           "run_snippet": "./swarm/run.sh --goal putnam-1963-a4",
-          "status": "open"
+          "status": "proved"
         },
         {
           "credit": "credited",
@@ -2694,7 +2694,7 @@
           "difficulty": 4,
           "id": "putnam-1963-b2",
           "run_snippet": "./swarm/run.sh --goal putnam-1963-b2",
-          "status": "open"
+          "status": "proved"
         },
         {
           "credit": "credited",
@@ -2708,14 +2708,14 @@
           "difficulty": 4,
           "id": "putnam-1963-b5",
           "run_snippet": "./swarm/run.sh --goal putnam-1963-b5",
-          "status": "open"
+          "status": "proved"
         },
         {
           "credit": "credited",
           "difficulty": 4,
           "id": "putnam-1963-b6",
           "run_snippet": "./swarm/run.sh --goal putnam-1963-b6",
-          "status": "open"
+          "status": "proved"
         },
         {
           "credit": "credited",
@@ -2729,7 +2729,7 @@
           "difficulty": 4,
           "id": "putnam-1964-a2",
           "run_snippet": "./swarm/run.sh --goal putnam-1964-a2",
-          "status": "open"
+          "status": "proved"
         },
         {
           "credit": "credited",
@@ -2750,21 +2750,21 @@
           "difficulty": 4,
           "id": "putnam-1964-a5",
           "run_snippet": "./swarm/run.sh --goal putnam-1964-a5",
-          "status": "open"
+          "status": "proved"
         },
         {
           "credit": "credited",
           "difficulty": 4,
           "id": "putnam-1964-a6",
           "run_snippet": "./swarm/run.sh --goal putnam-1964-a6",
-          "status": "open"
+          "status": "proved"
         },
         {
           "credit": "credited",
           "difficulty": 4,
           "id": "putnam-1964-b1",
           "run_snippet": "./swarm/run.sh --goal putnam-1964-b1",
-          "status": "open"
+          "status": "proved"
         },
         {
           "credit": "credited",
@@ -2778,7 +2778,7 @@
           "difficulty": 4,
           "id": "putnam-1964-b3",
           "run_snippet": "./swarm/run.sh --goal putnam-1964-b3",
-          "status": "open"
+          "status": "proved"
         },
         {
           "credit": "credited",
@@ -2792,7 +2792,7 @@
           "difficulty": 4,
           "id": "putnam-1964-b5",
           "run_snippet": "./swarm/run.sh --goal putnam-1964-b5",
-          "status": "open"
+          "status": "proved"
         },
         {
           "credit": "credited",
@@ -2813,14 +2813,14 @@
           "difficulty": 4,
           "id": "putnam-1965-a2",
           "run_snippet": "./swarm/run.sh --goal putnam-1965-a2",
-          "status": "open"
+          "status": "proved"
         },
         {
           "credit": "credited",
           "difficulty": 4,
           "id": "putnam-1965-a3",
           "run_snippet": "./swarm/run.sh --goal putnam-1965-a3",
-          "status": "open"
+          "status": "proved"
         },
         {
           "credit": "credited",
@@ -2848,7 +2848,7 @@
           "difficulty": 4,
           "id": "putnam-1965-b1",
           "run_snippet": "./swarm/run.sh --goal putnam-1965-b1",
-          "status": "open"
+          "status": "proved"
         },
         {
           "credit": "credited",
@@ -2911,7 +2911,7 @@
           "difficulty": 4,
           "id": "putnam-1966-a4",
           "run_snippet": "./swarm/run.sh --goal putnam-1966-a4",
-          "status": "open"
+          "status": "proved"
         },
         {
           "credit": "credited",
@@ -2939,14 +2939,14 @@
           "difficulty": 4,
           "id": "putnam-1966-b2",
           "run_snippet": "./swarm/run.sh --goal putnam-1966-b2",
-          "status": "open"
+          "status": "proved"
         },
         {
           "credit": "credited",
           "difficulty": 4,
           "id": "putnam-1966-b3",
           "run_snippet": "./swarm/run.sh --goal putnam-1966-b3",
-          "status": "open"
+          "status": "proved"
         },
         {
           "credit": "credited",
@@ -2967,7 +2967,7 @@
           "difficulty": 4,
           "id": "putnam-1966-b6",
           "run_snippet": "./swarm/run.sh --goal putnam-1966-b6",
-          "status": "open"
+          "status": "proved"
         },
         {
           "credit": "credited",
@@ -2988,14 +2988,14 @@
           "difficulty": 4,
           "id": "putnam-1967-a3",
           "run_snippet": "./swarm/run.sh --goal putnam-1967-a3",
-          "status": "open"
+          "status": "proved"
         },
         {
           "credit": "credited",
           "difficulty": 4,
           "id": "putnam-1967-a4",
           "run_snippet": "./swarm/run.sh --goal putnam-1967-a4",
-          "status": "open"
+          "status": "proved"
         },
         {
           "credit": "credited",
@@ -3023,35 +3023,35 @@
           "difficulty": 4,
           "id": "putnam-1967-b2",
           "run_snippet": "./swarm/run.sh --goal putnam-1967-b2",
-          "status": "open"
+          "status": "proved"
         },
         {
           "credit": "credited",
           "difficulty": 4,
           "id": "putnam-1967-b3",
           "run_snippet": "./swarm/run.sh --goal putnam-1967-b3",
-          "status": "open"
+          "status": "proved"
         },
         {
           "credit": "credited",
           "difficulty": 4,
           "id": "putnam-1967-b4",
           "run_snippet": "./swarm/run.sh --goal putnam-1967-b4",
-          "status": "open"
+          "status": "proved"
         },
         {
           "credit": "credited",
           "difficulty": 4,
           "id": "putnam-1967-b5",
           "run_snippet": "./swarm/run.sh --goal putnam-1967-b5",
-          "status": "open"
+          "status": "proved"
         },
         {
           "credit": "credited",
           "difficulty": 4,
           "id": "putnam-1967-b6",
           "run_snippet": "./swarm/run.sh --goal putnam-1967-b6",
-          "status": "open"
+          "status": "proved"
         },
         {
           "credit": "credited",
@@ -3072,21 +3072,21 @@
           "difficulty": 4,
           "id": "putnam-1968-a3",
           "run_snippet": "./swarm/run.sh --goal putnam-1968-a3",
-          "status": "open"
+          "status": "proved"
         },
         {
           "credit": "credited",
           "difficulty": 4,
           "id": "putnam-1968-a4",
           "run_snippet": "./swarm/run.sh --goal putnam-1968-a4",
-          "status": "open"
+          "status": "proved"
         },
         {
           "credit": "credited",
           "difficulty": 4,
           "id": "putnam-1968-a5",
           "run_snippet": "./swarm/run.sh --goal putnam-1968-a5",
-          "status": "open"
+          "status": "proved"
         },
         {
           "credit": "credited",
@@ -3100,7 +3100,7 @@
           "difficulty": 4,
           "id": "putnam-1968-b1",
           "run_snippet": "./swarm/run.sh --goal putnam-1968-b1",
-          "status": "open"
+          "status": "proved"
         },
         {
           "credit": "credited",
@@ -3114,21 +3114,21 @@
           "difficulty": 4,
           "id": "putnam-1968-b4",
           "run_snippet": "./swarm/run.sh --goal putnam-1968-b4",
-          "status": "open"
+          "status": "proved"
         },
         {
           "credit": "credited",
           "difficulty": 4,
           "id": "putnam-1968-b5",
           "run_snippet": "./swarm/run.sh --goal putnam-1968-b5",
-          "status": "open"
+          "status": "proved"
         },
         {
           "credit": "credited",
           "difficulty": 4,
           "id": "putnam-1968-b6",
           "run_snippet": "./swarm/run.sh --goal putnam-1968-b6",
-          "status": "open"
+          "status": "proved"
         },
         {
           "credit": "credited",
@@ -3142,14 +3142,14 @@
           "difficulty": 4,
           "id": "putnam-1969-a2",
           "run_snippet": "./swarm/run.sh --goal putnam-1969-a2",
-          "status": "open"
+          "status": "proved"
         },
         {
           "credit": "credited",
           "difficulty": 4,
           "id": "putnam-1969-a4",
           "run_snippet": "./swarm/run.sh --goal putnam-1969-a4",
-          "status": "open"
+          "status": "proved"
         },
         {
           "credit": "credited",
@@ -3163,7 +3163,7 @@
           "difficulty": 4,
           "id": "putnam-1969-a6",
           "run_snippet": "./swarm/run.sh --goal putnam-1969-a6",
-          "status": "open"
+          "status": "proved"
         },
         {
           "credit": "credited",
@@ -3184,7 +3184,7 @@
           "difficulty": 4,
           "id": "putnam-1969-b3",
           "run_snippet": "./swarm/run.sh --goal putnam-1969-b3",
-          "status": "open"
+          "status": "proved"
         },
         {
           "credit": "credited",
@@ -3198,14 +3198,14 @@
           "difficulty": 4,
           "id": "putnam-1969-b5",
           "run_snippet": "./swarm/run.sh --goal putnam-1969-b5",
-          "status": "open"
+          "status": "proved"
         },
         {
           "credit": "credited",
           "difficulty": 4,
           "id": "putnam-1969-b6",
           "run_snippet": "./swarm/run.sh --goal putnam-1969-b6",
-          "status": "open"
+          "status": "proved"
         },
         {
           "credit": "credited",
@@ -3219,14 +3219,14 @@
           "difficulty": 4,
           "id": "putnam-1970-a2",
           "run_snippet": "./swarm/run.sh --goal putnam-1970-a2",
-          "status": "open"
+          "status": "proved"
         },
         {
           "credit": "credited",
           "difficulty": 4,
           "id": "putnam-1970-a3",
           "run_snippet": "./swarm/run.sh --goal putnam-1970-a3",
-          "status": "open"
+          "status": "proved"
         },
         {
           "credit": "credited",
@@ -3240,7 +3240,7 @@
           "difficulty": 4,
           "id": "putnam-1970-b1",
           "run_snippet": "./swarm/run.sh --goal putnam-1970-b1",
-          "status": "open"
+          "status": "proved"
         },
         {
           "credit": "credited",
@@ -5529,17 +5529,17 @@
       "license": "Apache-2.0",
       "mathlib_pin": "a3a10db0e9d66acbebf76c5e6a135066525ac900",
       "pass_at": {},
-      "proved": 26,
+      "proved": 68,
       "run_snippet": "./swarm/run.sh --goal putnam-v1-suite",
       "stats": {
-        "best_solve_s": 30,
-        "contributors": 3,
+        "best_solve_s": 21,
+        "contributors": 5,
         "failed_runs": 16,
-        "median_solve_s": 106,
-        "success_rate": 0.5294,
-        "successful_runs": 18,
-        "total_runs": 34,
-        "worst_solve_s": 222
+        "median_solve_s": 22,
+        "success_rate": 0.7895,
+        "successful_runs": 60,
+        "total_runs": 76,
+        "worst_solve_s": 369
       },
       "supplier": "trishullab",
       "top": "putnam-v1-suite"

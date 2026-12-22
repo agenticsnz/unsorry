@@ -3,7 +3,7 @@
 ⟦Ω:Goal⟧{
   id≜imo2020p2
   phase≜prove
-  status≜open
+  status≜proved
   difficulty≜4
 }
 ⟦Σ:Source⟧{
@@ -14,7 +14,7 @@
 }
 ⟦Λ:Artifact⟧{
   lean≜goals/imo2020p2.lean
-  sha≜∅
-  aff≜-20
+  sha≜b5ca4828402b9b104bd5bb4b6f22a7c1175b129acc21a8e3d1bbbc54fdc75283
+  aff≜-19
 }
 ⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩

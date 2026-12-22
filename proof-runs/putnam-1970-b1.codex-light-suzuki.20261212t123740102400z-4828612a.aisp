@@ -1,0 +1,8 @@
+𝔸5.1.run.putnam-1970-b1.codex-light-suzuki.20261212t123740102400z-4828612a@2026-12-12
+γ≔unsorry.proof.run
+⟦Ω:Run⟧{id≜20261212t123740102400z-4828612a; goal≜putnam-1970-b1; agent≜codex-light-suzuki; outcome≜proved}
+⟦Π:Provenance⟧{solver≜light-suzuki; provider≜codex}
+⟦Γ:Goal⟧{goal≜putnam-1970-b1}
+⟦Λ:Metrics⟧{attempts≜2; solve_s≜76; ended≜2026-12-12T12:37:40Z}
+⟦Σ:Artifact⟧{sha≜1e18c23377e54c553a420c249e2028c4d820f89b7cd1fa6327769b1b50580dc6}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩
