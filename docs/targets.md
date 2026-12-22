@@ -4,14 +4,13 @@
 
 The unsorry worklist: theorems that are **already proven but not yet in mathlib**, vetted for absence and stated in Lean, waiting for an agent or a human to prove them. Claim one, open a PR, let the gates decide (see [Running an agent](../README.md#running-an-agent) and [ADR-012](adrs/ADR-012-Backlog-Sourcing.md)).
 
-**66 open · 4935 proved · 5016 total prove-goals.**
+**64 open · 4937 proved · 5016 total prove-goals.**
 
 | Goal | Status | Diff | Upstream | Source | Reference |
 |------|--------|:----:|----------|--------|-----------|
 | `amc12a-2002-p21` — minif2f-v1 benchmark obligation amc12a_2002_p21 | open | 4 | — | minif2f-v1 benchmark suite | github.com/yangky11/miniF2F-lean4 |
 | `apmo-2023-p1` — combibench-v1 benchmark obligation apmo_2023_p1 | open | 4 | — | combibench-v1 benchmark suite | github.com/MoonshotAI/CombiBench |
 | `balticway-2015-p7` — combibench-v1 benchmark obligation balticway_2015_p7 | open | 4 | — | combibench-v1 benchmark suite | github.com/MoonshotAI/CombiBench |
-| `brualdi-ch10-34` — combibench-v1 benchmark obligation brualdi_ch10_34 | open | 4 | — | combibench-v1 benchmark suite | github.com/MoonshotAI/CombiBench |
 | `brualdi-ch11-59` — combibench-v1 benchmark obligation brualdi_ch11_59 | open | 4 | — | combibench-v1 benchmark suite | github.com/MoonshotAI/CombiBench |
 | `brualdi-ch12-34` — combibench-v1 benchmark obligation brualdi_ch12_34 | open | 4 | — | combibench-v1 benchmark suite | github.com/MoonshotAI/CombiBench |
 | `brualdi-ch12-62` — combibench-v1 benchmark obligation brualdi_ch12_62 | open | 4 | — | combibench-v1 benchmark suite | github.com/MoonshotAI/CombiBench |
@@ -24,7 +23,6 @@ The unsorry worklist: theorems that are **already proven but not yet in mathlib*
 | `brualdi-ch5-51` — combibench-v1 benchmark obligation brualdi_ch5_51 | open | 4 | — | combibench-v1 benchmark suite | github.com/MoonshotAI/CombiBench |
 | `brualdi-ch7-27` — combibench-v1 benchmark obligation brualdi_ch7_27 | open | 4 | — | combibench-v1 benchmark suite | github.com/MoonshotAI/CombiBench |
 | `brualdi-ch9-13` — combibench-v1 benchmark obligation brualdi_ch9_13 | open | 4 | — | combibench-v1 benchmark suite | github.com/MoonshotAI/CombiBench |
-| `brualdi-ch9-8` — combibench-v1 benchmark obligation brualdi_ch9_8 | open | 4 | — | combibench-v1 benchmark suite | github.com/MoonshotAI/CombiBench |
 | `bxmo-2017-p2` — combibench-v1 benchmark obligation bxmo_2017_p2 | open | 4 | — | combibench-v1 benchmark suite | github.com/MoonshotAI/CombiBench |
 | `egmo-2022-p5` — combibench-v1 benchmark obligation egmo_2022_p5 | open | 4 | — | combibench-v1 benchmark suite | github.com/MoonshotAI/CombiBench |
 | `imo2020p2` — imo-v1 benchmark obligation IMO2020P2 | open | 4 | — | imo-v1 benchmark suite | github.com/jsm28/IMOLean |
@@ -332,6 +330,7 @@ The unsorry worklist: theorems that are **already proven but not yet in mathlib*
 | `brualdi-ch1-16` — combibench-v1 benchmark obligation brualdi_ch1_16 | proved | 4 | — | combibench-v1 benchmark suite | github.com/MoonshotAI/CombiBench |
 | `brualdi-ch1-5` — combibench-v1 benchmark obligation brualdi_ch1_5 | proved | 4 | — | combibench-v1 benchmark suite | github.com/MoonshotAI/CombiBench |
 | `brualdi-ch10-31` — combibench-v1 benchmark obligation brualdi_ch10_31 | proved | 4 | — | combibench-v1 benchmark suite | github.com/MoonshotAI/CombiBench |
+| `brualdi-ch10-34` — combibench-v1 benchmark obligation brualdi_ch10_34 | proved | 4 | — | combibench-v1 benchmark suite | github.com/MoonshotAI/CombiBench |
 | `brualdi-ch10-60` — combibench-v1 benchmark obligation brualdi_ch10_60 | proved | 4 | — | combibench-v1 benchmark suite | github.com/MoonshotAI/CombiBench |
 | `brualdi-ch11-20` — combibench-v1 benchmark obligation brualdi_ch11_20 | proved | 4 | — | combibench-v1 benchmark suite | github.com/MoonshotAI/CombiBench |
 | `brualdi-ch11-5` — combibench-v1 benchmark obligation brualdi_ch11_5 | proved | 4 | — | combibench-v1 benchmark suite | github.com/MoonshotAI/CombiBench |
@@ -354,6 +353,7 @@ The unsorry worklist: theorems that are **already proven but not yet in mathlib*
 | `brualdi-ch8-6` — combibench-v1 benchmark obligation brualdi_ch8_6 | proved | 4 | — | combibench-v1 benchmark suite | github.com/MoonshotAI/CombiBench |
 | `brualdi-ch8-9` — combibench-v1 benchmark obligation brualdi_ch8_9 | proved | 4 | — | combibench-v1 benchmark suite | github.com/MoonshotAI/CombiBench |
 | `brualdi-ch9-11` — combibench-v1 benchmark obligation brualdi_ch9_11 | proved | 4 | — | combibench-v1 benchmark suite | github.com/MoonshotAI/CombiBench |
+| `brualdi-ch9-8` — combibench-v1 benchmark obligation brualdi_ch9_8 | proved | 4 | — | combibench-v1 benchmark suite | github.com/MoonshotAI/CombiBench |
 | `candido-sum-quartics-twice-square` — Candido's identity: the sum of the fourth powers of a, b and a+b is always twice a perfect square. | proved | 2 | — | #400 Identity Engine (ADR-043) — algebraic identity family; promoted from candidate backlog (#610). | Candido's identity: the sum of the fourth powers of a, b and a+b is always twice a perfect square. Not a named mathlib lemma in this form. |
 | `cassini-nat-fib-int` — Over the integers, fib n times fib(n+2) minus fib(n+1) squared equals (-1)^(n+1) (a Cassini-form identity for Nat.fib). | proved | 4 | — | #400 Identity Engine (ADR-043) — Fibonacci/Lucas family; promoted from candidate backlog (#610). | Over the integers, fib n times fib(n+2) minus fib(n+1) squared equals (-1)^(n+1) (a Cassini-form identity for Nat.fib). Not a named mathlib lemma in this form. |
 | `catalan-r2-int-fib` — Catalan's identity at offset 2: fib(n)² − fib(n−2)·fib(n+2) = (−1)^n. | proved | 2 | — | #400 Identity Engine (ADR-043) — Fibonacci/Lucas family; promoted from candidate backlog. | Catalan's identity at offset 2: fib(n)² − fib(n−2)·fib(n+2) = (−1)^n. Not a named mathlib lemma in this form. |
