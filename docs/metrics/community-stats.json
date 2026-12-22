@@ -177,6 +177,22 @@
       "verified_proofs": 1
     },
     {
+      "attempt_yield": 0.6667,
+      "attempts": 3,
+      "difficulty_points": 0,
+      "failed_attempts": 1,
+      "failures": 0,
+      "median_solve_s": 103,
+      "p90_solve_s": 135,
+      "run_success_rate": 1.0,
+      "runs": 2,
+      "solver": "light-suzuki",
+      "successes": 2,
+      "successes_per_recorded_hour": 34.951,
+      "total_solve_s": 206,
+      "verified_proofs": 0
+    },
+    {
       "attempt_yield": 1.0,
       "attempts": 12,
       "difficulty_points": 0,
@@ -196,9 +212,9 @@
   "coverage": {
     "attributed_proofs": 4485,
     "historical_unknown_proofs": 309,
-    "proof_run_coverage": 0.0396,
-    "successful_proofs_with_run_telemetry": 190,
-    "terminal_runs": 563,
+    "proof_run_coverage": 0.0401,
+    "successful_proofs_with_run_telemetry": 192,
+    "terminal_runs": 565,
     "verified_proofs": 4794
   },
   "credit": {
@@ -980,6 +996,20 @@
       "successes": 1,
       "successes_per_recorded_hour": 1.5,
       "total_solve_s": 2400
+    },
+    {
+      "attempt_yield": 0.6667,
+      "attempts": 3,
+      "date": "2026-12-12",
+      "failed_attempts": 1,
+      "failures": 0,
+      "median_solve_s": 103,
+      "p90_solve_s": 135,
+      "run_success_rate": 1.0,
+      "runs": 2,
+      "successes": 2,
+      "successes_per_recorded_hour": 34.951,
+      "total_solve_s": 206
     }
   ],
   "difficulty": [
@@ -1026,18 +1056,18 @@
       "total_solve_s": 63224
     },
     {
-      "attempt_yield": 0.5076,
-      "attempts": 262,
+      "attempt_yield": 0.5094,
+      "attempts": 265,
       "difficulty": 4,
-      "failed_attempts": 129,
+      "failed_attempts": 130,
       "failures": 40,
-      "median_solve_s": 42,
+      "median_solve_s": 55,
       "p90_solve_s": 2115,
-      "run_success_rate": 0.7688,
-      "runs": 173,
-      "successes": 133,
-      "successes_per_recorded_hour": 4.246,
-      "total_solve_s": 112763
+      "run_success_rate": 0.7714,
+      "runs": 175,
+      "successes": 135,
+      "successes_per_recorded_hour": 4.302,
+      "total_solve_s": 112969
     },
     {
       "attempt_yield": 0.0,
@@ -1098,18 +1128,18 @@
       "total_solve_s": 2347
     },
     {
-      "attempt_yield": 0.4571,
-      "attempts": 140,
+      "attempt_yield": 0.4615,
+      "attempts": 143,
       "effort": "unknown",
-      "failed_attempts": 76,
+      "failed_attempts": 77,
       "failures": 0,
       "median_solve_s": 119,
       "p90_solve_s": 1500,
       "run_success_rate": 1.0,
-      "runs": 64,
-      "successes": 64,
-      "successes_per_recorded_hour": 7.761,
-      "total_solve_s": 29685
+      "runs": 66,
+      "successes": 66,
+      "successes_per_recorded_hour": 7.949,
+      "total_solve_s": 29891
     },
     {
       "attempt_yield": 0.0787,
@@ -5802,6 +5832,22 @@
     {
       "attempt_yield": 0.5,
       "attempts": 2,
+      "difficulty": 4,
+      "failed_attempts": 1,
+      "failures": 0,
+      "goal": "brualdi-ch10-34",
+      "median_solve_s": 71,
+      "p90_solve_s": 71,
+      "run_success_rate": 1.0,
+      "runs": 1,
+      "status": "proved",
+      "successes": 1,
+      "successes_per_recorded_hour": 50.704,
+      "total_solve_s": 71
+    },
+    {
+      "attempt_yield": 0.5,
+      "attempts": 2,
       "difficulty": 1,
       "failed_attempts": 1,
       "failures": 0,
@@ -6374,6 +6420,22 @@
       "successes": 1,
       "successes_per_recorded_hour": 24.161,
       "total_solve_s": 149
+    },
+    {
+      "attempt_yield": 1.0,
+      "attempts": 1,
+      "difficulty": 4,
+      "failed_attempts": 0,
+      "failures": 0,
+      "goal": "brualdi-ch9-8",
+      "median_solve_s": 135,
+      "p90_solve_s": 135,
+      "run_success_rate": 1.0,
+      "runs": 1,
+      "status": "proved",
+      "successes": 1,
+      "successes_per_recorded_hour": 26.667,
+      "total_solve_s": 135
     },
     {
       "attempt_yield": 1.0,
@@ -8309,19 +8371,19 @@
       "verified_proofs": 63
     },
     {
-      "attempt_yield": 0.2459,
-      "attempts": 183,
-      "failed_attempts": 138,
+      "attempt_yield": 0.2527,
+      "attempts": 186,
+      "failed_attempts": 139,
       "failures": 71,
-      "median_solve_s": 302,
+      "median_solve_s": 291,
       "p90_solve_s": 662,
       "provider_model": "codex / unknown",
-      "run_success_rate": 0.3879,
-      "runs": 116,
-      "solvers": 4,
-      "successes": 45,
-      "successes_per_recorded_hour": 3.502,
-      "total_solve_s": 46255,
+      "run_success_rate": 0.3983,
+      "runs": 118,
+      "solvers": 5,
+      "successes": 47,
+      "successes_per_recorded_hour": 3.642,
+      "total_solve_s": 46461,
       "verified_proofs": 60
     },
     {
@@ -8600,20 +8662,20 @@
   "outcome_counts": {
     "decomposed": 35,
     "failed": 338,
-    "proved": 190
+    "proved": 192
   },
   "outcomes": {
-    "attempt_yield": 0.242,
-    "attempts": 785,
-    "failed_attempts": 595,
+    "attempt_yield": 0.2437,
+    "attempts": 788,
+    "failed_attempts": 596,
     "failures": 373,
-    "median_solve_s": 364,
+    "median_solve_s": 351,
     "p90_solve_s": 1924,
-    "run_success_rate": 0.3375,
-    "runs": 563,
-    "successes": 190,
-    "successes_per_recorded_hour": 1.467,
-    "total_solve_s": 466181
+    "run_success_rate": 0.3398,
+    "runs": 565,
+    "successes": 192,
+    "successes_per_recorded_hour": 1.482,
+    "total_solve_s": 466387
   },
   "queue": {
     "difficulty_counts": {
@@ -8629,12 +8691,40 @@
       "archived": 4747,
       "blocked": 13,
       "flagged": 2,
-      "open": 66,
-      "proved": 189,
+      "open": 64,
+      "proved": 191,
       "translated": 9
     }
   },
   "recent_runs": [
+    {
+      "agent": "codex-light-suzuki",
+      "attempts": 2,
+      "difficulty": 4,
+      "effort": null,
+      "ended": "2026-12-12T12:06:49Z",
+      "goal": "brualdi-ch10-34",
+      "id": "20261212t120648853886z-a267c883",
+      "model": null,
+      "outcome": "proved",
+      "provider": "codex",
+      "solve_s": 71,
+      "solver": "light-suzuki"
+    },
+    {
+      "agent": "codex-light-suzuki",
+      "attempts": 1,
+      "difficulty": 4,
+      "effort": null,
+      "ended": "2026-12-12T12:01:10Z",
+      "goal": "brualdi-ch9-8",
+      "id": "20261212t120110252374z-db95df65",
+      "model": null,
+      "outcome": "proved",
+      "provider": "codex",
+      "solve_s": 135,
+      "solver": "light-suzuki"
+    },
     {
       "agent": "prover",
       "attempts": 8,
@@ -8885,34 +8975,6 @@
       "outcome": "proved",
       "provider": "gemini",
       "solve_s": 22,
-      "solver": "Qwer2077"
-    },
-    {
-      "agent": "agy-qwer2077-01",
-      "attempts": 1,
-      "difficulty": 4,
-      "effort": "high",
-      "ended": "2026-12-07T17:02:03Z",
-      "goal": "putnam-1968-a5",
-      "id": "20261207t170203434320z-2b135775",
-      "model": null,
-      "outcome": "proved",
-      "provider": "gemini",
-      "solve_s": 21,
-      "solver": "Qwer2077"
-    },
-    {
-      "agent": "agy-qwer2077-01",
-      "attempts": 1,
-      "difficulty": 4,
-      "effort": "high",
-      "ended": "2026-12-07T16:59:11Z",
-      "goal": "putnam-1967-a3",
-      "id": "20261207t165911061233z-90838b72",
-      "model": null,
-      "outcome": "proved",
-      "provider": "gemini",
-      "solve_s": 23,
       "solver": "Qwer2077"
     }
   ],

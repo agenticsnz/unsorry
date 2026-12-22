@@ -320,6 +320,28 @@
         "run_id": "20261206t230304249584z-72cfb972",
         "solve_s": 21,
         "verification": "kernel"
+      },
+      {
+        "contributor": "light-suzuki",
+        "ended": "2026-12-12T12:01:10Z",
+        "goal": "brualdi-ch9-8",
+        "model": "codex",
+        "outcome": "proved",
+        "passed": true,
+        "run_id": "20261212t120110252374z-db95df65",
+        "solve_s": 135,
+        "verification": "kernel"
+      },
+      {
+        "contributor": "light-suzuki",
+        "ended": "2026-12-12T12:06:49Z",
+        "goal": "brualdi-ch10-34",
+        "model": "codex",
+        "outcome": "proved",
+        "passed": true,
+        "run_id": "20261212t120648853886z-a267c883",
+        "solve_s": 71,
+        "verification": "kernel"
       }
     ],
     "imo-v1": [
