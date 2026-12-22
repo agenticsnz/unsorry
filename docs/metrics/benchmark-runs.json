@@ -1734,6 +1734,83 @@
         "run_id": "20261210t052647719145z-f4e9ddf5",
         "solve_s": 369,
         "verification": "kernel"
+      },
+      {
+        "contributor": "light-suzuki",
+        "ended": "2026-12-12T11:53:16Z",
+        "goal": "putnam-1964-a6",
+        "model": "codex",
+        "outcome": "proved",
+        "passed": true,
+        "run_id": "20261212t115316267098z-62e7fa5f",
+        "solve_s": 281,
+        "verification": "kernel"
+      },
+      {
+        "contributor": "light-suzuki",
+        "ended": "2026-12-12T11:59:22Z",
+        "goal": "putnam-1963-b6",
+        "model": "codex",
+        "outcome": "proved",
+        "passed": true,
+        "run_id": "20261212t115922227579z-d438ae32",
+        "solve_s": 107,
+        "verification": "kernel"
+      },
+      {
+        "contributor": "light-suzuki",
+        "ended": "2026-12-12T12:00:12Z",
+        "goal": "putnam-1967-b3",
+        "model": "codex",
+        "outcome": "proved",
+        "passed": true,
+        "run_id": "20261212t120011906312z-3317418c",
+        "solve_s": 111,
+        "verification": "kernel"
+      },
+      {
+        "contributor": "light-suzuki",
+        "ended": "2026-12-12T12:04:45Z",
+        "goal": "putnam-1968-b4",
+        "model": "codex",
+        "outcome": "proved",
+        "passed": true,
+        "run_id": "20261212t120445224716z-ff69dd1d",
+        "solve_s": 72,
+        "verification": "kernel"
+      },
+      {
+        "contributor": "light-suzuki",
+        "ended": "2026-12-12T12:08:31Z",
+        "goal": "putnam-1967-a4",
+        "model": "codex",
+        "outcome": "proved",
+        "passed": true,
+        "run_id": "20261212t120831195123z-0a0c5b28",
+        "solve_s": 68,
+        "verification": "kernel"
+      },
+      {
+        "contributor": "light-suzuki",
+        "ended": "2026-12-12T12:37:40Z",
+        "goal": "putnam-1970-b1",
+        "model": "codex",
+        "outcome": "proved",
+        "passed": true,
+        "run_id": "20261212t123740102400z-4828612a",
+        "solve_s": 76,
+        "verification": "kernel"
+      },
+      {
+        "contributor": "light-suzuki",
+        "ended": "2026-12-12T12:40:14Z",
+        "goal": "putnam-1969-a4",
+        "model": "codex",
+        "outcome": "proved",
+        "passed": true,
+        "run_id": "20261212t124014615437z-10e661db",
+        "solve_s": 145,
+        "verification": "kernel"
       }
     ]
   }
