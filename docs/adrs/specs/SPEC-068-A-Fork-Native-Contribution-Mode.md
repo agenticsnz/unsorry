@@ -124,6 +124,11 @@ This workflow is the only **new upstream** surface; it is CODEOWNERS-owned
 > benchmark-suite proof's module and index entry
 > (`targets/<suite>/_verify/library/{Unsorry/<X>.lean,index/<sha>.aisp}`) are proof paths too;
 > the rest of `targets/` stays inadmissible. Paths with a `..` segment are never admissible.
+>
+> **Amended by [ADR-120](../ADR-120-Fork-Enabler-Merges-Green-PRs-One-At-A-Time.md):** the
+> enabler takes one PR at a time, squash-merging it when the required gates are already green
+> and arming auto-merge otherwise; it also runs on each `gate-a` completion
+> ([SPEC-120-A](SPEC-120-A-Fork-Enabler-Merges-Green-PRs-One-At-A-Time.md)).
 
 ## 7. Solver credit
 
