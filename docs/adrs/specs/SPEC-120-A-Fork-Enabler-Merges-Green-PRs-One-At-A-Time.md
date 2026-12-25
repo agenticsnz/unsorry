@@ -1,6 +1,6 @@
 # SPEC-120-A: The Fork Enabler Merges Green PRs One At A Time
 
-Implements: [ADR-120](../ADR-120-Fork-Enabler-Merges-Green-PRs-One-At-A-Time.md) · Status: Proposed · Updated: 2026-12-07
+Implements: [ADR-120](../ADR-120-Fork-Enabler-Merges-Green-PRs-One-At-A-Time.md) · Status: Proposed · Updated: 2026-12-25
 
 ## Behaviour
 
@@ -27,7 +27,9 @@ moves on to the next PR. A failure to list PRs exits 1.
 ## Admissibility
 
 SPEC-068-A §6 as amended by [SPEC-119-A](SPEC-119-A-Fork-Enabler-Arms-Benchmark-Suite-Proof-Paths.md),
-and also: not a draft, and no file with change type `RENAMED`.
+and also: not a draft, and no file with change type `RENAMED`. A PR that marks its goal
+proved in `benchmark-goals/` follows
+[SPEC-121-A](SPEC-121-A-Fork-Enabler-Accepts-Goal-Proved-Updates.md).
 
 ## Workflow
 
