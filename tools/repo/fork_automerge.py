@@ -8,7 +8,8 @@ is a `prove(<goal>):` title (ADR-026), whose diff touches **only** the proof
 allow-paths (`library/`, `goals/`, `proof-runs/`, `backlog/`, and a benchmark
 suite's `targets/<suite>/_verify/library/{Unsorry/<X>.lean,index/<sha>.aisp}` per
 ADR-119 — never the gates, harness, workflows, or a suite's pin), and that does
-not already have auto-merge armed.
+not already have auto-merge armed. It may also mark its own goal proved in
+`benchmark-goals/<goal>.aisp`, if that is the only change to the file (ADR-121).
 
 It then acts on one PR at a time (ADR-120):
 
@@ -76,6 +77,18 @@ SUITE_PROOF_RE = re.compile(
     r"(?:Unsorry/[A-Za-z0-9_]+\.lean|index/[0-9a-f]{64}\.aisp)$"
 )
 
+#: ADR-121: a benchmark obligation still parked in `benchmark-goals/` (ADR-110) has
+#: its goal record there, and a proof marks it proved. The path alone is not
+#: enough to admit it: `goal_record_ok` reads the change itself.
+GOAL_RECORD_RE = re.compile(r"^benchmark-goals/([a-z0-9][a-z0-9-]*)\.aisp$")
+SUITE_INDEX_RE = re.compile(
+    r"^targets/[A-Za-z0-9][A-Za-z0-9._-]*/_verify/library/index/([0-9a-f]{64})\.aisp$"
+)
+#: The fields a proof changes in its goal record: open, unproved -> proved by <sha>.
+_OPEN_RE = re.compile(r"^  status≜open$", re.M)
+_NO_SHA_RE = re.compile(r"^  sha≜∅$", re.M)
+_AFF_RE = re.compile(r"^  aff≜(-?[0-9]+)$", re.M)
+
 
 def _paths(pr: dict) -> list[str]:
     """The changed file paths of a PR (gh returns files as {path, additions, …})."""
@@ -102,8 +115,27 @@ def within_allow(paths: list[str], allow_prefixes=ALLOW_PREFIXES) -> bool:
     return bool(paths) and all(_allowed(p, allow_prefixes) for p in paths)
 
 
+def goal_record(pr: dict) -> str | None:
+    """The `benchmark-goals/` record this PR modifies for its OWN goal, if any.
+
+    Only the record of the goal named in the title counts, and only as a
+    modification; any other `benchmark-goals/` path stays outside the allow-list.
+    """
+    title = re.match(r"^prove\(([^)]+)\):", pr.get("title", ""))
+    for entry in pr.get("files") or []:
+        if not isinstance(entry, dict) or entry.get("changeType") != "MODIFIED":
+            continue
+        match = GOAL_RECORD_RE.match(entry.get("path") or "")
+        if match and title and match.group(1) == title.group(1):
+            return entry["path"]
+    return None
+
+
 def is_admissible(pr: dict, allow_prefixes=ALLOW_PREFIXES) -> bool:
-    """Whether the upstream may arm auto-merge on this fork PR (SPEC-068-A §6)."""
+    """Whether the upstream may land this fork PR, judged by its paths (SPEC-068-A §6).
+
+    A PR that also changes its goal record needs `goal_record_ok` as well (ADR-121).
+    """
     if not pr.get("isCrossRepository"):
         return False  # only fork PRs need the upstream to arm them
     if pr.get("isDraft"):
@@ -115,7 +147,8 @@ def is_admissible(pr: dict, allow_prefixes=ALLOW_PREFIXES) -> bool:
         return False  # only prove PRs (ADR-026); never docs/chore/sourcing
     if pr.get("autoMergeRequest"):
         return False  # already armed
-    return within_allow(_paths(pr), allow_prefixes)
+    record = goal_record(pr)
+    return within_allow([p for p in _paths(pr) if p != record], allow_prefixes)
 
 
 def select(prs: list[dict], allow_prefixes=ALLOW_PREFIXES, limit: int | None = None) -> list[int]:
@@ -163,6 +196,52 @@ def _gh(args: list[str]) -> subprocess.CompletedProcess:
     return subprocess.run(["gh", *args], capture_output=True, text=True, check=False)
 
 
+def marked_proved(record: str, sha: str) -> str | None:
+    """`record` as a proof with lemma `sha` leaves it, or None if it is not open."""
+    aff = _AFF_RE.findall(record)
+    if len(aff) != 1 or len(_OPEN_RE.findall(record)) != 1 \
+            or len(_NO_SHA_RE.findall(record)) != 1:
+        return None
+    record = _OPEN_RE.sub("  status≜proved", record)
+    record = _NO_SHA_RE.sub(f"  sha≜{sha}", record)
+    return _AFF_RE.sub(f"  aff≜{int(aff[0]) + 1}", record)
+
+
+def _read_file(repo: str, path: str, ref: str | None, run) -> str | None:
+    """A file at commit `ref` (default branch if None), or None if unreadable."""
+    query = f"?ref={ref}" if ref else ""
+    proc = run(["api", "-H", "Accept: application/vnd.github.raw+json",
+                f"repos/{repo}/contents/{path}{query}"])
+    return proc.stdout if proc.returncode == 0 else None
+
+
+def goal_record_ok(repo: str, pr: dict, run=_gh) -> bool:
+    """Whether the PR's goal-record change, if it has one, only marks it proved.
+
+    Neither required gate reads `benchmark-goals/`, so this does (ADR-121): the
+    record at the pinned head must equal the one on the default branch with its
+    status, sha and aff moved on, and the sha must be the PR's own suite index
+    entry for the same goal. Anything unreadable or different fails closed.
+    """
+    path = goal_record(pr)
+    if path is None:
+        return True
+    entries = [(p, m.group(1)) for p in _paths(pr) if (m := SUITE_INDEX_RE.match(p))]
+    if len(entries) != 1:
+        return False
+    index_path, sha = entries[0]
+    head = pr["headRefOid"]
+    index = _read_file(repo, index_path, head, run)
+    goal = GOAL_RECORD_RE.match(path).group(1)
+    if index is None or f"⟦Ω:Lemma⟧{{sha≜{sha}; goal≜{goal};" not in index:
+        return False
+    before = _read_file(repo, path, None, run)
+    after = _read_file(repo, path, head, run)
+    if before is None or after is None:
+        return False
+    return after == marked_proved(before, sha)
+
+
 def land(repo: str, number: int, sha: str, action: str,
          run=_gh, sleep=time.sleep) -> bool:
     """Squash-merge (or arm) one PR at exactly `sha`. Never bypasses protection."""
@@ -202,6 +281,10 @@ def run_enabler(repo: str, limit: int, apply: bool,
         pr = json.loads(viewed.stdout)
         action = plan_action(pr)
         if action is None:
+            continue
+        if not goal_record_ok(repo, pr, run=run):
+            print(f"::warning::skipping #{number}: its benchmark-goals change is "
+                  "not a plain open -> proved update; merge it by hand")
             continue
         acted += 1
         if not apply:

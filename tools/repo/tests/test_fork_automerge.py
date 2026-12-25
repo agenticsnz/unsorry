@@ -212,12 +212,14 @@ def test_plan_leaves_unactionable_prs_alone():
 class FakeGh:
     """Test double for the `gh` CLI: records calls, replays queued results."""
 
-    def __init__(self, views=(), merge_errors=None, listed=None, list_error=None):
+    def __init__(self, views=(), merge_errors=None, listed=None, list_error=None,
+                 contents=None):
         self.views = {v["number"]: v for v in views}
         self.listed = listed if listed is not None else list(self.views.values())
         self.merge_errors = {k: list(v) for k, v in (merge_errors or {}).items()}
         self.list_error = list_error
         self.merges = []
+        self.contents = contents or {}   # {(path, ref or None): text}
 
     def __call__(self, args):
         def done(code=0, out="", err=""):
@@ -227,6 +229,10 @@ class FakeGh:
             if self.list_error:
                 return done(1, err=self.list_error)
             return done(out=json.dumps(self.listed))
+        if args[0] == "api":
+            path, _, ref = args[-1].partition("/contents/")[2].partition("?ref=")
+            text = self.contents.get((path, ref or None))
+            return done(1, err="HTTP 404") if text is None else done(out=text)
         number = int(args[2])
         if args[:2] == ["pr", "view"]:
             return done(out=json.dumps(self.views[number]))
@@ -329,3 +335,124 @@ def test_cli_defaults_to_dry_run(monkeypatch):
     assert seen == {"repo": "o/r", "limit": 20, "apply": False}
     assert fa.main(["--repo", "o/r", "--apply", "--limit", "3"]) == 0
     assert seen == {"repo": "o/r", "limit": 3, "apply": True}
+
+
+# --- ADR-121: a proof may mark its own benchmark goal proved ------------------
+
+RECORD = "benchmark-goals/apmo-1991-p2.aisp"
+MODULE = "targets/combibench-v1/_verify/library/Unsorry/Apmo1991P2.lean"
+INDEX = f"targets/combibench-v1/_verify/library/index/{SHA}.aisp"
+
+OPEN_RECORD = """\
+𝔸5.1.goal.apmo-1991-p2@2026-06-24
+γ≔unsorry.goal
+⟦Ω:Goal⟧{
+  id≜apmo-1991-p2
+  phase≜prove
+  status≜open
+  difficulty≜4
+}
+⟦Λ:Artifact⟧{
+  lean≜benchmark-goals/apmo-1991-p2.lean
+  sha≜∅
+  aff≜-20
+}
+"""
+PROVED_RECORD = (OPEN_RECORD.replace("status≜open", "status≜proved")
+                 .replace("sha≜∅", f"sha≜{SHA}").replace("aff≜-20", "aff≜-19"))
+INDEX_ENTRY = (f"γ≔unsorry.lemma.index\n⟦Ω:Lemma⟧{{sha≜{SHA}; "
+               "goal≜apmo-1991-p2; name≜apmo_1991_p2}\n")
+
+
+def _goal_pr(record=RECORD, change="MODIFIED", title="prove(apmo-1991-p2): x",
+             files=None, **over):
+    """The shape of #7412: a proof plus its goal record."""
+    files = files or [
+        {"path": record, "changeType": change},
+        {"path": MODULE, "changeType": "ADDED"},
+        {"path": INDEX, "changeType": "ADDED"},
+    ]
+    return _view(number=7412, title=title, files=files, changedFiles=len(files), **over)
+
+
+def _goal_gh(pr, before=OPEN_RECORD, after=PROVED_RECORD, index=INDEX_ENTRY):
+    return FakeGh([pr], contents={
+        (RECORD, None): before, (RECORD, SHA_HEAD): after, (INDEX, SHA_HEAD): index})
+
+
+def test_goal_marked_proved_is_merged():
+    gh = _goal_gh(_goal_pr())
+    assert _run(gh)[0] == 0
+    assert [call[2] for call in gh.merges] == ["7412"]
+
+
+def test_goal_marked_proved_is_armed_while_gates_run():
+    gh = _goal_gh(_goal_pr(checks=()))
+    _run(gh)
+    assert len(gh.merges) == 1 and "--auto" in gh.merges[0]
+
+
+def test_other_benchmark_goals_paths_excluded():
+    for over in (
+        {"record": "benchmark-goals/apmo-1991-p2.lean"},       # the statement
+        {"record": "benchmark-goals/apmo-1993-p5.aisp"},       # another goal
+        {"record": "benchmark-goals/sub/apmo-1991-p2.aisp"},
+        {"change": "ADDED"},
+        {"change": "DELETED"},
+        {"change": None},
+        {"title": "prove(apmo-1993-p5): x"},
+    ):
+        assert not fa.is_admissible(_goal_pr(**over)), over
+
+
+def test_statement_change_alongside_the_record_excluded():
+    files = _goal_pr()["files"] + [
+        {"path": "benchmark-goals/apmo-1991-p2.lean", "changeType": "MODIFIED"}]
+    assert not fa.is_admissible(_goal_pr(files=files))
+
+
+def test_any_other_record_edit_is_not_merged(capsys):
+    other = "e" * 64
+    for after in (
+        PROVED_RECORD.replace("difficulty≜4", "difficulty≜9"),
+        PROVED_RECORD.replace("lean≜benchmark-goals/apmo-1991-p2", "lean≜goals/easy"),
+        PROVED_RECORD.replace("aff≜-19", "aff≜999"),
+        PROVED_RECORD.replace(SHA, other),
+        PROVED_RECORD.replace("status≜proved", "status≜open"),
+        PROVED_RECORD + "extra≜1\n",
+        OPEN_RECORD,
+        None,                                                  # unreadable
+    ):
+        gh = _goal_gh(_goal_pr(), after=after)
+        assert _run(gh)[0] == 0
+        assert gh.merges == [], after
+        assert "::warning::skipping #7412" in capsys.readouterr().out
+
+
+def test_record_that_is_not_open_on_main_is_not_merged():
+    for before in (PROVED_RECORD, OPEN_RECORD.replace("open", "refuted"), None):
+        gh = _goal_gh(_goal_pr(), before=before)
+        _run(gh)
+        assert gh.merges == [], before
+
+
+def test_record_needs_exactly_one_matching_index_entry():
+    for index in (INDEX_ENTRY.replace("goal≜apmo-1991-p2;", "goal≜apmo-1991-p20;"), None):
+        gh = _goal_gh(_goal_pr(), index=index)
+        _run(gh)
+        assert gh.merges == [], index
+    base = _goal_pr()["files"]
+    second = {"path": INDEX.replace(SHA, "e" * 64), "changeType": "ADDED"}
+    for files in (base[:2], base + [second]):
+        gh = _goal_gh(_goal_pr(files=files))
+        _run(gh)
+        assert gh.merges == []
+
+
+def test_skipped_record_does_not_use_a_limit_slot():
+    gh = _goal_gh(_goal_pr(), after=OPEN_RECORD)
+    later = _view(number=7413)
+    gh.views[7413] = later
+    gh.listed.append(later)
+    _run(gh, limit=1)
+    assert [call[2] for call in gh.merges] == ["7413"]
