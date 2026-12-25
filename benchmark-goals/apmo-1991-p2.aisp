@@ -3,7 +3,7 @@
 ⟦Ω:Goal⟧{
   id≜apmo-1991-p2
   phase≜prove
-  status≜open
+  status≜proved
   difficulty≜4
 }
 ⟦Σ:Source⟧{
@@ -14,7 +14,7 @@
 }
 ⟦Λ:Artifact⟧{
   lean≜benchmark-goals/apmo-1991-p2.lean
-  sha≜∅
-  aff≜-20
+  sha≜ffb41d3adb9038c971d5ab39e381a1516182e981badccf5bed5ef43828f53f6f
+  aff≜-19
 }
 ⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩
