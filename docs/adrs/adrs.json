@@ -1,6 +1,6 @@
 {
   "generated_by": "python3 -m tools.adr_index --write",
-  "count": 120,
+  "count": 121,
   "adrs": [
     {
       "id": "ADR-001",
@@ -961,6 +961,14 @@
       "status": "Proposed",
       "date": "2026-12-07",
       "file": "ADR-120-Fork-Enabler-Merges-Green-PRs-One-At-A-Time.md"
+    },
+    {
+      "id": "ADR-121",
+      "number": 121,
+      "title": "The Fork Enabler Accepts Goal-Proved Updates In benchmark-goals",
+      "status": "Proposed",
+      "date": "2026-12-25",
+      "file": "ADR-121-Fork-Enabler-Accepts-Goal-Proved-Updates.md"
     }
   ]
 }

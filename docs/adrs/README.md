@@ -2,7 +2,7 @@
 
 # Architecture Decision Records
 
-Index of the 120 ADRs in this directory, generated from the `ADR-*.md` headers and kept in sync by the `adr-index` workflow. See [ADR-001](ADR-001-Adopt-Development-Protocols.md) and [the development protocols](../protocols.md) for the WH(Y) format and process.
+Index of the 121 ADRs in this directory, generated from the `ADR-*.md` headers and kept in sync by the `adr-index` workflow. See [ADR-001](ADR-001-Adopt-Development-Protocols.md) and [the development protocols](../protocols.md) for the WH(Y) format and process.
 
 | ADR | Title | Status | Date |
 |-----|-------|--------|------|
@@ -126,3 +126,4 @@ Index of the 120 ADRs in this directory, generated from the `ADR-*.md` headers a
 | [ADR-118](ADR-118-Check-In-Failure-Is-Not-Goal-Evidence.md) | A Check-In Failure Is Not Evidence About the Goal | Accepted | 2026-07-29 |
 | [ADR-119](ADR-119-Fork-Enabler-Arms-Benchmark-Suite-Proof-Paths.md) | The Fork Auto-Merge Enabler Arms Benchmark-Suite Proof Paths | Proposed | 2026-12-03 |
 | [ADR-120](ADR-120-Fork-Enabler-Merges-Green-PRs-One-At-A-Time.md) | The Fork Enabler Merges Green PRs One At A Time | Proposed | 2026-12-07 |
+| [ADR-121](ADR-121-Fork-Enabler-Accepts-Goal-Proved-Updates.md) | The Fork Enabler Accepts Goal-Proved Updates In benchmark-goals | Proposed | 2026-12-25 |
