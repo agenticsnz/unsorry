@@ -3,7 +3,7 @@
 ⟦Ω:Goal⟧{
   id≜induction-divisibility-3div2tooddnp1
   phase≜prove
-  status≜open
+  status≜proved
   difficulty≜4
 }
 ⟦Σ:Source⟧{
@@ -14,7 +14,7 @@
 }
 ⟦Λ:Artifact⟧{
   lean≜benchmark-goals/induction-divisibility-3div2tooddnp1.lean
-  sha≜∅
-  aff≜-20
+  sha≜8decca79b44f7895f49edd6fb675cfc73a0f6c06570a5521055f64af779f9b41
+  aff≜-19
 }
 ⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩
