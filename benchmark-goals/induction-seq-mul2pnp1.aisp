@@ -3,7 +3,7 @@
 ⟦Ω:Goal⟧{
   id≜induction-seq-mul2pnp1
   phase≜prove
-  status≜open
+  status≜proved
   difficulty≜4
 }
 ⟦Σ:Source⟧{
@@ -14,7 +14,7 @@
 }
 ⟦Λ:Artifact⟧{
   lean≜benchmark-goals/induction-seq-mul2pnp1.lean
-  sha≜∅
-  aff≜-20
+  sha≜e3b4e2893feda02f468469cb9a376076bee3536781b22ebd2334554cc750dc62
+  aff≜-19
 }
 ⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩
