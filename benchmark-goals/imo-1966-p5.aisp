@@ -3,7 +3,7 @@
 ⟦Ω:Goal⟧{
   id≜imo-1966-p5
   phase≜prove
-  status≜open
+  status≜proved
   difficulty≜4
 }
 ⟦Σ:Source⟧{
@@ -14,7 +14,7 @@
 }
 ⟦Λ:Artifact⟧{
   lean≜benchmark-goals/imo-1966-p5.lean
-  sha≜∅
-  aff≜-20
+  sha≜23a0425c1f4c83fadbf36140c40bd27d43cba3344f3a3fe4a5c9a6663845dd4c
+  aff≜-19
 }
 ⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩
