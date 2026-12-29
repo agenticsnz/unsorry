@@ -3,7 +3,7 @@
 ⟦Ω:Goal⟧{
   id≜induction-divisibility-9div10tonm1
   phase≜prove
-  status≜open
+  status≜proved
   difficulty≜4
 }
 ⟦Σ:Source⟧{
@@ -14,7 +14,7 @@
 }
 ⟦Λ:Artifact⟧{
   lean≜benchmark-goals/induction-divisibility-9div10tonm1.lean
-  sha≜∅
-  aff≜-20
+  sha≜6dfdc51ebcb7d66ef0b61379aff934e5412146e1470edf31cbda467ada5f601f
+  aff≜-19
 }
 ⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩
