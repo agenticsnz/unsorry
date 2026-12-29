@@ -3,7 +3,7 @@
 ⟦Ω:Goal⟧{
   id≜induction-ineq-nsqlefactn
   phase≜prove
-  status≜open
+  status≜proved
   difficulty≜4
 }
 ⟦Σ:Source⟧{
@@ -14,7 +14,7 @@
 }
 ⟦Λ:Artifact⟧{
   lean≜benchmark-goals/induction-ineq-nsqlefactn.lean
-  sha≜∅
-  aff≜-20
+  sha≜3b97e7a4bde88194284d9cf42b0ddadec5437ec9171d4e5f19c7900c6ee0c717
+  aff≜-19
 }
 ⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩
