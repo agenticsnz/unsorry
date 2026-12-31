@@ -140,6 +140,12 @@ def generate(tree: Path) -> int:
         # module, so this adds no tampering surface.
         imports = "".join(f"{i}\n" for i in import_lines(text))
         opens = "".join(f"{o}\n" for o in open_lines(text))
+        # Native benchmark modules can declare the theorem and its companion
+        # definitions in Unsorry (e.g. red_points in #7412). Lean also resolves
+        # root declarations from there. Keep legacy binding modules unchanged.
+        native = goal_lean.parent.name == "benchmark-goals"
+        scope = "namespace Unsorry\n" if native else ""
+        end_scope = "end Unsorry\n" if native else ""
         # linter.unusedVariables is suppressed because the obligation restates
         # the goal's binders verbatim: a named hypothesis binder following an
         # implicit binder (e.g. `∀ {n : ℕ} (hn : 1 < n), …`) is eta-expanded
@@ -150,9 +156,10 @@ def generate(tree: Path) -> int:
         binding_path.write_text(
             f"{imports}"
             f"import {module}\n\n"
-            f"{opens}"
+            f"{opens}{scope}"
             f"set_option linter.unusedVariables false in\n"
-            f"theorem {name}_binding_check : {ftype} := {name}\n",
+            f"theorem {name}_binding_check : {ftype} := {name}\n"
+            f"{end_scope}",
             encoding="utf-8",
         )
         print(f"generated {binding_path.relative_to(tree)} ({module}) : {ftype}")

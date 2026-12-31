@@ -133,6 +133,11 @@ def foralltype(lean_text: str) -> str:
             break
     if split == -1:
         raise ValueError("goal theorem signature has no top-level ':'")
-    binders = re.sub(r"\s+", " ", sig[:split]).strip()
-    prop = re.sub(r"\s+", " ", sig[split + 1:]).strip()
+    # A let body can start on the next line without a semicolon. Collapsing
+    # that newline would parse the body as arguments to the let value.
+    binders = sig[:split].strip()
+    prop = sig[split + 1:].strip()
+    if ":=" not in sig:
+        binders = re.sub(r"\s+", " ", binders)
+        prop = re.sub(r"\s+", " ", prop)
     return f"∀ {binders}, {prop}" if binders else prop

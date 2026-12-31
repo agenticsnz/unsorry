@@ -121,6 +121,25 @@ def test_suite_binding_rejects_ambiguous_statement(tmp_path):
     assert generate(tmp_path) == 1
 
 
+def test_native_binding_can_reference_the_unsorry_namespace(tmp_path):
+    # apmo-1991-p2 (#7412) exports both the theorem and its companion
+    # definition from Unsorry. Other benchmark proofs use the root namespace.
+    lib = _make_proved_at_suite(tmp_path, "bench-goal", "theorem bench_goal : True")
+    (tmp_path / "goals").rename(tmp_path / "benchmark-goals")
+    companion = "def successor (n : Nat) := n + 1\n"
+    decl = "theorem bench_goal (n : Nat) : successor n = n + 1 := "
+    (tmp_path / "benchmark-goals" / "bench-goal.lean").write_text(
+        companion + decl + "by sorry\n", encoding="utf-8"
+    )
+    (lib / "Unsorry" / "BenchGoal.lean").write_text(
+        "namespace Unsorry\n" + companion + decl + "rfl\nend Unsorry\n", encoding="utf-8"
+    )
+    assert generate(tmp_path) == 0
+    binding = (lib / "Unsorry" / "BenchGoalBinding.lean").read_text(encoding="utf-8")
+    assert "namespace Unsorry\n" in binding
+    assert "successor n = n + 1 := bench_goal\nend Unsorry\n" in binding
+
+
 def test_suite_index_without_statement_is_not_a_legacy_repo_entry(tmp_path):
     _make_proved_at_suite(tmp_path, "bench-goal", "theorem bench_goal : True")
     (tmp_path / "goals" / "bench-goal.lean").unlink()
@@ -285,6 +304,12 @@ def test_foralltype_keeps_assignments_inside_the_statement():
     )
     assert foralltype(decl) == "∀ (h : let x := 1; x = 1), let y := id (α := Nat) 2; y = 2"
     assert foralltype("theorem t : True := by have h := trivial; exact h") == "True"
+
+
+def test_foralltype_preserves_layout_of_let_body():
+    # putnam-1987-b4 separates the let value and body by a newline.
+    decl = "theorem t (n : Nat) :\n    let x := n\n    x = n := by\n  sorry\n"
+    assert "let x := n\n    x = n" in foralltype(decl)
 
 
 def test_foralltype_implicit_and_instance_binders():
