@@ -3,7 +3,7 @@
 ⟦Ω:Goal⟧{
   id≜numbertheory-xsqpysqintdenomeq
   phase≜prove
-  status≜open
+  status≜proved
   difficulty≜4
 }
 ⟦Σ:Source⟧{
@@ -14,7 +14,7 @@
 }
 ⟦Λ:Artifact⟧{
   lean≜benchmark-goals/numbertheory-xsqpysqintdenomeq.lean
-  sha≜∅
-  aff≜-20
+  sha≜d80cd055b739067a34a79bba3255b66e97651c5aafdf73a64d39f763fb5ae403
+  aff≜-19
 }
 ⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩
