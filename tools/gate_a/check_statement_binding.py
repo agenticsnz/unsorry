@@ -12,9 +12,10 @@ suite pin (ADR-099/ADR-116):
     set_option linter.unusedVariables false in
     theorem <name>_binding_check : <∀-type of goals/<g>.lean> := <name>
 
-The asserted type is the goal's own statement (`tools.lean_sig.foralltype`);
-the proof term is the merged theorem. Gate A's `lake build UnsorryLibrary
---wfail` then builds these — and the obligation type-checks **iff** the proved
+The asserted type comes from the original statement in `goals/` or
+`benchmark-goals/` via `tools.lean_sig.foralltype`. The proof term is the
+merged theorem. Gate A builds each binding at the owning package's pin
+with `--wfail`. The obligation type-checks **iff** the proved
 theorem's type is definitionally equal to (or more general than) the goal's. A
 vacuous or weakened restatement under the goal's name — the #64 class — fails
 to inhabit the goal type, so the binding build fails and Gate A goes red.
@@ -32,7 +33,9 @@ import re
 import sys
 from pathlib import Path
 
-from tools.lean_sig import camel_name, foralltype, import_lines, open_lines, theorem_name
+from tools.lean_sig import (
+    camel_name, foralltype, goal_statement_path, import_lines, open_lines, theorem_name,
+)
 
 _GOAL_RE = re.compile(r"goal≜([A-Za-z0-9][A-Za-z0-9-]*)")
 _STATUS_RE = re.compile(r"status≜([A-Za-z0-9-]+)")
@@ -96,8 +99,7 @@ def proved_goals(tree: Path):
                 yield m.group(1), library
 
 
-def goal_status(tree: Path, goal: str) -> str | None:
-    path = tree / "goals" / f"{goal}.aisp"
+def goal_status(path: Path) -> str | None:
     if not path.is_file():
         return None
     m = _STATUS_RE.search(path.read_text(encoding="utf-8"))
@@ -108,20 +110,16 @@ def generate(tree: Path) -> int:
     errors = 0
     for goal, library in proved_goals(tree):
         unsorry_dir = library / "Unsorry"
-        if goal_status(tree, goal) == "archived":
-            print(f"skipped {goal}: archived proof package owns the binding")
-            continue
-        goal_lean = tree / "goals" / f"{goal}.lean"
-        if not goal_lean.is_file():
-            # No Lean goal statement to bind against — a translate-phase or
-            # grandfathered manually-proved lemma (e.g. the first lemma, in
-            # Basic.lean). Skipped, not failed: there is no goal type to assert.
-            # The prove cycle always emits goals/<g>.lean, so every swarm-proved
-            # goal IS bound; this only spares pre-binding manual entries.
-            print(f"skipped {goal}: no goal statement (translate/grandfathered)")
-            continue
-        text = goal_lean.read_text(encoding="utf-8")
         try:
+            suite = library != tree / "library"
+            goal_lean = goal_statement_path(tree, goal, suite=suite)
+            if goal_lean is None:
+                print(f"skipped {goal}: no goal statement (translate/grandfathered)")
+                continue
+            if not suite and goal_status(goal_lean.with_suffix(".aisp")) == "archived":
+                print(f"skipped {goal}: archived proof package owns the binding")
+                continue
+            text = goal_lean.read_text(encoding="utf-8")
             name = theorem_name(text)
             ftype = foralltype(text)
         except ValueError as exc:

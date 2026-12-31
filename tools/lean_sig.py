@@ -1,7 +1,7 @@
 """Lean goal-statement parsing, shared by the agent loop (`swarm/agent.sh`)
 and the Gate A statement-binding check (`tools/gate_a`).
 
-A prove goal is `goals/<id>.lean` = an optional `import`, then
+A prove goal under goals/ or benchmark-goals/ has an optional preamble, then
 `theorem <name> <signature> := by sorry`. These helpers extract the parts the
 swarm needs: the content-addressed statement, the theorem name, the CamelCase
 module name, and — for the ADR-011 binding obligation — the goal's type as a
@@ -12,6 +12,27 @@ from __future__ import annotations
 
 import hashlib
 import re
+from pathlib import Path
+
+
+GOAL_DIRS = ("goals", "benchmark-goals")
+
+
+def goal_statement_path(root: Path, goal: str, *, suite: bool) -> Path | None:
+    """Resolve an indexed statement from the tree root, regardless of proof pin.
+
+    Older suite goals and sub-lemmas remain in goals/. ADR-110 puts newly
+    imported statements in benchmark-goals/. An index names a goal by id,
+    so a second file must never silently take precedence over the first.
+    """
+    candidates = (root / directory / f"{goal}.lean" for directory in GOAL_DIRS)
+    matches = [path for path in candidates if path.is_file()]
+    if len(matches) > 1:
+        raise ValueError(f"ambiguous statement for {goal} in goals/ and benchmark-goals/")
+    # Only the repo library predates statement binding (e.g. Basic.lean).
+    if not matches and suite:
+        raise ValueError(f"suite proof for {goal} has no goal statement")
+    return matches[0] if matches else None
 
 
 def camel_name(goal: str) -> str:
@@ -92,7 +113,11 @@ def foralltype(lean_text: str) -> str:
     if match is None:
         raise ValueError("goal .lean has no named theorem/lemma")
     decl = body[match.end():]
-    cut = decl.find(":=")
+    # Native goals may use := inside a binder, let or named argument. For
+    # goal stubs the terminal proof marker identifies the whole signature.
+    # Keep the historical statement_sha format used by registered skeletons.
+    stub = re.search(r":=\s*(?:by\s+)?sorry\s*\Z", decl)
+    cut = stub.start() if stub else decl.find(":=")
     if cut == -1:
         raise ValueError("goal .lean theorem has no ':=' proof separator")
     sig = decl[:cut]

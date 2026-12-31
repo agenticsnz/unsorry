@@ -98,6 +98,43 @@ def test_suite_binding_asserts_the_goal_type_not_the_modules(tmp_path):
     assert foralltype("theorem weak_goal (a b : Nat) : a + b = b + a := by sorry") in text
 
 
+def test_suite_binding_uses_native_pin_goal(tmp_path):
+    # ADR-110: the statement is kept out of the repo-pin goals build.
+    lib = _make_proved_at_suite(tmp_path, "bench-goal", "theorem bench_goal : True")
+    goals = tmp_path / "benchmark-goals"
+    (tmp_path / "goals").rename(goals)
+    (goals / "bench-goal.lean").write_text(
+        "import Mathlib\nopen Nat\ntheorem bench_goal (n : ℕ) : n < succ n := by sorry\n",
+        encoding="utf-8",
+    )
+    assert generate(tmp_path) == 0
+    binding = (lib / "Unsorry" / "BenchGoalBinding.lean").read_text(encoding="utf-8")
+    assert binding.startswith("import Mathlib\nimport Unsorry.BenchGoal\n\nopen Nat\n")
+    assert "bench_goal_binding_check : ∀ (n : ℕ), n < succ n := bench_goal" in binding
+
+
+def test_suite_binding_rejects_ambiguous_statement(tmp_path):
+    _make_proved_at_suite(tmp_path, "bench-goal", "theorem bench_goal : True")
+    goals = tmp_path / "benchmark-goals"
+    goals.mkdir()
+    (goals / "bench-goal.lean").write_text("theorem bench_goal : False := by sorry\n")
+    assert generate(tmp_path) == 1
+
+
+def test_suite_index_without_statement_is_not_a_legacy_repo_entry(tmp_path):
+    _make_proved_at_suite(tmp_path, "bench-goal", "theorem bench_goal : True")
+    (tmp_path / "goals" / "bench-goal.lean").unlink()
+    assert generate(tmp_path) == 1
+
+
+def test_suite_binding_is_not_skipped_by_an_archive_status(tmp_path):
+    # ADR-041 retirement only applies to the repo library.
+    lib = _make_proved_at_suite(tmp_path, "bench-goal", "theorem bench_goal : True",
+                                status="archived")
+    assert generate(tmp_path) == 0
+    assert (lib / "Unsorry" / "BenchGoalBinding.lean").is_file()
+
+
 def test_clean_removes_suite_bindings_too(tmp_path):
     lib = _make_proved_at_suite(
         tmp_path, "bench-goal",
@@ -237,6 +274,17 @@ def test_clean_removes_only_bindings(tmp_path):
 
 def test_foralltype_no_binders():
     assert foralltype("theorem t : 1 = 1 := rfl") == "1 = 1"
+
+
+def test_foralltype_keeps_assignments_inside_the_statement():
+    # Native goals include local definitions (Putnam 1989 A6 and 2001 A5)
+    # and named arguments (hackmath-5).
+    decl = (
+        "theorem t (h : let x := 1; x = 1) : "
+        "let y := id (α := Nat) 2; y = 2 := by\n  sorry\n"
+    )
+    assert foralltype(decl) == "∀ (h : let x := 1; x = 1), let y := id (α := Nat) 2; y = 2"
+    assert foralltype("theorem t : True := by have h := trivial; exact h") == "True"
 
 
 def test_foralltype_implicit_and_instance_binders():
