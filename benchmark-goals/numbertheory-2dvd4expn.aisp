@@ -3,7 +3,7 @@
 ⟦Ω:Goal⟧{
   id≜numbertheory-2dvd4expn
   phase≜prove
-  status≜open
+  status≜proved
   difficulty≜4
 }
 ⟦Σ:Source⟧{
@@ -14,7 +14,7 @@
 }
 ⟦Λ:Artifact⟧{
   lean≜benchmark-goals/numbertheory-2dvd4expn.lean
-  sha≜∅
-  aff≜-20
+  sha≜d7922e3d964d29855384cdd9cc1f8fc81d2f464754ef41c67b7939142ae4118c
+  aff≜-19
 }
 ⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩
