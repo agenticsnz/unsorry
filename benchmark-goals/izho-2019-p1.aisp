@@ -3,7 +3,7 @@
 ⟦Ω:Goal⟧{
   id≜izho-2019-p1
   phase≜prove
-  status≜open
+  status≜proved
   difficulty≜4
 }
 ⟦Σ:Source⟧{
@@ -14,7 +14,7 @@
 }
 ⟦Λ:Artifact⟧{
   lean≜benchmark-goals/izho-2019-p1.lean
-  sha≜∅
-  aff≜-20
+  sha≜0100152273e97626958c59b0746c967e3338cef708542b84fb2538a7860f982c
+  aff≜-19
 }
 ⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩
