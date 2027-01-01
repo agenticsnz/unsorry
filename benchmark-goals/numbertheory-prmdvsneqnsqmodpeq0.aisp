@@ -3,7 +3,7 @@
 ⟦Ω:Goal⟧{
   id≜numbertheory-prmdvsneqnsqmodpeq0
   phase≜prove
-  status≜open
+  status≜proved
   difficulty≜4
 }
 ⟦Σ:Source⟧{
@@ -14,7 +14,7 @@
 }
 ⟦Λ:Artifact⟧{
   lean≜benchmark-goals/numbertheory-prmdvsneqnsqmodpeq0.lean
-  sha≜∅
-  aff≜-20
+  sha≜8fb87f3316c9525441866f07ffc1ae4ee7fd7cc100d78618c34f0d39f7c33373
+  aff≜-19
 }
 ⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩
