@@ -27,10 +27,6 @@ set_option linter.unusedVariables false
   `n` нечётн. >1, n=2m+1, m≥1 → обе стороны через odd_cover_iff_odd_half по IH на m=(n-1)/2.
 -/
 
-namespace Unsorry.Egmo2022P5Final
-open Unsorry.Egmo2022P5
-open Unsorry.EgmoOddFixed
-
 /-- Свойство-цель: `n > 0` и для всех `k > 0` число покрытий `n x 2k` нечётно. -/
 def Good (n : ℕ) : Prop := n > 0 ∧ ∀ k : ℕ, k > 0 → Odd (Fintype.card (PerfectCover n k))
 
@@ -161,5 +157,3 @@ theorem egmo_2022_p5 : {n | n > 0 ∧ ∀ k > 0, Odd (Fintype.card (PerfectCover
           have hlt : 2 ^ r - 1 < n := by omega
           obtain ⟨hp', hgp⟩ := ih (2 ^ r - 1) hlt ⟨r, hr2, rfl⟩
           exact good_of_half_odd hpow' (by omega) hgp k hk
-
-end Unsorry.Egmo2022P5Final

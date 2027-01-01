@@ -19,8 +19,6 @@ set_option linter.unusedVariables false
 
 universe u
 
-namespace Unsorry.Egmo2022P5
-
 /-! ## Постановка цели (инлайн `goals/egmo-2022-p5.lean`) -/
 
 structure Domino (n k : ℕ) where
@@ -1597,5 +1595,3 @@ theorem center_domino_mem_of_fixed {m k : ℕ} (hm : 1 ≤ m)
         rcases h2 with h3 | h3
         · exact absurd h3 (by omega)
         · exact absurd h3 (by omega)
-
-end Unsorry.Egmo2022P5

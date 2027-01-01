@@ -3,9 +3,6 @@ import Unsorry.Egmo2022P5
 
 set_option linter.unusedVariables false
 
-namespace Unsorry.EgmoOddFixed
-open Unsorry.Egmo2022P5
-
 /-!
 Изолированный модуль подлемм CLAIM A (egmo-2022-p5): биекция неподвижных точек
 зеркала с покрытием верхней половины. Все определения и вспомогательные леммы
@@ -316,5 +313,3 @@ theorem odd_cover_iff_odd_half {m k : ℕ} (hm : 1 ≤ m) (hk : 0 < k) :
           ≃ {P : PerfectCover (2 * m + 1) k // (mirror_cover P).d_set = P.d_set})]
     rw [Nat.card_congr (fixed_cover_equiv hm)]
   simp [← Nat.card_eq_fintype_card, hc]
-
-end Unsorry.EgmoOddFixed
