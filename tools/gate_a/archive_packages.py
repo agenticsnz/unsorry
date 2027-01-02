@@ -106,7 +106,7 @@ def forbidden_tokens(package_root: Path) -> list[str]:
     for path in sorted(library.rglob("*.lean")):
         for line_no, line in enumerate(path.read_text(encoding="utf-8").splitlines(), 1):
             if FORBIDDEN_RE.search(line):
-                findings.append(f"{path.relative_to(package_root)}:{line_no}: {line.strip()}")
+                findings.append(f"{path.relative_to(package_root).as_posix()}:{line_no}: {line.strip()}")
     return findings
 
 
@@ -267,7 +267,7 @@ def validate_archive_package(
     runner: Runner = subprocess.run,
     base: str | None = None,
 ) -> int:
-    rel = package_root.relative_to(repo_root)
+    rel = package_root.relative_to(repo_root).as_posix()
     if not (package_root / "lakefile.toml").is_file():
         print(f"[archive] {rel}: missing lakefile.toml", file=sys.stderr)
         return 1
@@ -303,9 +303,9 @@ def validate_archive_package(
             "-m",
             "tools.gate_b",
             "validate",
-            str(rel),
+            rel,
             "--goals-root",
-            str(rel),
+            rel,
         ),
         cwd=repo_root,
         runner=runner,
@@ -313,36 +313,36 @@ def validate_archive_package(
     if gate_b != 0:
         return gate_b
 
-    generate = run_step(
-        f"{rel} statement bindings",
-        (sys.executable, "-m", "tools.gate_a.check_statement_binding", "generate", str(rel)),
-        cwd=repo_root,
-        runner=runner,
-    )
-    if generate != 0:
-        return generate
-
-    # ADR-048 fast-path: a change confined to library/index/*.aisp (attribution /
-    # provenance metadata) leaves every proof module, the lakefile, and the
-    # toolchain byte-identical — the provenance guard above already proved it. The
-    # lake build only re-checks packaging, which a metadata edit cannot break, and
-    # rebuilding every changed package (each cloning mathlib) exhausts the runner
-    # disk on a wide metadata PR (#3218). Skip the redundant build for such changes.
-    if base is not None:
-        changed_now = changed_paths(repo_root, base, runner) or []
-        if only_index_metadata_changed(rel.as_posix(), changed_now):
-            print(f"[archive] {rel}: index-metadata-only change — proof modules "
-                  f"byte-identical (provenance OK), skipping redundant rebuild (ADR-048)")
-            return 0
-
-    modules = module_names(package_root, "library")
-    targets = default_targets(package_root)
-    build_argv = ("lake", "build", *targets, "--wfail") if targets else ("lake", "build", "--wfail")
-    # #7209: reuse the repo's already-built dependency tree when the pins match
-    # exactly, instead of cloning a private mathlib per package.
-    shared = shareable_packages_dir(repo_root, package_root)
     link: Path | None = None
     try:
+        generate = run_step(
+            f"{rel} statement bindings",
+            (sys.executable, "-m", "tools.gate_a.check_statement_binding", "generate", rel),
+            cwd=repo_root,
+            runner=runner,
+        )
+        if generate != 0:
+            return generate
+
+        # ADR-048 fast-path: a change confined to library/index/*.aisp (attribution /
+        # provenance metadata) leaves every proof module, the lakefile, and the
+        # toolchain byte-identical — the provenance guard above already proved it. The
+        # lake build only re-checks packaging, which a metadata edit cannot break, and
+        # rebuilding every changed package (each cloning mathlib) exhausts the runner
+        # disk on a wide metadata PR (#3218). Skip the redundant build for such changes.
+        if base is not None:
+            changed_now = changed_paths(repo_root, base, runner) or []
+            if only_index_metadata_changed(rel, changed_now):
+                print(f"[archive] {rel}: index-metadata-only change — proof modules "
+                      f"byte-identical (provenance OK), skipping redundant rebuild (ADR-048)")
+                return 0
+
+        modules = module_names(package_root, "library")
+        targets = default_targets(package_root)
+        build_argv = ("lake", "build", *targets, "--wfail") if targets else ("lake", "build", "--wfail")
+        # #7209: reuse the repo's already-built dependency tree when the pins match
+        # exactly, instead of cloning a private mathlib per package.
+        shared = shareable_packages_dir(repo_root, package_root)
         if shared is not None:
             link = _link_shared_tree(package_root, shared)
         if link is not None:
@@ -369,7 +369,7 @@ def validate_archive_package(
         _unlink_shared_tree(link)
         run_step(
             f"{rel} clean generated bindings",
-            (sys.executable, "-m", "tools.gate_a.check_statement_binding", "clean", str(rel)),
+            (sys.executable, "-m", "tools.gate_a.check_statement_binding", "clean", rel),
             cwd=repo_root,
             runner=runner,
         )

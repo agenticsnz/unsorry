@@ -3,6 +3,8 @@ import subprocess
 import sys
 from pathlib import Path
 
+import pytest
+
 from tools.gate_a.archive_packages import (
     archive_proof_provenance,
     archive_roots_from_paths,
@@ -225,6 +227,39 @@ def _archive_provenance_repo(tmp_path: Path) -> tuple[Path, str]:
     _git(repo, "add", "-A")
     _git(repo, "commit", "-q", "-m", "archive 0001")
     return repo, base
+
+
+@pytest.mark.parametrize("generate_status", [0, 1])
+def test_index_only_change_cleans_bindings_without_building(tmp_path: Path, generate_status):
+    package = _archive(tmp_path)
+    _init_repo(tmp_path)
+    _git(tmp_path, "add", "-A")
+    _git(tmp_path, "commit", "-q", "-m", "archive")
+    base = _git(tmp_path, "rev-parse", "HEAD")
+    index = package / "library" / "index"
+    index.mkdir()
+    (index / "one.aisp").write_text("metadata", encoding="utf-8")
+    _git(tmp_path, "add", "-A")
+    _git(tmp_path, "commit", "-q", "-m", "index only")
+
+    binding = package / "library" / "Unsorry" / "OneBinding.lean"
+    calls = []
+
+    def runner(argv, **kwargs):
+        if argv[0] == "git":
+            return subprocess.run(argv, **kwargs)
+        calls.append(argv)
+        if argv[2:4] == ("tools.gate_a.check_statement_binding", "generate"):
+            binding.touch()
+            return completed(argv, returncode=generate_status)
+        elif argv[2:4] == ("tools.gate_a.check_statement_binding", "clean"):
+            binding.unlink()
+        return completed(argv)
+
+    assert validate_archive_package(tmp_path, package, runner, base) == generate_status
+    assert [cmd[3] for cmd in calls if cmd[0] == sys.executable] == ["validate", "generate", "clean"]
+    assert not any(cmd[0] == "lake" for cmd in calls)
+    assert not binding.exists()
 
 
 def test_archive_provenance_accepts_byte_identical_move(tmp_path: Path):
