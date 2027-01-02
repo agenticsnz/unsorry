@@ -3,7 +3,7 @@
 ⟦Ω:Goal⟧{
   id≜mathd-algebra-536
   phase≜prove
-  status≜open
+  status≜proved
   difficulty≜4
 }
 ⟦Σ:Source⟧{
@@ -14,7 +14,7 @@
 }
 ⟦Λ:Artifact⟧{
   lean≜benchmark-goals/mathd-algebra-536.lean
-  sha≜∅
-  aff≜-20
+  sha≜2d6df41762fdce053ca109c44f20155d3e44e2736b5bce822d3a88c3b68833e2
+  aff≜-19
 }
 ⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩
