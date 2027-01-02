@@ -3,7 +3,7 @@
 ⟦Ω:Goal⟧{
   id≜putnam-1985-b3
   phase≜prove
-  status≜open
+  status≜proved
   difficulty≜4
 }
 ⟦Σ:Source⟧{
@@ -14,7 +14,7 @@
 }
 ⟦Λ:Artifact⟧{
   lean≜benchmark-goals/putnam-1985-b3.lean
-  sha≜∅
-  aff≜-20
+  sha≜29dc48cb93082dcf1cc68b01c541f0094b0795b058e687e3533d15c9c119f1ac
+  aff≜-19
 }
 ⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩
