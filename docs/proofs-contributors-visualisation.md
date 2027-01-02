@@ -6,9 +6,9 @@ A visualiser for the swarm's proof graph (issue #371): every prove-goal, its sta
 
 > An **interactive** version — pan/zoom, click-to-detail panel, filterable table — is generated alongside this file at [`docs/proofs-contributors-visualisation.html`](proofs-contributors-visualisation.html) (open it locally or via GitHub Pages; the browser renders it, GitHub shows the source).
 
-**5026 goals — 55 open · 13 blocked · 2 flagged · 9 translated · 200 proved · 4747 archived.** 20 decomposition families shown below; standalone goals (no lineage) are folded into one summary cluster per status — the interactive page expands a cluster into its goals on click, and every goal is listed individually in the table.
+**5026 goals — 54 open · 13 blocked · 2 flagged · 9 translated · 201 proved · 4747 archived.** 20 decomposition families shown below; standalone goals (no lineage) are folded into one summary cluster per status — the interactive page expands a cluster into its goals on click, and every goal is listed individually in the table.
 
-Solving agent, PR and the GitHub user who merged it are resolved from the `prove(…)` merge commits (128 of 200 proved goals carry a per-goal prove-PR; the rest predate that convention and are left blank). The **solver** shows the recorded AISP login only — never guessed (ADR-023), so a goal with no recorded solver shows “—”; **merged by** is the GitHub user who landed the PR (who merged it, not who solved it), shown in its own column so the two are never conflated. The model comes from recorded provenance only.
+Solving agent, PR and the GitHub user who merged it are resolved from the `prove(…)` merge commits (128 of 201 proved goals carry a per-goal prove-PR; the rest predate that convention and are left blank). The **solver** shows the recorded AISP login only — never guessed (ADR-023), so a goal with no recorded solver shows “—”; **merged by** is the GitHub user who landed the PR (who merged it, not who solved it), shown in its own column so the two are never conflated. The model comes from recorded provenance only.
 
 ## Dependency lineage
 
@@ -326,13 +326,13 @@ flowchart LR
   g_sq_add_sq_eq_three_mul_sq_s4_s3 --> g_sq_add_sq_eq_three_mul_sq_s4_s3_s1
   g_sq_add_sq_eq_three_mul_sq_s4_s3 --> g_sq_add_sq_eq_three_mul_sq_s4_s3_s2
   g_sq_add_sq_eq_three_mul_sq_s4_s3 --> g_sq_add_sq_eq_three_mul_sq_s4_s3_s3
-  cluster_open(["open · 51"])
+  cluster_open(["open · 50"])
   class cluster_open open;
   cluster_flagged(["flagged · 2"])
   class cluster_flagged flagged;
   cluster_translated(["translated · 9"])
   class cluster_translated translated;
-  cluster_proved(["proved · 138"])
+  cluster_proved(["proved · 139"])
   class cluster_proved proved;
   cluster_archived(["archived · 4747"])
   class cluster_archived unknown;
@@ -359,7 +359,6 @@ Legend: proved #c6f6d5 · open #e2e8f0 · blocked #feebc8 · flagged #fed7d7 · 
 | [`brualdi-ch7-27`](https://github.com/agenticsnz/unsorry/blob/main/goals/brualdi-ch7-27.lean) | open | 4 | — | — | — | — | — |
 | [`brualdi-ch9-13`](https://github.com/agenticsnz/unsorry/blob/main/goals/brualdi-ch9-13.lean) | open | 4 | — | — | — | — | — |
 | [`bxmo-2017-p2`](https://github.com/agenticsnz/unsorry/blob/main/goals/bxmo-2017-p2.lean) | open | 4 | — | — | — | — | — |
-| [`egmo-2022-p5`](https://github.com/agenticsnz/unsorry/blob/main/goals/egmo-2022-p5.lean) | open | 4 | — | — | — | — | — |
 | [`imo2020p3`](https://github.com/agenticsnz/unsorry/blob/main/goals/imo2020p3.lean) | open | 4 | — | — | — | — | — |
 | [`imo2020p5`](https://github.com/agenticsnz/unsorry/blob/main/goals/imo2020p5.lean) | open | 4 | — | — | — | — | — |
 | [`imo2021p2`](https://github.com/agenticsnz/unsorry/blob/main/goals/imo2021p2.lean) | open | 4 | — | — | — | — | — |
@@ -504,6 +503,7 @@ Legend: proved #c6f6d5 · open #e2e8f0 · blocked #feebc8 · flagged #fed7d7 · 
 | [`brualdi-ch8-9`](https://github.com/agenticsnz/unsorry/blob/main/goals/brualdi-ch8-9.lean) | proved | 4 | agy-qwer2077-01 | Qwer2077 | Qwer2077 | [#7327](https://github.com/agenticsnz/unsorry/pull/7327) | 2026-12-07 |
 | [`brualdi-ch9-11`](https://github.com/agenticsnz/unsorry/blob/main/goals/brualdi-ch9-11.lean) | proved | 4 | agy-qwer2077-01 | Qwer2077 | Qwer2077 | [#7347](https://github.com/agenticsnz/unsorry/pull/7347) | 2026-12-07 |
 | [`brualdi-ch9-8`](https://github.com/agenticsnz/unsorry/blob/main/goals/brualdi-ch9-8.lean) | proved | 4 | — | light-suzuki | — | — | 2026-12-12 |
+| [`egmo-2022-p5`](https://github.com/agenticsnz/unsorry/blob/main/goals/egmo-2022-p5.lean) | proved | 4 | — | inov8ru · `glm-5.3-flash` | — | — | 2027-01-01 |
 | [`hackmath-1`](https://github.com/agenticsnz/unsorry/blob/main/goals/hackmath-1.lean) | proved | 4 | agy-qwer2077-01 | Qwer2077 | Qwer2077 | [#7342](https://github.com/agenticsnz/unsorry/pull/7342) | 2026-12-07 |
 | [`hackmath-10`](https://github.com/agenticsnz/unsorry/blob/main/goals/hackmath-10.lean) | proved | 4 | agy-qwer2077-01 | Qwer2077 | Qwer2077 | [#7344](https://github.com/agenticsnz/unsorry/pull/7344) | 2026-12-07 |
 | [`hackmath-2`](https://github.com/agenticsnz/unsorry/blob/main/goals/hackmath-2.lean) | proved | 4 | agy-qwer2077-01 | Qwer2077 | Qwer2077 | [#7343](https://github.com/agenticsnz/unsorry/pull/7343) | 2026-12-07 |
