@@ -3,7 +3,7 @@
 ⟦Ω:Goal⟧{
   id≜mathd-numbertheory-629
   phase≜prove
-  status≜open
+  status≜proved
   difficulty≜4
 }
 ⟦Σ:Source⟧{
@@ -14,7 +14,7 @@
 }
 ⟦Λ:Artifact⟧{
   lean≜benchmark-goals/mathd-numbertheory-629.lean
-  sha≜∅
-  aff≜-20
+  sha≜050c44391ea1ea4b7f90b77ea1748ca92755cb7d4f18f939b4a6f8ae23547ed0
+  aff≜-19
 }
 ⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩
