@@ -3,7 +3,7 @@
 ⟦Ω:Goal⟧{
   id≜amc12a-2009-p9
   phase≜prove
-  status≜open
+  status≜proved
   difficulty≜4
 }
 ⟦Σ:Source⟧{
@@ -14,7 +14,7 @@
 }
 ⟦Λ:Artifact⟧{
   lean≜benchmark-goals/amc12a-2009-p9.lean
-  sha≜∅
-  aff≜-20
+  sha≜c7f8d96bfa67d71670e7f4bef3bf113a0d66ad3ee5cb3a1ebfae1b117f5bb8e5
+  aff≜-19
 }
 ⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩
