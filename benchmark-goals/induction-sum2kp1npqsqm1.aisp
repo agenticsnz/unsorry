@@ -3,7 +3,7 @@
 ⟦Ω:Goal⟧{
   id≜induction-sum2kp1npqsqm1
   phase≜prove
-  status≜open
+  status≜proved
   difficulty≜4
 }
 ⟦Σ:Source⟧{
@@ -14,7 +14,7 @@
 }
 ⟦Λ:Artifact⟧{
   lean≜benchmark-goals/induction-sum2kp1npqsqm1.lean
-  sha≜∅
-  aff≜-20
+  sha≜add1bf402f888a9e098418d17d9365e7fdf392674da306ff1116774a5828b5a7
+  aff≜-19
 }
 ⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩
