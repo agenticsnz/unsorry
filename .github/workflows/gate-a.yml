@@ -48,6 +48,8 @@ jobs:
             lean:
               - 'library/**'
               - 'goals/**/*.lean'
+              - 'benchmark-goals/**/*.lean'
+              - 'tools/lean_sig.py'
               - 'packages/unsorry-archive-*/**'
               - 'targets/*/_verify/**'
               - 'lakefile.toml'
@@ -60,6 +62,7 @@ jobs:
             active:
               - 'library/**'
               - 'goals/**/*.lean'
+              - 'tools/lean_sig.py'
               - 'lakefile.toml'
               - 'lake-manifest.json'
               - 'lean-toolchain'
@@ -214,12 +217,12 @@ jobs:
 
       # ADR-018: goal statements are create-only — the pin against history.
       # Every other layer (binding regeneration, Gate B shas) derives from
-      # goals/<id>.lean in THIS tree, so same-PR consistent tampering passes
+      # the goal statement in THIS tree, so same-PR consistent tampering passes
       # them all (#190 CRITICAL). Runs before the build: cheap, and a
-      # tampering PR must die fast. Any goals/*.lean change sets detect.lean,
-      # so the gate cannot be short-circuited around.
+      # tampering PR must die fast. Native-pin statements set detect.lean
+      # without requiring the repo-pin build (ADR-110).
       - name: Goal statements are create-only (ADR-018)
-        if: github.event_name == 'pull_request' && needs.detect.outputs.active == 'true'
+        if: github.event_name == 'pull_request'
         run: |
           python3 -m tools.gate_a.check_goal_immutability \
             --base "${{ github.event.pull_request.base.sha }}"

@@ -7,9 +7,9 @@ recompute AGAINST it — so a PR that consistently rewrites {goal ``.lean``
 weakened, goal record sha, index entry, library proof} passes every layer.
 Nothing pins a proved statement against history.
 
-This check is that pin. Once a ``goals/*.lean`` exists at the PR base ref, no
-PR may modify, delete, rename or typechange it — creation is the only
-legitimate write (translate, decompose, backlog seeding). A wrong statement
+This check pins existing statements in ``goals/`` and ``benchmark-goals/``
+to the PR base ref (ADR-110). PRs may create statements but cannot modify,
+delete, rename or change the type of an existing file. A wrong statement
 gets a NEW goal id and the old goal is abandoned in place, never edited
 (ADR-018 records why: an editable history is exactly the tampering surface).
 
@@ -40,14 +40,17 @@ import subprocess
 import sys
 from typing import Callable, Iterable, List, Mapping, Tuple
 
+from tools.lean_sig import GOAL_DIRS
+
 _PINNED_SUFFIX = ".lean"
-_PINNED_PREFIX = "goals/"
+_PINNED_PREFIXES = tuple(f"{directory}/" for directory in GOAL_DIRS)
+_RETIRABLE_PREFIX = "goals/"
 _ARCHIVE_PREFIX = "packages/unsorry-archive-"
 _ARCHIVE_MANIFEST = "archive-manifest.json"
 
 
 def _pinned(path: str) -> bool:
-    return path.startswith(_PINNED_PREFIX) and path.endswith(_PINNED_SUFFIX)
+    return path.startswith(_PINNED_PREFIXES) and path.endswith(_PINNED_SUFFIX)
 
 
 def violations(lines: Iterable[str]) -> List[str]:
@@ -86,8 +89,8 @@ def _deleted_goal_id(entry: str) -> str | None:
     if not entry.startswith("D "):
         return None
     path = entry[2:]
-    if _pinned(path):
-        return path[len(_PINNED_PREFIX):-len(_PINNED_SUFFIX)]
+    if path.startswith(_RETIRABLE_PREFIX) and path.endswith(_PINNED_SUFFIX):
+        return path[len(_RETIRABLE_PREFIX):-len(_PINNED_SUFFIX)]
     return None
 
 
@@ -169,7 +172,7 @@ def _archived_blocks(repo: str, ref: str) -> Mapping[str, str]:
 
 def main(argv: List[str]) -> int:
     parser = argparse.ArgumentParser(
-        description="ADR-018: reject modification of existing goals/*.lean"
+        description="ADR-018/110: reject changes to existing goal statements"
     )
     parser.add_argument("--base", required=True, help="PR base ref/sha")
     parser.add_argument("--repo", default=".", help="repository root (default: cwd)")
@@ -177,7 +180,7 @@ def main(argv: List[str]) -> int:
 
     proc = subprocess.run(
         ["git", "-C", args.repo, "diff", "--name-status",
-         f"{args.base}...HEAD", "--", "goals/"],
+         f"{args.base}...HEAD", "--", *_PINNED_PREFIXES],
         capture_output=True,
         text=True,
     )
@@ -196,10 +199,9 @@ def main(argv: List[str]) -> int:
     blocks = _archived_blocks(args.repo, "HEAD")
 
     def statement_preserved(goal_id: str, block_dir: str) -> bool:
-        base_stmt = _git_show(args.repo, f"{args.base}:{_PINNED_PREFIX}{goal_id}{_PINNED_SUFFIX}")
-        archived_stmt = _git_show(
-            args.repo, f"HEAD:{block_dir}/{_PINNED_PREFIX}{goal_id}{_PINNED_SUFFIX}"
-        )
+        path = f"{_RETIRABLE_PREFIX}{goal_id}{_PINNED_SUFFIX}"
+        base_stmt = _git_show(args.repo, f"{args.base}:{path}")
+        archived_stmt = _git_show(args.repo, f"HEAD:{block_dir}/{path}")
         return base_stmt is not None and base_stmt == archived_stmt
 
     rejected, exempt = archive_retired(found, blocks, statement_preserved)
@@ -211,7 +213,7 @@ def main(argv: List[str]) -> int:
         for entry in rejected:
             print(f"goal statement is create-only (ADR-018): {entry}")
         print(
-            "::error::existing goals/*.lean files must never be modified, "
+            "::error::existing goals/*.lean and benchmark-goals/*.lean files must never be modified, "
             "deleted or renamed — a wrong statement gets a NEW goal id "
             "(ADR-018; the binding gate and Gate B shas all derive from "
             "these files, so they are the pin against history). The only "

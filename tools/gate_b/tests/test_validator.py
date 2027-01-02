@@ -528,6 +528,41 @@ def test_index_sha_mismatch_with_goal_file_is_rejected(tmp_path):
     )
 
 
+@pytest.mark.parametrize("directory", ["goals", "benchmark-goals"])
+def test_suite_index_checks_top_level_statement(tmp_path, directory):
+    # Both older and native-pin statements live outside the verification package.
+    goals = tmp_path / directory
+    goals.mkdir()
+    lean = goals / "example.lean"
+    source = "theorem example_goal (n : Nat) : n = n := by sorry\n"
+    lean.write_text(source, encoding="utf-8")
+    suite = tmp_path / "targets" / "test-v1" / "_verify"
+    _write_index(suite, "example", statement_sha(source), name="example_goal")
+    assert validate_tree(tmp_path) == []
+
+    lean.write_text("theorem example_goal : True := by sorry\n", encoding="utf-8")
+    assert any(
+        v.code == "GB006" and f"{directory}/example.lean" in v.message
+        for v in validate_tree(tmp_path)
+    )
+
+
+def test_suite_index_needs_one_statement(tmp_path):
+    suite = tmp_path / "targets" / "test-v1" / "_verify"
+    text = "theorem example_goal : True := by sorry\n"
+    _write_index(suite, "example", statement_sha(text), name="example_goal")
+    assert any(v.code == "GB006" for v in validate_tree(tmp_path))
+    for directory in ("goals", "benchmark-goals"):
+        (tmp_path / directory).mkdir()
+        (tmp_path / directory / "example.lean").write_text(text, encoding="utf-8")
+    assert any(v.code == "GB006" and "ambiguous" in v.message for v in validate_tree(tmp_path))
+
+
+def test_index_rejects_invalid_goal_id(tmp_path):
+    _write_index(tmp_path, "bad/goal", "0" * 64)
+    assert any(v.code == "GB006" and "goal id" in v.message for v in validate_tree(tmp_path))
+
+
 def test_index_without_goal_file_is_grandfathered(tmp_path):
     # Translate-era entries (e.g. nat-zero-lt-succ) have no goals/<g>.lean —
     # the filename≡sha≜ check still applies, recomputation is skipped.

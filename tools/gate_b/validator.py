@@ -34,7 +34,7 @@ from .records import (
     parse_vector,
     prose_density,
 )
-from tools.lean_sig import statement_sha
+from tools.lean_sig import goal_statement_path, statement_sha
 
 GOAL_PHASES = ("translate", "prove")
 GOAL_STATUSES = ("open", "flagged", "translated", "blocked", "proved", "archived")
@@ -404,7 +404,7 @@ def _validate_decomposition(
 # -------------------------------------------------------------- index records
 
 
-def _validate_index(path: Path, record: Record, report: _Report) -> None:
+def _validate_index(root: Path, path: Path, record: Record, report: _Report) -> None:
     _check_header(record, path, "index", report)
     _check_required_blocks(record, path, report)
 
@@ -417,22 +417,22 @@ def _validate_index(path: Path, record: Record, report: _Report) -> None:
         report.add(
             "GB006", path, f"sha field '{sha}' does not match index filename stem"
         )
-    # The statement lives only in goals/<goal>.lean (single source of truth —
-    # embedding it would break the record grammar, which reserves {} for block
-    # delimiters and real Lean statements contain braces). When the goal file
-    # exists, the stem must be its statement's content address; grandfathered
-    # translate-era entries without a goal .lean keep the filename≡sha check
-    # only (the same policy as the Gate A binding generator).
+    # A suite index is several levels below the statement's tree root.
+    # Resolve the same source as Gate A, including native-pin goals (ADR-110).
     goal = record.fields.get("goal")
-    lean_path = path.parent.parent.parent / "goals" / f"{goal}.lean"
-    if goal and lean_path.is_file():
-        digest = statement_sha(lean_path.read_text(encoding="utf-8"))
-        if digest != stem:
-            report.add(
-                "GB006",
-                path,
-                f"index sha does not match the statement in goals/{goal}.lean",
-            )
+    if not goal or not is_id(goal):
+        report.add("GB006", path, "index requires a valid goal id")
+    else:
+        try:
+            suite = path.parent != root / "library" / "index"
+            lean_path = goal_statement_path(root, goal, suite=suite)
+            if lean_path is not None:
+                digest = statement_sha(lean_path.read_text(encoding="utf-8"))
+                if digest != stem:
+                    source = lean_path.relative_to(root).as_posix()
+                    report.add("GB006", path, f"index sha does not match the statement in {source}")
+        except ValueError as exc:
+            report.add("GB006", path, str(exc))
 
     # GB019 — optional proof provenance. Historical entries omit the block and
     # remain valid; when present, its identity fields are complete and its
@@ -762,7 +762,7 @@ def validate_tree(
         for path in _aisp_files(index_dir):
             record = _read_record(path, report)
             if record is not None:
-                _validate_index(path, record, report)
+                _validate_index(root, path, record, report)
 
     for path in _aisp_files(root / "proof-runs"):
         record = _read_record(path, report)

@@ -217,6 +217,33 @@ def _write_manifest(repo: Path, block: str, goals: list[str]) -> None:
     )
 
 
+def test_cli_pins_native_benchmark_statements(tmp_path):
+    repo, base, _ = _init_repo_with_goal(tmp_path)
+    goals = repo / "benchmark-goals"
+    goals.mkdir()
+    statement = goals / "bench.lean"
+    statement.write_text("theorem bench : 1 = 1 := by sorry\n")
+    _git(repo, "add", "-A")
+    _git(repo, "commit", "-q", "-m", "import benchmark")
+    assert _run_cli(repo, base).returncode == 0
+
+    imported = _git(repo, "rev-parse", "HEAD")
+    statement.write_text("theorem bench : True := trivial\n")
+    _git(repo, "add", "-A")
+    _git(repo, "commit", "-q", "-m", "change benchmark")
+    proc = _run_cli(repo, imported)
+    assert proc.returncode == 1
+    assert "M benchmark-goals/bench.lean" in proc.stdout
+
+
+def test_benchmark_deletion_cannot_reuse_repo_retirement():
+    removed = "D benchmark-goals/bench.lean"
+    found = violations(["D\tbenchmark-goals/bench.lean", "M\tbenchmark-goals/bench.aisp"])
+    assert archive_retired(found, {"bench": "packages/unsorry-archive-0001"}, _always) == (
+        [removed], []
+    )
+
+
 def test_cli_archive_retirement_allowed(tmp_path):
     # ADR-041: deleting an active goal whose statement is preserved byte-identical
     # in a frozen archive block recorded in its manifest → exit 0.
