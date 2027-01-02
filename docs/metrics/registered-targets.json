@@ -327,7 +327,7 @@
           "difficulty": 4,
           "id": "egmo-2022-p5",
           "run_snippet": "./swarm/run.sh --goal egmo-2022-p5",
-          "status": "open"
+          "status": "proved"
         },
         {
           "credit": "credited",
@@ -677,7 +677,7 @@
       "license": "MIT",
       "mathlib_pin": "f897ebcf72cd16f89ab4577d0c826cd14afaafc7",
       "pass_at": {},
-      "proved": 33,
+      "proved": 34,
       "run_snippet": "./swarm/run.sh --goal combibench-v1-suite",
       "stats": {
         "best_solve_s": 18,

@@ -25,7 +25,7 @@ Verified output comes from active `library/index` records plus archived index re
 
 ## Work Queue
 
-**5026 goals · 4747 archived · 13 blocked · 2 flagged · 55 open · 200 proved · 9 translated.**
+**5026 goals · 4747 archived · 13 blocked · 2 flagged · 54 open · 201 proved · 9 translated.**
 
 ## Efficiency by Difficulty
 

@@ -377,7 +377,7 @@
       "verified_proofs": 1
     }
   ],
-  "generated_at": "2026-12-22T23:23:27Z",
+  "generated_at": "2027-01-02T08:00:45Z",
   "generated_from": "docs/metrics/community-stats.json",
   "historical_contributors": [
     {
@@ -2300,6 +2300,11 @@
         "cumulative_proofs": 4942,
         "proofs": 1,
         "t": "2026-12-25T09:00:00Z"
+      },
+      {
+        "cumulative_proofs": 4943,
+        "proofs": 1,
+        "t": "2027-01-02T08:00:00Z"
       }
     ],
     "solve": [
@@ -2462,6 +2467,11 @@
         "cumulative_proofs": 4948,
         "proofs": 1,
         "t": "2026-12-23"
+      },
+      {
+        "cumulative_proofs": 4949,
+        "proofs": 1,
+        "t": "2027-01-01"
       }
     ]
   }
