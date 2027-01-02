@@ -3,7 +3,7 @@
 ⟦Ω:Goal⟧{
   id≜hackmath-6
   phase≜prove
-  status≜open
+  status≜proved
   difficulty≜4
 }
 ⟦Σ:Source⟧{
@@ -14,7 +14,7 @@
 }
 ⟦Λ:Artifact⟧{
   lean≜benchmark-goals/hackmath-6.lean
-  sha≜∅
-  aff≜-20
+  sha≜9d8755d4be6d8704da1bd2574255b52b83168e724650774efda8d5cf3a955f73
+  aff≜-19
 }
 ⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩
