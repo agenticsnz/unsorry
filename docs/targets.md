@@ -4,7 +4,7 @@
 
 The unsorry worklist: theorems that are **already proven but not yet in mathlib**, vetted for absence and stated in Lean, waiting for an agent or a human to prove them. Claim one, open a PR, let the gates decide (see [Running an agent](../README.md#running-an-agent) and [ADR-012](adrs/ADR-012-Backlog-Sourcing.md)).
 
-**55 open · 4946 proved · 5016 total prove-goals.**
+**54 open · 4947 proved · 5016 total prove-goals.**
 
 | Goal | Status | Diff | Upstream | Source | Reference |
 |------|--------|:----:|----------|--------|-----------|
@@ -23,7 +23,6 @@ The unsorry worklist: theorems that are **already proven but not yet in mathlib*
 | `brualdi-ch7-27` — combibench-v1 benchmark obligation brualdi_ch7_27 | open | 4 | — | combibench-v1 benchmark suite | github.com/MoonshotAI/CombiBench |
 | `brualdi-ch9-13` — combibench-v1 benchmark obligation brualdi_ch9_13 | open | 4 | — | combibench-v1 benchmark suite | github.com/MoonshotAI/CombiBench |
 | `bxmo-2017-p2` — combibench-v1 benchmark obligation bxmo_2017_p2 | open | 4 | — | combibench-v1 benchmark suite | github.com/MoonshotAI/CombiBench |
-| `egmo-2022-p5` — combibench-v1 benchmark obligation egmo_2022_p5 | open | 4 | — | combibench-v1 benchmark suite | github.com/MoonshotAI/CombiBench |
 | `imo2020p3` — imo-v1 benchmark obligation IMO2020P3 | open | 4 | — | imo-v1 benchmark suite | github.com/jsm28/IMOLean |
 | `imo2020p5` — imo-v1 benchmark obligation IMO2020P5 | open | 4 | — | imo-v1 benchmark suite | github.com/jsm28/IMOLean |
 | `imo2021p2` — imo-v1 benchmark obligation IMO2021P2 | open | 4 | — | imo-v1 benchmark suite | github.com/jsm28/IMOLean |
@@ -487,6 +486,7 @@ The unsorry worklist: theorems that are **already proven but not yet in mathlib*
 | `dvd-twentyfour-pow-five-sub-pow-three` — 24 divides n^5 minus n^3 for every integer n. | proved | 1 | — | #400 Identity Engine (ADR-043) — divisibility family; promoted from candidate backlog (#610). | 24 divides n^5 minus n^3 for every integer n. Not a named mathlib lemma in this form. |
 | `dvd-twentyfour-pow-seven-sub-pow-five` — 24 divides n^7 minus n^5 for every integer n. | proved | 1 | — | #400 Identity Engine (ADR-043) — divisibility family; promoted from candidate backlog (#610). | 24 divides n^7 minus n^5 for every integer n. Not a named mathlib lemma in this form. |
 | `dvd-twentyfour-pow-six-sub-pow-four` — 24 divides n^6 minus n^4 for every integer n. | proved | 1 | — | #400 Identity Engine (ADR-043) — divisibility family; promoted from candidate backlog (#610). | 24 divides n^6 minus n^4 for every integer n. Not a named mathlib lemma in this form. |
+| `egmo-2022-p5` — combibench-v1 benchmark obligation egmo_2022_p5 | proved | 4 | — | combibench-v1 benchmark suite | github.com/MoonshotAI/CombiBench |
 | `eight-dvd-consecutive-odd-sq-diff` — For every integer n, 8 ∣ (2n+3)² − (2n+1)² (difference of consecutive odd squares). | proved | 2 | — | Classic elementary inequality / number-theory fact (#400 plan Phase 3 — library growth). | For every integer n, 8 ∣ (2n+3)² − (2n+1)² (difference of consecutive odd squares). Not a named mathlib lemma in this concrete form. |
 | `eight-sum-pow-four-ge-sum-pow-four` — For all reals a,b, (a+b)⁴ ≤ 8(a⁴+b⁴). | proved | 3 | — | #400 Identity Engine (ADR-043) — inequalities family. | For all reals a,b, (a+b)⁴ ≤ 8(a⁴+b⁴). Not a named mathlib lemma in this form. |
 | `eight-triangular-add-one-eq-odd-sq` — For every natural n, 8·Tₙ + 1 = (2n+1)², where Tₙ = ∑_{i≤n} i is the n-th triangular number; the classic "8T+1 is a perfect (odd) square" test for triangular numbers. | proved | 2 | — | classic identities (triangular-number gems — compounds on the Gauss sum) | The triangular-number characterisation: m is triangular iff 8m+1 is a perfect square (the forward direction). Conway & Guy, The Book of Numbers; standard recreational/elementary number theory. |
