@@ -3,7 +3,7 @@
 ⟦Ω:Goal⟧{
   id≜egmo-2022-p5
   phase≜prove
-  status≜open
+  status≜proved
   difficulty≜4
 }
 ⟦Σ:Source⟧{
@@ -14,7 +14,7 @@
 }
 ⟦Λ:Artifact⟧{
   lean≜goals/egmo-2022-p5.lean
-  sha≜∅
-  aff≜-20
+  sha≜0248628abd8bb7bc519aa083265e104c0653ce3b4ef57fda67c298a83af87932
+  aff≜-19
 }
 ⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩
